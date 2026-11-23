@@ -68,6 +68,9 @@
         {% if anuncio.publico and anuncio.publico.length %}
         <ul class="ad-chips">{% for p in anuncio.publico %}<li>{{ p }}</li>{% endfor %}</ul>
         {% endif %}
+        {% if anuncio.precios and anuncio.precios.length %}
+        <ul class="ad-precios">{% for p in anuncio.precios %}<li><b>{{ p.cifra }}</b><span>{{ p.texto }}</span></li>{% endfor %}</ul>
+        {% endif %}
         {% if dosBotones %}
         <div class="ad-botones">
           <a class="ad-cta ad-principal" href="{{ anuncio.url }}"{{ relExterno | safe }}>{{ anuncio.cta }}</a>

@@ -425,9 +425,20 @@ collections:
                   - { label: "Café (tonos cálidos)", value: "ad-cafe" }
                   - { label: "Nocturno (azul con destellos)", value: "ad-piro" }
                   - { label: "Firma (azul con dorado)", value: "ad-hj" }
+                  - { label: "Fábrica (azul con amarillo)", value: "ad-ph" }
               - { label: "Imagen de fondo", name: "imagen", widget: "image", required: false }
               - { label: "Logo del anunciante", name: "logo", widget: "image", required: false, hint: "Opcional. Si se sube, reemplaza el nombre escrito de la marca en el aviso. PNG con fondo blanco o transparente." }
               - { label: "Público (etiquetas)", name: "publico", widget: "list", required: false, hint: "Opcional. Etiquetas cortas debajo del texto. Ej: Pensionados, Policía." }
+              - label: "Precios"
+                name: "precios"
+                widget: "list"
+                required: false
+                collapsed: true
+                summary: "{{fields.cifra}} — {{fields.texto}}"
+                hint: "Opcional. Hasta cuatro precios cortos, en dos columnas debajo del texto. Ej: $1.800 / kilo · Graniplast blanco."
+                fields:
+                  - { label: "Cifra", name: "cifra", widget: "string", hint: "Ej: $1.800" }
+                  - { label: "Qué es", name: "texto", widget: "string", hint: "Ej: kilo · Graniplast blanco" }
               - { label: "Enlace del anunciante", name: "url", widget: "string" }
               - { label: "Texto del botón", name: "cta", widget: "string" }
               - { label: "Botón secundario", name: "ctaSecundario", widget: "string", required: false, hint: "Opcional. Texto de un segundo botón, por ejemplo 'Síganos en Instagram'. En un aviso estándar solo aparece si también se llena el enlace de abajo." }

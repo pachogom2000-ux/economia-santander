@@ -735,6 +735,50 @@
     .ad-unit.ad-hj.ad-compacto .ad-text { -webkit-line-clamp: 3; }
   }
 
+  /* Lista de precios dentro del aviso (campo "precios" del CMS). La usa
+     cualquier tema; el color de la cifra lo pone cada tema. */
+  .ad-precios { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: 8px 22px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .ad-precios li { display: flex; flex-direction: column; border-left: 3px solid currentColor; padding-left: 10px; }
+  .ad-precios b { font-family: var(--font-display); font-weight: 600; font-size: 26px; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .ad-precios span { font-size: 12px; opacity: 0.88; }
+  .ad-compacto .ad-precios { gap: 8px 14px; margin-top: 10px; }
+  .ad-compacto .ad-precios b { font-size: 21px; }
+  .ad-compacto .ad-precios span { font-size: 11px; }
+
+  /* Proyectos Puerto Hernández — azul de la marca con amarillo de los
+     leoncitos, y la brocha con su logo en el mango. La etiqueta del mango
+     queda hacia la derecha de la foto (≈78%), por eso el encuadre se corre. */
+  .ad-ph {
+    background: linear-gradient(118deg, #0a1550 0%, #13289a 62%, #2a49c9 100%);
+    color: #eef2ff;
+    container-type: inline-size;
+  }
+  .ad-ph .ad-tag { background: rgba(255,255,255,0.16); color: #fff; }
+  .ad-ph .ad-headline { color: #fff; }
+  .ad-ph .ad-text { color: rgba(238,242,255,0.88); }
+  .ad-ph .ad-text strong { color: #ffd21f; }
+  .ad-ph .ad-precios li { color: #ffd21f; }
+  .ad-ph .ad-precios span { color: #eef2ff; }
+  .ad-ph .ad-cta { background: #ffd21f; color: #0a1550; margin-top: 16px; transition: background 0.15s ease, transform 0.15s ease; }
+  .ad-ph:hover .ad-cta { background: #ffe066; transform: translateX(3px); }
+  .ad-unit.ad-ph .ad-media { width: 50%; }
+  .ad-unit.ad-ph .ad-media img { object-position: 62% 45%; }
+  .ad-ph .ad-copy { max-width: 52%; }
+
+  @container (max-width: 560px) {
+    .ad-unit.ad-ph .ad-media {
+      position: relative; top: auto; right: auto; bottom: auto;
+      width: 100%; height: 140px; opacity: 1;
+    }
+    .ad-unit.ad-ph .ad-media img { -webkit-mask-image: none; mask-image: none; object-position: 55% 42%; }
+    .ad-ph .ad-copy { max-width: none; }
+    .ad-unit.ad-ph .ad-tag { background: rgba(10,21,80,0.78); }
+    .ad-unit.ad-ph .ad-logo img { height: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ad-ph:hover .ad-cta { transform: none; }
+  }
+
   @media (max-width: 640px) {
     .ad-body { padding: 20px; gap: 18px; }
     .ad-coupon { flex-basis: 100%; }

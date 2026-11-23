@@ -52,6 +52,41 @@
     {
       "categorias": [
         "Portada",
+        "Construcción"
+      ],
+      "texto": "Fabricamos <strong>Graniplast</strong>, <strong>estuco plástico</strong> y <strong>pinturas</strong> en Girón. <strong>Distribuimos a todo el país.</strong>",
+      "tema": "ad-ph",
+      "titular": "Revestimientos y acabados a precio de fábrica",
+      "logo": "/assets/logo-puerto-hernandez.png",
+      "precios": [
+        {
+          "cifra": "$1.800",
+          "texto": "kilo · Graniplast blanco"
+        },
+        {
+          "cifra": "$1.900",
+          "texto": "kilo · Estuco plástico"
+        },
+        {
+          "cifra": "$180.000",
+          "texto": "cuñete · Pintura tipo 1 blanca"
+        },
+        {
+          "cifra": "$130.000",
+          "texto": "cuñete · Pintura tipo 2"
+        }
+      ],
+      "url": "https://wa.me/573108738076?text=Hola%2C%20vi%20su%20anuncio%20en%20Econom%C3%ADa%20Santander%20y%20quiero%20cotizar%20Graniplast%2C%20estuco%20o%20pintura.",
+      "cta": "Cotice por WhatsApp",
+      "activo": true,
+      "imagen": "/assets/ad-puerto-hernandez.jpg",
+      "tipo": "estandar",
+      "id": "puerto-hernandez",
+      "marca": "Proyectos Puerto Hernández S.A.S."
+    },
+    {
+      "categorias": [
+        "Portada",
         "Inversión",
         "Educación financiera",
         "Empleo",
