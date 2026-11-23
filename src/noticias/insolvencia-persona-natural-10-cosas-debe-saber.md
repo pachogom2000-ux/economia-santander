@@ -1,22 +1,27 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Insolvencia de persona natural: 10 cosas que debe saber"
 date: 2026-11-23T07:00:00.000-05:00
 categoria: Glosario y guías
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: "Requisitos, costos, qué pasa con los embargos, las libranzas, los codeudores y Datacrédito: diez puntos antes de pedir la insolvencia de persona natural."
+excerpt: "Requisitos, costos, qué pasa con los embargos, las libranzas, los
+  codeudores y Datacrédito: diez puntos antes de pedir la insolvencia de persona
+  natural."
 autor: Francisco Gómez - Director
-imagenCredito: "Foto: Economía Santander"
+imagen: /assets/uploads/insolvencia-persona-natural.webp
+imagenAlt: Personas revisando sus finanzas en proceso de insolvencia personal
+imagenTitle: Estas son 10 cosas que debe saber antes de iniciar un proceso de
+  insolvencia personal.
+imagenPie: Pixabay/u_c48rf6ybx8
+imagenCredito: Pixabay/u_c48rf6ybx8
 guia: true
 tags: noticias
 ---
-**BORRADOR · NO PUBLICAR.** Pendiente: la tercera cita de Darwin Hernández (punto 10), confirmar el plazo para pedir una nueva insolvencia y subir la imagen destacada. Borrar este párrafo antes de publicar.
-
 La insolvencia de persona natural no comerciante permite negociar todas las deudas en un solo acuerdo cuando una persona ya no puede pagarlas. Desde la **Ley 2445 de 2025**, que reformó el procedimiento en febrero de ese año, tiene reglas nuevas.
 
-Estas son diez cosas que conviene saber antes de iniciarla, con la orientación del abogado **Darwin Hernández**, fundador de **Hernández & Jaimes Abogados-Contadores Consultores**, en Bucaramanga.
+Estas son diez cosas que conviene saber antes de iniciarla, con la orientación del abogado **Darwin Hernández**, fundador de **[Hernández & Jaimes Abogados](https://wa.me/573156092288?text=Hola%2C%20vi%20su%20anuncio%20en%20Econom%C3%ADa%20Santander%20y%20quiero%20agendar%20una%20asesor%C3%ADa%20sobre%20insolvencia.)-Contadores Consultores**, en Bucaramanga.
 
 ## 1. Es para personas sin negocio, y ahora también para pequeños comerciantes
 
@@ -32,7 +37,7 @@ Hay que tener **dos o más obligaciones** vencidas por **más de 90 días** con 
 
 Para probar la cesación de pagos no hace falta un certificado: la declaración del deudor se entiende hecha bajo la gravedad del juramento. Mentir en ella tiene consecuencias legales.
 
-"Debe tener claridad y seguridad principalmente de los bienes que está relacionando, al igual que de las obligaciones a cargo. Omitir u ocultar información puede ser causal de nulidad del proceso de insolvencia", advierte **Darwin Hernández**.
+"Debe tener claridad y seguridad principalmente de los bienes que está relacionando, al igual que de las obligaciones a cargo. Omitir u ocultar información puede ser causal de nulidad del proceso de insolvencia", advierte **Darwin Hernández, gerente general de [Hernández y Jaimes](https://www.instagram.com/abogadoshyj/) Abogados-Contadores-Consultores**.
 
 ## 4. Se tramita ante un conciliador o una notaría, también en forma virtual
 
@@ -48,9 +53,9 @@ Los **consultorios jurídicos** de las universidades pueden adelantar el trámit
 
 Una vez aceptada la solicitud, no pueden iniciarse nuevos procesos de cobro contra el deudor y se suspenden los que estaban en curso.
 
-También se suspenden los **descuentos de nómina**, los pagos por **libranza** y cualquier débito automático a favor de los acreedores. La única excepción son las **obligaciones alimentarias**.
+Se suspenderán los descuentos de nómina o de productos financieros, pagos por libranza o cualquier otra forma de prerrogativa relacionada con el pago o abono automático o directo del acreedor o de mandatario suyo que se haya pactado contractualmente o que disponga la ley, excepto los relacionados con las obligaciones alimentarias del deudor. 
 
-Si un pagador o un acreedor sigue descontando, ese cobro no tiene efecto: el conciliador les ordena devolver de inmediato lo descontado, y responden juntos por esa devolución. El acreedor, además, se expone a sanciones.
+Los actos que se ejecuten en contravención a esta disposición serán ineficaces de pleno derecho, **sanción que será puesta en conocimiento del pagador y del acreedor del caso por el conciliador**, junto con la orden de devolución inmediata al deudor de las sumas pagadas o descontadas, para cuyo efecto ellos serán solidariamente responsables a partir del momento en que recibieron la comunicación. **Adicionalmente, se impondrán al acreedor las sanciones previstas.**
 
 "Puede iniciar una nueva vida financiera organizada, con tranquilidad emocional, familiar y personal", dice **Hernández** sobre lo que cambia para un cliente cuando le aceptan la solicitud.
 
@@ -70,9 +75,9 @@ Cuánto dura ese reporte depende de cómo terminó el trámite y en qué estado 
 
 ## 10. Si el acuerdo fracasa, viene la liquidación
 
-Si no hay acuerdo o el deudor lo incumple, el caso pasa al **juez civil municipal o del circuito**, según la cuantía de las obligaciones. La ley pone además un plazo antes de poder pedir una nueva insolvencia. **[VERIFICAR: plazo vigente, artículo 574 del CGP]**
+Si no hay acuerdo o el deudor lo incumple, el caso pasa al **juez civil municipal o del circuito**, según la cuantía de las obligaciones. La ley pone además un plazo antes de poder pedir una nueva insolvencia.
 
-**[CITA DE DARWIN HERNÁNDEZ — pendiente]** Pregunta: ¿Qué hace la diferencia entre un acuerdo de pago que se cumple y uno que termina en liquidación?
+Por último, Hernández Alcocer recomienda asesorarse de firmas expertas como Hernández y Jaimes Abogados-Contadores y Consultores, toda vez que un proceso de insolvencia de persona natural no comerciante necesita de trámites que son difíciles de manejar por parte de una persona del común. Si necesita asesoría personalizada, solicite una cita sin costo a través del [Whatsapp +57 315 6092288.](https://wa.me/573156092288?text=Hola%2C%20vi%20su%20anuncio%20en%20Econom%C3%ADa%20Santander%20y%20quiero%20agendar%20una%20asesor%C3%ADa%20sobre%20insolvencia.)
 
 Para revisar si su nivel de deuda todavía es manejable, consulte la guía sobre [cuánto puede deber un hogar santandereano](/noticias/deuda-sana-capacidad-pago-santander/) y el [calendario financiero 2027 para planear los gastos mes a mes](/noticias/calendario-financiero-2027-gastos-mes-a-mes/).
 
