@@ -1,16 +1,15 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Estafas con Renta Ciudadana: 4 modalidades en Santander"
 date: 2026-11-23T07:00:00.000-05:00
 categoria: Educación financiera
 chipTipo: recirc
 chipLabel: "Fuente: Prosperidad Social"
-excerpt: Prosperidad Social identificó cuatro formas de estafa en Santander,
-  con bonos falsos y llamadas que piden datos o dinero a cambio de un
-  subsidio.
+excerpt: Prosperidad Social identificó cuatro formas de estafa en Santander, con
+  bonos falsos y llamadas que piden datos o dinero a cambio de un subsidio.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-estafas-renta-ciudadana-santander.jpg
+imagen: /assets/uploads/estafa-dps-santander-alerta.webp
 imagenAlt: Persona revisando un mensaje sospechoso en el celular
 imagenTitle: Alerta de Prosperidad Social por estafas y suplantación en Santander
 imagenPie: Prosperidad Social identificó cuatro modalidades de estafa y
