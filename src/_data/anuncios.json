@@ -7,7 +7,9 @@
         "Empleo",
         "Nacional",
         "Comercio y consumo",
-        "Emprendimiento y pymes"
+        "Emprendimiento y pymes",
+        "Agro",
+        "Industria"
       ],
       "texto": "Fabricamos <strong>Graniplast</strong>, <strong>estuco plástico</strong> y <strong>pinturas</strong> en Girón. <strong>Distribuimos a todo el país.</strong>",
       "tema": "ad-ph",
@@ -47,7 +49,8 @@
         "Empleo",
         "Glosario y guías",
         "Impuestos y regulación",
-        "Nacional"
+        "Nacional",
+        "Inversión"
       ],
       "ctaSecundario": "Síganos en Instagram",
       "texto": "Tramitamos procesos de <strong>insolvencia de persona natural no comerciante</strong> para reorganizar todas sus deudas en un solo acuerdo de pago.",
