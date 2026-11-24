@@ -1,17 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Ley de Rescate: ICP le da 39 sobre 100 en libertad"
 date: 2026-11-24T07:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: recirc
 chipLabel: "Fuente: Instituto de Ciencia Política (ICP)"
-excerpt: El Instituto de Ciencia Política calificó la Ley de Rescate con 39
-  de 100 en libertad económica y advierte que el contribuyente paga el
-  ajuste.
+excerpt: El Instituto de Ciencia Política calificó la Ley de Rescate con 39 de
+  100 en libertad económica y advierte que el contribuyente paga el ajuste.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-icp-ley-rescate-libertad-economica.jpg
-imagenAlt: Documentos y calculadora sobre un análisis de política fiscal
+imagen: /assets/uploads/dolar-pixabay-geralt.webp
+imagenAlt: Análisis del Instituto de Ciencia Política sobre la Ley de Rescate Económico
 imagenTitle: Análisis del Instituto de Ciencia Política sobre la Ley de Rescate Económico
 imagenPie: El ICP califica la Ley de Rescate con 39 de 100 puntos en su
   Indicador de Afinidad con la Libertad Económica.
@@ -38,11 +37,11 @@ El Gobierno presenta la ley como un esfuerzo que descansa sobre todo en el gasto
 
 <div class="tabla-wrap">
 
-| Componente | 2028 | 2030 |
-| ---------- | ---- | ---- |
-| Impuestos netos | 1,86% del PIB | 1,91% del PIB |
+| Componente             | 2028          | 2030          |
+| ---------------------- | ------------- | ------------- |
+| Impuestos netos        | 1,86% del PIB | 1,91% del PIB |
 | Cargas sobre la nómina | 0,78% del PIB | 0,84% del PIB |
-| Recortes de gasto | 0,74% del PIB | 1,01% del PIB |
+| Recortes de gasto      | 0,74% del PIB | 1,01% del PIB |
 
 </div>
 
@@ -70,7 +69,9 @@ El propio Ministerio de Hacienda calcula que el contrabando ya representa 22,8% 
 
 ## ¿Qué pide el ICP?
 
-El instituto sostiene que la ley debe aprobarse, pero no en bloque. Pide mantener y fortalecer los recortes de personal, contratación y compras, la reducción de la tarifa de renta de las sociedades, el alivio al impuesto al patrimonio y la derogación del impuesto a los plásticos de un solo uso. Y pide sacar del texto el nuevo perdón tributario, el régimen especial para la gran inversión, las mayores cargas sobre la nómina y la indexación automática de los impuestos a licores, cervezas y cigarrillos por encima de la inflación.
+El instituto sostiene que la ley debe aprobarse, pero no en bloque. Pide mantener y fortalecer los recortes de personal, contratación y compras, la reducción de la tarifa de renta de las sociedades, el alivio al impuesto al patrimonio y la derogación del impuesto a los plásticos de un solo uso. 
+
+Y pide sacar del texto el nuevo perdón tributario, el régimen especial para la gran inversión, las mayores cargas sobre la nómina y la indexación automática de los impuestos a licores, cervezas y cigarrillos por encima de la inflación.
 
 ## La meta de fondo: déficit cero
 
