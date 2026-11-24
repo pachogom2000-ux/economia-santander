@@ -36,12 +36,12 @@ permalink: /pico-y-placa/
   </div>
 
   <h2 id="rotacion">Dígitos de lunes a viernes</h2>
-  <p>Aplica al <b>último dígito de la placa</b>, de <b>6:00 a. m. a 8:00 p. m.</b> en jornada continua, días hábiles. Esta rotación rige <b>del 6 de julio al 3 de octubre de 2026</b>:</p>
+  <p>Aplica al <b>último dígito de la placa</b>, de <b>6:00 a. m. a 8:00 p. m.</b> en jornada continua, días hábiles. Esta rotación rige <b>del 5 de octubre al 31 de diciembre de 2026</b>:</p>
   <div class="tabla-scroll">
     <table class="pyp-tabla" data-pyp-semana>
       <thead><tr><th>Día</th><th>No circulan las placas terminadas en</th></tr></thead>
       <tbody>
-        {% set rotacion = bga.rotaciones[0] %}
+        {% set rotacion = bga.rotaciones[1] %}
         <tr data-dia="1"><td>Lunes</td><td><b>{{ rotacion.lunes }}</b></td></tr>
         <tr data-dia="2"><td>Martes</td><td><b>{{ rotacion.martes }}</b></td></tr>
         <tr data-dia="3"><td>Miércoles</td><td><b>{{ rotacion.miercoles }}</b></td></tr>
@@ -50,7 +50,7 @@ permalink: /pico-y-placa/
       </tbody>
     </table>
   </div>
-  <p class="pyp-nota">Desde el <b>lunes 5 de octubre de 2026</b> y hasta fin de año cambia la rotación: lunes {{ bga.rotaciones[1].lunes }}, martes {{ bga.rotaciones[1].martes }}, miércoles {{ bga.rotaciones[1].miercoles }}, jueves {{ bga.rotaciones[1].jueves }} y viernes {{ bga.rotaciones[1].viernes }}. Los domingos no hay restricción programada en la resolución.</p>
+  <p class="pyp-nota">Hasta el <b>sábado 3 de octubre de 2026</b> rigió la rotación anterior: lunes {{ bga.rotaciones[0].lunes }}, martes {{ bga.rotaciones[0].martes }}, miércoles {{ bga.rotaciones[0].miercoles }}, jueves {{ bga.rotaciones[0].jueves }} y viernes {{ bga.rotaciones[0].viernes }}. Los domingos no hay restricción programada en la resolución.</p>
 
   <h2 id="sabados">Sábados: rotación propia, de 9:00 a. m. a 1:00 p. m.</h2>
   <p>El sábado <b>no</b> usa el dígito del día de semana: tiene su propia rotación, sábado por sábado. Calendario verificado en la resolución (a veces coincide con el de un día de semana, y no es error):</p>
@@ -64,8 +64,6 @@ permalink: /pico-y-placa/
       </tbody>
     </table>
   </div>
-  <p class="pyp-nota">El calendario de sábados de la rotación de octubre a diciembre se añadirá cuando se verifique contra la resolución.</p>
-
   <h2 id="motos">¿Las motos tienen pico y placa?</h2>
   <p><b>Sí.</b> Las motocicletas están sujetas a la misma restricción, por el <b>último dígito numérico</b> de la placa, sin contar la letra final (Parágrafo Segundo de la resolución).</p>
 
@@ -109,7 +107,7 @@ permalink: /pico-y-placa/
   <p>Infringir el pico y placa cuesta <b>15 salarios mínimos diarios legales vigentes (SMDLV)</b> más la <b>inmovilización</b> del vehículo. Ojo: algunos medios dicen "salarios mínimos mensuales" — es un error, la sanción del Código de Tránsito se liquida en salarios <b>diarios</b>.</p>
   <h2 id="festivos">Festivos</h2>
   <p>En <b>festivo nacional no hay pico y placa</b>, ni en Bucaramanga ni en su área metropolitana. La Resolución 854 restringe en "días hábiles", y un festivo no lo es. Tampoco rige domingos.</p>
-  <p>El más cercano es el <b>viernes 7 de agosto</b>, Batalla de Boyacá: ese día circulan todas las placas. La restricción vuelve el <b>sábado 8</b>, en el horario de 9:00 a 13:00 y con los dígitos de la tabla de sábados.</p>
+  <p>El más cercano es el <b>martes 8 de diciembre</b>, Inmaculada Concepción: ese día circulan todas las placas. La restricción vuelve el <b>miércoles 9</b>, con los dígitos de la tabla de entre semana.</p>
   <p>Festivos que quedan de 2026:</p>
   <ul class="pyp-lista">
   {%- for f in picoyplaca.festivos %}
@@ -120,7 +118,7 @@ permalink: /pico-y-placa/
 
   <div class="pyp-aviso">
     <p><b>Aviso importante.</b> Esta página es un servicio informativo y no reemplaza los actos administrativos oficiales. La fuente que manda es la <b>Resolución 854 del 30 de diciembre de 2025</b> de la Dirección de Tránsito de Bucaramanga (y, para taxis, la Resolución 041 de 2023), junto con los actos propios de Floridablanca, Girón y Piedecuesta, que cada autoridad puede modificar o suspender en cualquier momento. Antes de sacar su vehículo, confirme en <a href="https://transitobucaramanga.gov.co" target="_blank" rel="noopener">transitobucaramanga.gov.co</a> o en el teléfono (607) 680 9966.</p>
-    <p>Información verificada contra las fuentes oficiales el <b>31 de julio de 2026</b>. La rotación aquí publicada rige hasta el <b>sábado 3 de octubre de 2026</b>; desde el lunes 5 de octubre cambian los dígitos (la tabla nueva ya está arriba). Una curiosidad que explica esta página: la fuente oficial publica la programación solo como PDF escaneado e imágenes, sin texto legible — por eso este portal la transcribe.</p>
+    <p>Información verificada contra las fuentes oficiales el <b>24 de noviembre de 2026</b>. La rotación aquí publicada (Rotación 04) rige del <b>5 de octubre al 31 de diciembre de 2026</b>. Una curiosidad que explica esta página: la fuente oficial publica la programación solo como PDF escaneado e imágenes, sin texto legible — por eso este portal la transcribe.</p>
   </div>
 </section>
 
