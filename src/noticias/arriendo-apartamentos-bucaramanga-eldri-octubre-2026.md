@@ -41,14 +41,34 @@ El índice arranca en 100 en diciembre de 2018. En octubre de 2026, los apartame
 
 En el total de las diez ciudades, los apartamentos van en 150,1 y las casas en 163,8. Es decir, en Bucaramanga el arriendo de apartamentos subió unos 10 puntos más que el promedio desde 2018.
 
+En el país, el arriendo de casas subió **9,4%**, la cifra más alta desde diciembre de 2024, según el informe.
+
+## ¿Y las oficinas y los locales?
+
+Las **oficinas** de Bucaramanga tuvieron la segunda alza del país: **13,4%** anual, solo por detrás de **Manizales** (26,8%) y casi el doble del promedio nacional (7,5%).
+
+<div class="tabla-wrap">
+
+| Tipo de inmueble | Bucaramanga | Total 10 ciudades |
+| --- | --- | --- |
+| **Oficinas** | **13,4%** | 7,5% |
+| Locales comerciales | 6,4% | 5,7% |
+| Bodegas | 6,3% | 9,4% |
+
+</div>
+
+Los **locales** subieron un poco más que el promedio y las **bodegas**, menos. En el país, los tres tipos de inmueble aceleraron frente a septiembre, sobre todo las bodegas, que subieron 2,4 puntos en un mes.
+
+Para el comerciante, eso es costo fijo. Una oficina que se arrendaba en $3.000.000 hace un año hoy cuesta cerca de **$3.402.000**.
+
 ## ¿Cuánto le pueden subir a usted?
 
-Depende del contrato. El Eldri mide lo que se pacta en **contratos nuevos**, donde el canon es libre. Si usted **renueva** con el mismo propietario, el aumento no puede superar el IPC del año anterior: **5,10%** en 2026, según la Ley 820 de 2003. El detalle está en la guía sobre [cuánto puede subir el arriendo](/noticias/arriendo-bucaramanga-cuanto-pagar/).
+Depende del contrato. Si usted **renueva** con el mismo propietario, el aumento no puede superar el IPC del año anterior: **5,10%** en 2026, según la Ley 820 de 2003. El detalle está en la guía sobre [cuánto puede subir el arriendo](/noticias/arriendo-bucaramanga-cuanto-pagar/). En un contrato nuevo, el canon se pacta libremente.
 
 Para el que busca dónde mudarse, el apartamento mediano en arriendo se ofrece en **$2.300.000** al mes en Bucaramanga, con barrios desde $800.000 hasta $4,8 millones, según la nota sobre [el barrio más barato y el más caro para arrendar](/noticias/arriendo-bucaramanga-barrio-mas-barato-mas-caro/).
 
 ## ¿Qué mide el Eldri?
 
-Es el índice de arriendos de **Visión Davivienda**, con información de **El Libertador**. Cubre inmuebles de **estratos 4, 5 y 6** en diez ciudades, así que no refleja lo que pasa en los estratos 1, 2 y 3, donde vive la mayoría de los arrendatarios.
+Es el índice de arriendos de **Visión Davivienda** y **El Libertador**. Se calcula con la mediana del canon de los inmuebles que tienen póliza de arrendamiento con El Libertador en diez ciudades y sus municipios vecinos. En vivienda solo incluye **estratos 4, 5 y 6**, así que no refleja lo que pasa en los estratos 1, 2 y 3, donde vive la mayoría de los arrendatarios. Oficinas, locales y bodegas se miden sin restricción de estrato.
 
-*Fuente: Visión Davivienda con información de El Libertador, Eldri, inmuebles residenciales por ciudades, octubre de 2026 ([informe](https://vision.davivienda.com/tendencias-sectoriales/inmobiliario/arriendos-inmuebles-no-residenciales-repuntan-octubre-1126-IN-ELRI)). Las conversiones a pesos y las comparaciones con la inflación son cálculos de Economía Santander.*
+*Fuente: Visión Davivienda, "Oficinas, locales y bodegas registran mayores aumentos en sus arriendos", de Juan David Jaramillo y Cristian Rincón, 19 de noviembre de 2026, con información de El Libertador ([informe](https://vision.davivienda.com/tendencias-sectoriales/inmobiliario/arriendos-inmuebles-no-residenciales-repuntan-octubre-1126-IN-ELRI)). Las conversiones a pesos y las comparaciones con la inflación son cálculos de Economía Santander.*
