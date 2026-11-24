@@ -18,7 +18,7 @@ imagenPie: David Mora, estudiante de ingeniería (principal) y Ray Ardila (abajo
 imagenCredito: UTS
 tags: noticias
 ---
-**David Mora**, integrante del **Semillero de Investigación en Tecnologías de la Construcción de Obras Civiles (SITCOC)**, de las **Unidades Tecnológicas de Santander (UTS)**, campus Piedecuesta, obtuvo el **segundo lugar** en la categoría de Ingenierías del **Encuentro Internacional de Semilleros de Investigación**, realizado del 18 al 20 de noviembre en **Vitória, Brasil**. El logro también corresponde al ingeniero y docente Ray Ardila Cubillos (abajo a la izquierda en la imagen), director del semillero de investigación en tecnología de construcción de obras civiles SITCOC. 
+**David Mora**, integrante del **Semillero de Investigación en Tecnologías de la Construcción de Obras Civiles (SITCOC)**, de las **Unidades Tecnológicas de Santander (UTS)**, campus Piedecuesta, obtuvo el **segundo lugar** en la categoría de Ingenierías del **Encuentro Internacional de Semilleros de Investigación**, realizado del 18 al 20 de noviembre en **Vitória, Brasil**. El logro también corresponde al ingeniero y docente Ray Ardila Cubillos (abajo a la derecha en la imagen), director del semillero de investigación en tecnología de construcción de obras civiles SITCOC. 
 
 ***Siga leyendo: [Vías de Santander: $11,8 billones y 50 km recortados](https://economiasantander.com/noticias/vias-santander-obras-trabadas-veeduria/)***
 
@@ -36,7 +36,7 @@ El trabajo tuvo un recorrido progresivo antes de llegar a Brasil: inició en un 
 
 ## Qué significa para Piedecuesta y Santander
 
-Según la Ray Ardila, líder del semillero SITCOC, el logro trasciende el reconocimiento individual: evidencia el potencial de la investigación formativa para estudiar problemáticas del territorio y vincula a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento departamentales, nacionales e internacionales.
+Según Ray Andrés Ardila, líder del semillero SITCOC, el logro trasciende el reconocimiento individual: evidencia el potencial de la investigación formativa para estudiar problemáticas del territorio y vincula a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento departamentales, nacionales e internacionales.
 
 "También destaca la importancia de vincular a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento e investigación departamentales, nacionales e internacionales, **propiciando el intercambio de experiencias, el fortalecimiento de capacidades y la proyección de soluciones locales** hacia escenarios globales", resaltó Ardila Cubillos.
 
