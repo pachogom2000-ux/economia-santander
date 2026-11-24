@@ -36,7 +36,7 @@ El trabajo tuvo un recorrido progresivo antes de llegar a Brasil: inició en un 
 
 ## Qué significa para Piedecuesta y Santander
 
-Según la Ray Ardila, líder del semillero SITCOC, el logro trasciende el reconocimiento individual: evidencia el potencial de la investigación formativa para estudiar problemáticas del territorio y vincula a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento departamentales, nacionales e internacionales.
+Según Ray Andrés Ardila, líder del semillero SITCOC, el logro trasciende el reconocimiento individual: evidencia el potencial de la investigación formativa para estudiar problemáticas del territorio y vincula a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento departamentales, nacionales e internacionales.
 
 "También destaca la importancia de vincular a jóvenes talentos de Piedecuesta y Santander con redes de conocimiento e investigación departamentales, nacionales e internacionales, **propiciando el intercambio de experiencias, el fortalecimiento de capacidades y la proyección de soluciones locales** hacia escenarios globales", resaltó Ardila Cubillos.
 
