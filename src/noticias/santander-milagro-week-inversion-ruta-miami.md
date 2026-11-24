@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: true
-title: "Santander mostró US$1.489 millones en proyectos en Nueva York"
+title: "Santander llevó US$1.489 millones en proyectos a Nueva York"
 date: 2026-11-24T07:00:00.000-05:00
 categoria: Inversión
 chipTipo: recirc
