@@ -47,7 +47,7 @@ En la reunión estuvieron **Felipe Gómez**, vicepresidente de Sostenibilidad y 
 
 "La recuperación de la ruta directa Bucaramanga–Miami representaría un avance importante para la competitividad de Santander. Esta conexión facilitaría los viajes de negocios y la llegada de visitantes internacionales", dijo Velasco.
 
-El aeropuerto **Palonegro** cerró 2025 con más de **75.000 viajeros internacionales**, según cifras citadas en la nota sobre [el turismo en Santander](/noticias/turismo-santander-hoteleria-2026/). La gestión de la ruta la acompañan Aeropuertos de Oriente, la Alcaldía de Bucaramanga, la Gobernación y los gremios. \[VERIFICAR: desde cuándo no opera la ruta directa]
+El aeropuerto **Palonegro** cerró 2025 con más de **75.000 viajeros internacionales**, según cifras citadas en la nota sobre [el turismo en Santander](/noticias/turismo-santander-hoteleria-2026/). La gestión de la ruta la acompañan Aeropuertos de Oriente, la Alcaldía de Bucaramanga, la Gobernación y los gremios.
 
 ## ¿Qué sigue?
 
