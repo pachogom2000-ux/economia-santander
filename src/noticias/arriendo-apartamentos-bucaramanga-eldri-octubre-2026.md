@@ -1,15 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Arriendo en Bucaramanga: apartamentos, segunda alza del país"
 date: 2026-11-25T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Visión Davivienda"
 excerpt: El arriendo de apartamentos en Bucaramanga subió 10,3% en un año, la
-  segunda alza entre diez ciudades. El de casas, 11,6%, según el Eldri de octubre.
+  segunda alza entre diez ciudades. El de casas, 11,6%, según el Eldri de
+  octubre.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/arriendo-pixabay-mastersenaiper.webp
+imagen: /assets/uploads/arriendo-bucaramanga.webp
 imagenAlt: Firma de un contrato de arrendamiento de vivienda en Bucaramanga
 imagenTitle: Arriendo de apartamentos y casas en Bucaramanga, octubre de 2026
 imagenPie: El arriendo de apartamentos en Bucaramanga subió 10,3% anual en
@@ -49,11 +50,11 @@ Las **oficinas** de Bucaramanga tuvieron la segunda alza del país: **13,4%** an
 
 <div class="tabla-wrap">
 
-| Tipo de inmueble | Bucaramanga | Total 10 ciudades |
-| --- | --- | --- |
-| **Oficinas** | **13,4%** | 7,5% |
-| Locales comerciales | 6,4% | 5,7% |
-| Bodegas | 6,3% | 9,4% |
+| Tipo de inmueble    | Bucaramanga | Total 10 ciudades |
+| ------------------- | ----------- | ----------------- |
+| **Oficinas**        | **13,4%**   | 7,5%              |
+| Locales comerciales | 6,4%        | 5,7%              |
+| Bodegas             | 6,3%        | 9,4%              |
 
 </div>
 
@@ -70,5 +71,3 @@ Para el que busca dónde mudarse, el apartamento mediano en arriendo se ofrece e
 ## ¿Qué mide el Eldri?
 
 Es el índice de arriendos de **Visión Davivienda** y **El Libertador**. Se calcula con la mediana del canon de los inmuebles que tienen póliza de arrendamiento con El Libertador en diez ciudades y sus municipios vecinos. En vivienda solo incluye **estratos 4, 5 y 6**, así que no refleja lo que pasa en los estratos 1, 2 y 3, donde vive la mayoría de los arrendatarios. Oficinas, locales y bodegas se miden sin restricción de estrato.
-
-*Fuente: Visión Davivienda, "Oficinas, locales y bodegas registran mayores aumentos en sus arriendos", de Juan David Jaramillo y Cristian Rincón, 19 de noviembre de 2026, con información de El Libertador ([informe](https://vision.davivienda.com/tendencias-sectoriales/inmobiliario/arriendos-inmuebles-no-residenciales-repuntan-octubre-1126-IN-ELRI)). Las conversiones a pesos y las comparaciones con la inflación son cálculos de Economía Santander.*
