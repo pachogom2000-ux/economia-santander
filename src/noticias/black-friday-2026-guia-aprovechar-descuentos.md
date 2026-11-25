@@ -1,20 +1,21 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Black Friday 2026: guía para comprar bien este viernes"
 date: 2026-11-25T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: El Black Friday es este viernes 27 de noviembre, con el dólar en $3.592.
-  Cómo comprar seguro, qué cobros revisar en compras afuera y qué derechos tiene.
+excerpt: El Black Friday es este viernes 27 de noviembre, con el dólar en
+  $3.592. Cómo comprar seguro, qué cobros revisar en compras afuera y qué
+  derechos tiene.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/celular-tookapic.webp
-imagenAlt: Persona revisa una compra en línea desde el celular
+imagen: /assets/uploads/cajera-centro-de-bucaramanga.webp
+imagenAlt: Persona hace una compra en este Black Friday 2026
 imagenTitle: Guía para aprovechar el Black Friday 2026 en Colombia
 imagenPie: El Black Friday de 2026 es el viernes 27 de noviembre; en 2025 el
   gasto de los hogares ese fin de semana subió 85%, según BBVA Research.
-imagenCredito: Pixabay - Tookapic. Editada por Economía Santander.
+imagenCredito: Economía Santander
 tags: noticias
 ---
 El **Black Friday** es este **viernes 27 de noviembre**, y llega con un dato que cambia las cuentas: el dólar quedó hoy en **$3.592,03**, según la TRM oficial. Desde el 20 de noviembre ha subido **5,2%**. Una compra en una tienda de Estados Unidos sale hoy más cara que hace una semana, aunque el descuento sea el mismo.
@@ -29,11 +30,11 @@ Lo que más creció no fueron los televisores:
 
 <div class="tabla-wrap">
 
-| Categoría | Aumento del gasto frente a un fin de semana normal |
-| --- | --- |
-| Artículos para el hogar | **105%** |
-| Alimentos | **90%** |
-| Gasto total de los hogares | 85% |
+| Categoría                  | Aumento del gasto frente a un fin de semana normal |
+| -------------------------- | -------------------------------------------------- |
+| Artículos para el hogar    | **105%**                                           |
+| Alimentos                  | **90%**                                            |
+| Gasto total de los hogares | 85%                                                |
 
 </div>
 
@@ -67,9 +68,7 @@ Para no caer en tiendas falsas, que copian el diseño de las reales, están las 
 
 ## Sus derechos si algo sale mal
 
-- **Retracto:** en una compra a distancia, usted tiene **cinco días hábiles** desde la entrega para devolver el producto sin dar explicaciones, y le deben reintegrar el dinero (artículo 47 de la Ley 1480 de 2011).
-- **Garantía:** si el vendedor no fija otra, dura **un año** para productos nuevos. Si la falla se repite después de una reparación, usted puede escoger la devolución del dinero (artículos 8 y 11).
+* **Retracto:** en una compra a distancia, usted tiene **cinco días hábiles** desde la entrega para devolver el producto sin dar explicaciones, y le deben reintegrar el dinero (artículo 47 de la Ley 1480 de 2011).
+* **Garantía:** si el vendedor no fija otra, dura **un año** para productos nuevos. Si la falla se repite después de una reparación, usted puede escoger la devolución del dinero (artículos 8 y 11).
 
 No confunda los dos plazos. Es lo que le pasó a un comprador que tardó dos años en recuperar su plata, como se contó en la nota sobre [el reclamo a Samsung](/noticias/reclamo-samsung-sic-dos-anos-consumidor/).
-
-*Fuentes: BBVA Research, citado por Tetra Pak (noviembre de 2026); ARQ, comunicado "¿Va a realizar compras internacionales para el Black Friday?" (noviembre de 2026); Cámara Colombiana de Comercio Electrónico; Mercado Libre; Ley 1480 de 2011; TRM del 25 de noviembre de 2026 certificada por la Superintendencia Financiera. Los cálculos en pesos son de Economía Santander.*
