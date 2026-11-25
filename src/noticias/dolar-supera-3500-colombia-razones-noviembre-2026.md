@@ -1,24 +1,23 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Dólar supera los $3.500 en Colombia: tres razones"
-date: 2026-11-24T07:00:00.000-05:00
+date: 2026-11-25T07:00:00.000-05:00
 categoria: Indicadores económicos
 chipTipo: recirc
 chipLabel: "Fuente: Infobae"
-excerpt: El dólar cerró el 23 de noviembre en $3.506,54, su nivel más alto
-  desde junio. La Ley de Rescate, el petróleo y la Fed explican la fuerte
-  subida.
+excerpt: El dólar cerró el 24 de noviembre en $3.525,78, su nivel más alto desde
+  junio. La Ley de Rescate, el petróleo y la Fed explican la fuerte subida.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-dolar-supera-3500-noviembre-2026.jpg
-imagenAlt: Billetes de dólares y pesos colombianos sobre una mesa
+imagen: /assets/uploads/dolar-alza-geralt-dollars-pixabay.webp
+imagenAlt: Billetes de dólares sobre una mesa
 imagenTitle: El dólar supera los $3.500 en Colombia, noviembre de 2026
-imagenPie: El dólar cerró el 23 de noviembre en Colombia con un promedio de
-  $3.506,54, su nivel más alto desde junio.
+imagenPie: El dólar cerró el 24 de noviembre en Colombia con un promedio de
+  $3.576, su nivel más alto desde junio.
 imagenCredito: Archivo particular
 tags: noticias
 ---
-El dólar cerró la jornada del **23 de noviembre** en Colombia con un promedio de **$3.506,54** en la plataforma Set-FX, su nivel más alto desde **junio de 2026**. La Tasa Representativa del Mercado (TRM) quedó en **$3.461,92**, según reportó Infobae.
+El dólar cerró la jornada del **24 de noviembre** en Colombia con un promedio de **$3.591,87** en la plataforma Set-FX, su nivel más alto desde **junio de 2026**. La Tasa Representativa del Mercado (TRM) quedó en **$3.592,03**, según lo establece la Superintendencia Financiera de Colombia (SFC).
 
 ## ¿Qué tan rápido subió?
 
@@ -62,6 +61,6 @@ Londoño Tapia proyecta un rango entre **$3.420 y $3.540** para la última seman
 
 Esta subida ya superó, con creces, la proyección que [Visión Davivienda había dado el 16 de noviembre](/noticias/dolar-colombia-proyeccion-fin-de-ano-2026-davivienda/): un promedio de $3.263 para noviembre, con una banda de hasta $3.437. El dólar ya cerró por encima de ese techo.
 
-Esa nota anterior explicaba que un **peso fuerte** perjudica al caficultor santandereano, porque le deja menos pesos por la misma carga vendida afuera. La situación ahora es la contraria: con un peso más débil, el mecanismo trabajaría a favor del productor, dejándole más pesos por cada dólar que recibe por su café. Frente a eso, sin embargo, Corficolombiana recortó 6% sus proyecciones de exportación de café para 2026 y 2027, sin que las fuentes consultadas precisen si ese ajuste está relacionado con el tipo de cambio o con otros factores del mercado cafetero.
+Esa nota anterior explicaba que un **peso fuerte** perjudica al caficultor santandereano, porque le deja menos pesos por la misma carga vendida afuera. La situación ahora es la contraria: con un peso más débil, el mecanismo trabajaría a favor del productor, dejándole más pesos por cada dólar que recibe por su café. 
 
-*Fuentes: Infobae, "Dólar hoy en Colombia: la tasa de cambio tuvo una fuerte subida al cierre del 23 de noviembre y ya se cotiza por encima de los $3.500", 23 de noviembre de 2026; e Infobae, "Precio del dólar en Colombia: no para de subir y así cerraría noviembre de 2026 debido a la ley de rescate del Gobierno y del valor del petróleo", 22 de noviembre de 2026. Ambos artículos firmados por Juan Escobar Fernández.*
+Frente a eso, sin embargo, Corficolombiana recortó 6% sus proyecciones de exportación de café para 2026 y 2027, sin que las fuentes consultadas precisen si ese ajuste está relacionado con el tipo de cambio o con otros factores del mercado cafetero.
