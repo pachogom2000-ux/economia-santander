@@ -1,16 +1,17 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Vivienda nueva en Bucaramanga sube menos que en el país"
+eleventyExcludeFromCollections: false
+title: Vivienda nueva en Bucaramanga sube menos que en el país
 date: 2026-11-26T07:00:00.000-05:00
 categoria: Construcción
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: El precio de la vivienda nueva en Bucaramanga subió 0,67% en el tercer
-  trimestre, contra 2,98% del país. En estratos 1 a 3 baja 8,24% en el año corrido.
+  trimestre, contra 2,98% del país. En estratos 1 a 3 baja 8,24% en el año
+  corrido.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
-imagenAlt: Vista panorámica de Bucaramanga y su área metropolitana
+imagen: /assets/uploads/arriendo-santander.webp
+imagenAlt: precio de viviends nueva en Bucaramanga 2026
 imagenTitle: Precio de la vivienda nueva en Bucaramanga, tercer trimestre de 2026
 imagenPie: El precio de la vivienda nueva en el área metropolitana de
   Bucaramanga subió 8,90% en un año, por debajo del 9,97% nacional.
