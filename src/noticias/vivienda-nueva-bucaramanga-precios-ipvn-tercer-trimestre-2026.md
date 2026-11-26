@@ -7,7 +7,7 @@ categoria: Construcción
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: El precio de la vivienda nueva en Bucaramanga subió 0,67% en el tercer
-  trimestre, frente a 2,98% del país. En estratos 1 a 3 baja 8,24% en el año corrido.
+  trimestre, contra 2,98% del país. En estratos 1 a 3 baja 8,24% en el año corrido.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
 imagenAlt: Vista panorámica de Bucaramanga y su área metropolitana
