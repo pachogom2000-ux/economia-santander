@@ -248,7 +248,14 @@
 
         // ----- Dólar: se muestra el último cierre spot -----
         var usd = moneda('USD');
-        if (!usd) return;
+        if (!usd) return usarTrmOficial();
+        // dolarapi.com es un servicio gratuito y a veces se queda quieto: el
+        // 26 de noviembre de 2026 seguía entregando el cierre del 24. Si su
+        // dato tiene más de 30 horas, la cinta pasa a la TRM oficial vigente,
+        // que nunca se queda atrás. 30 horas cubren de un día hábil al
+        // siguiente; un fin de semana cae a la TRM, que es la que rige.
+        var edad = Date.now() - new Date(usd.fechaActualizacion).getTime();
+        if (!(edad >= 0 && edad < 30 * 3600000)) return usarTrmOficial();
         var cierre = parseFloat(usd.ultimoCierre);
         if (!isNaN(cierre)) {
           each('.js-usd-val', function (el) { el.textContent = '$' + fmtNum(cierre, 2); });
@@ -270,7 +277,39 @@
         });
         if (elLive) elLive.classList.add('on');
       })
-      .catch(function () {});
+      .catch(function () { usarTrmOficial(); });
+
+    // Respaldo del dólar: TRM certificada por la Superfinanciera, vía
+    // datos.gov.co (el mismo dataset que usan /dolar-hoy/ e /indicadores/).
+    // La serie trae la TRM de mañana como primera fila, así que se toma la
+    // primera cuya vigencia ya empezó en Bogotá.
+    function usarTrmOficial() {
+      mktTraer('trm', 'https://www.datos.gov.co/resource/32sa-8pi3.json?$select=vigenciadesde,valor&$order=vigenciadesde%20DESC&$limit=5')
+        .then(function (filas) {
+          var hoy = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Bogota' });
+          var fila = null;
+          for (var i = 0; i < filas.length; i++) {
+            if (String(filas[i].vigenciadesde).slice(0, 10) <= hoy) { fila = filas[i]; break; }
+          }
+          if (!fila) return;
+          var valor = parseFloat(fila.valor);
+          if (isNaN(valor)) return;
+          each('.js-usd-val', function (el) { el.textContent = '$' + fmtNum(valor, 2); });
+          each('.js-usd-entero', function (el) { el.textContent = '$' + fmtNum(Math.round(valor), 0); });
+          var fecha = '';
+          try {
+            fecha = new Intl.DateTimeFormat('es-CO', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+              .format(new Date(String(fila.vigenciadesde).slice(0, 10) + 'T12:00:00Z'));
+          } catch (e) {}
+          each('.js-usd-delta', function (el) { el.textContent = 'TRM' + (fecha ? ' · ' + fecha : ''); });
+          each('.js-usd-item', function (el) {
+            el.title = 'TRM oficial vigente' + (fecha ? ' desde el ' + fecha : '')
+              + ', certificada por la Superintendencia Financiera (Banco de la República, vía datos.gov.co). Toca para ver la gráfica.';
+          });
+          if (elLive) elLive.classList.add('on');
+        })
+        .catch(function () {});
+    }
 
     // ---------- 5) Oro y Bitcoin en vivo (CoinGecko) ----------
     function setCripto(clave, precio, cambio) {

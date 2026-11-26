@@ -1,14 +1,14 @@
 {
-  "actualizado": "Dólar, euro, oro y bitcoin en vivo. Tasas, inflación, COLCAP, UVR y S&P 500 al 6-9 de octubre de 2026. Acciones individuales, TES 10 años, café y Brent: cierres de julio de 2026, pendientes de refrescar",
+  "actualizado": "Dólar, euro, oro y bitcoin en vivo (el dólar cae a la TRM oficial si dolarapi.com se queda quieto). Inflación y usura a noviembre de 2026. COLCAP, UVR y S&P 500 al 6-9 de octubre de 2026. Acciones individuales, TES 10 años, café y Brent: cierres de julio de 2026, pendientes de refrescar",
   "indicadores": [
     {
       "id": "usd-cop",
       "nombre": "USD/COP",
-      "valor": "$3.214,40",
-      "delta": "cierre",
+      "valor": "$3.630,89",
+      "delta": "TRM · 26 nov",
       "dir": "flat",
       "vivo": "usd",
-      "title": "Último cierre del dólar spot en Colombia (SetFX), obtenido automáticamente vía dolarapi.com. Se actualiza en cada visita.",
+      "title": "Dólar en Colombia: último cierre spot (SetFX) vía dolarapi.com, que se actualiza en cada visita. Si ese servicio se queda sin datos nuevos, se muestra la TRM oficial vigente (Superintendencia Financiera, vía datos.gov.co).",
       "grupo": "Monedas y cripto"
     },
     {
@@ -161,10 +161,10 @@
     {
       "id": "tasa-usura",
       "nombre": "Tasa de usura",
-      "valor": "28,59%",
+      "valor": "28,34%",
       "delta": "tope legal",
-      "dir": "flat",
-      "title": "Tasa de usura para crédito de consumo y ordinario, certificada por la Superintendencia Financiera mediante la Resolución 1472 de 2026, vigente del 1 al 31 de octubre de 2026. Es el interés máximo legal.",
+      "dir": "down",
+      "title": "Tasa de usura para crédito de consumo y ordinario, certificada por la Superintendencia Financiera mediante la Resolución 1707 de 2026, vigente del 1 al 30 de noviembre de 2026. Es el interés máximo legal.",
       "grupo": "Índices y tasas"
     },
     {
@@ -212,10 +212,10 @@
     {
       "id": "inflacion",
       "nombre": "Inflación anual",
-      "valor": "6,29%",
-      "delta": "▲ 0,05 pp",
+      "valor": "6,30%",
+      "delta": "▲ 0,01 pp",
       "dir": "up",
-      "title": "IPC — variación anual de septiembre de 2026. Fuente: DANE.",
+      "title": "IPC — variación anual de octubre de 2026 (6,30%, frente a 6,29% en septiembre). Fuente: DANE, boletín del 9 de noviembre de 2026.",
       "grupo": "Índices y tasas"
     },
     {
