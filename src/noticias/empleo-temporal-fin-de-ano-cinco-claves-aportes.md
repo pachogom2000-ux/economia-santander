@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Empleo temporal de fin de año: 5 claves para contratar"
 date: 2026-11-26T07:00:00.000-05:00
 categoria: Empleo
 chipTipo: recirc
 chipLabel: "Fuente: Simple"
 excerpt: Los almacenes sumaron cerca de 8.000 empleos en diciembre de 2025.
-  Simple explica cómo contratar personal temporal y pagar bien la
-  seguridad social.
+  Simple explica cómo contratar personal temporal y pagar bien la seguridad
+  social.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-empleo-temporal-fin-de-ano-aportes.jpg
-imagenAlt: Empleado temporal organizando mercancía en un almacén
+imagen: /assets/uploads/talleres-calzado-san-francisco-bucaramanga-empleo.jpg
+imagenAlt: "Almacenes de Bucaramanga preparando temporada de empleo en diciembre. "
 imagenTitle: Claves para contratar empleo temporal de fin de año y pagar los aportes
-imagenPie: Los grandes almacenes e hipermercados sumaron cerca de 8.000
-  empleos entre noviembre y diciembre de 2025.
+imagenPie: Los grandes almacenes e hipermercados sumaron cerca de 8.000 empleos
+  entre noviembre y diciembre de 2025.
 imagenCredito: Archivo particular
 guia: true
 tags: noticias
@@ -49,6 +49,8 @@ Si el contrato a término fijo no se va a renovar, hay que tener presente el **p
 
 ## Qué significa para Santander
 
-La temporada de fin de año es, en la práctica, una de las pocas ventanas en las que el comercio santandereano sí suma empleo: en lo corrido de 2026, [el comercio en Santander ha venido vendiendo más, pero empleando menos](/noticias/comercio-santander-julio-2026-ventas-empleo/), al punto de ser el único departamento del país con el empleo comercial en terreno negativo. Si ese patrón se repite en diciembre, la contratación temporal de estas semanas —bien hecha, con las afiliaciones y los recargos al día— puede ser de los pocos indicadores de empleo comercial que sí crezcan en el departamento este año.
+La temporada de fin de año es, en la práctica, una de las pocas ventanas en las que el comercio santandereano sí suma empleo: en lo corrido de 2026, [el comercio en Santander ha venido vendiendo más, pero empleando menos](/noticias/comercio-santander-julio-2026-ventas-empleo/), al punto de ser el único departamento del país con el empleo comercial en terreno negativo. 
+
+Si ese patrón se repite en diciembre, la contratación temporal de estas semanas —bien hecha, con las afiliaciones y los recargos al día— puede ser de los pocos indicadores de empleo comercial que sí crezcan en el departamento este año.
 
 *Fuente: Simple, comunicado "Empleo temporal de fin de año: cinco claves para contratar y pagar los aportes a seguridad social", con declaraciones de Ganmel Rodríguez, noviembre de 2026.*
