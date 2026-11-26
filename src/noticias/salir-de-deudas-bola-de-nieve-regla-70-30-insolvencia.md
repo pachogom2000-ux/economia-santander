@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Salir de deudas: bola de nieve, regla 70-30 o insolvencia"
 date: 2026-11-26T07:00:00.000-05:00
 categoria: Finanzas personales
@@ -39,7 +39,7 @@ El método **avalancha** hace lo contrario: paga primero la deuda con la tasa de
 
 La ventaja de la bola de nieve es psicológica. Según el estudio de **David Gal** y **Blakeley McShane**, publicado en 2012 en el *Journal of Marketing Research*, cerrar cuentas una a una predice que la persona termine de pagar, sin importar el saldo de esas cuentas. Los propios autores advierten que, cuando las tasas son muy distintas, pagar primero la más cara ahorra más.
 
-En la práctica, quienes llegan a pedir ayuda ya pasaron ese punto. "Cientos de casos nos llegan todos los días. La tendencia en un 99% es la falta de liquidez, de ingresos para poder cubrir todas sus obligaciones", dice **Darwin Hernández**, gerente general de **Hernández & Jaimes Abogados-Contadores Consultores**. "Son situaciones que han venido ocurriendo a través del tiempo, hasta llegar a un punto de quiebre en el que necesitan una ayuda jurídica y contable para ordenar sus finanzas".
+En la práctica, quienes llegan a pedir ayuda ya pasaron ese punto. "Cientos de casos nos llegan todos los días. La tendencia en un 99% es la falta de liquidez, de ingresos para poder cubrir todas sus obligaciones", dice **Darwin Hernández**, gerente general de **[Hernández & Jaimes ](https://www.instagram.com/abogadoshyj/)Abogados-Contadores Consultores**. "Son situaciones que han venido ocurriendo a través del tiempo, hasta llegar a un punto de quiebre en el que necesitan una ayuda jurídica y contable para ordenar sus finanzas".
 
 ## ¿Qué es la regla 70-30?
 
@@ -59,10 +59,10 @@ Cuánto del sueldo pueden retener en un embargo está explicado en la nota sobre
 
 ## ¿Cuál escoger?
 
-- **Alcanza para las cuotas mínimas y necesita motivación:** bola de nieve.
-- **Alcanza para las cuotas y las tasas son muy distintas:** avalancha.
-- **No sabe a dónde se va el sueldo:** regla 70-30.
-- **No alcanza para las cuotas mínimas y hay mora de más de 90 días:** asesoría sobre insolvencia.
+* **Alcanza para las cuotas mínimas y necesita motivación:** bola de nieve.
+* **Alcanza para las cuotas y las tasas son muy distintas:** avalancha.
+* **No sabe a dónde se va el sueldo:** regla 70-30.
+* **No alcanza para las cuotas mínimas y hay mora de más de 90 días:** asesoría sobre insolvencia.
 
 "Pedir ayuda u ordenar las cuentas a tiempo no es un fracaso, es una decisión defensiva", dice Hernández. "Identificar el déficit temprano, evitar el crédito caro para apagar incendios y buscar asesoría antes de que avancen los procesos ejecutivos o los costos de cobranza marca la diferencia entre recuperar el control financiero o quedar atrapado en una espiral difícil de revertir".
 
