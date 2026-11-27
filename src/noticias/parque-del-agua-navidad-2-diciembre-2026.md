@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Parque del Agua enciende sus luces el 2 de diciembre"
-date: 2026-11-26T07:00:00.000-05:00
+eleventyExcludeFromCollections: false
+title: Parque del Agua enciende sus luces el 2 de diciembre
+date: 2026-11-27T07:00:00.000-05:00
 categoria: Turismo y hotelería
 chipTipo: recirc
 chipLabel: "Fuente: amb S.A. ESP"
 excerpt: El Parque del Agua abre su Navidad el 2 de diciembre con dragones
-  animatrónicos y medusas luminosas. Boletas desde $12.000; se esperan
-  150.000 visitantes.
+  animatrónicos y medusas luminosas. Boletas desde $12.000; se esperan 150.000
+  visitantes.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-parque-del-agua-navidad-2026.jpg
+imagen: /assets/uploads/parque-del-agua.webp
 imagenAlt: Alumbrado navideño con figuras luminosas en un parque
 imagenTitle: Navidad en el Parque del Agua de Bucaramanga, 2026-2027
-imagenPie: El Parque del Agua espera cerca de 150.000 visitantes en su
-  montaje navideño, del 2 de diciembre al 11 de enero.
+imagenPie: El Parque del Agua espera cerca de 150.000 visitantes en su montaje
+  navideño, del 2 de diciembre al 11 de enero.
 imagenCredito: amb S.A. ESP
 tags: noticias
 ---
@@ -38,8 +38,8 @@ El Parque del Agua está en la **Diagonal 32 No. 30A-51**, en Bucaramanga.
 
 ## Qué significa para Santander
 
-El montaje llega en la misma lógica que ya documentó este portal en otros eventos de la temporada: convertir programación de fin de año en visitas, en un sector —el turismo y la hotelería santandereana— donde [los ingresos vienen creciendo pero el empleo cae](/noticias/turismo-santander-hoteleria-2026/). Con entrada paga y una meta declarada de 150.000 visitantes, el Parque del Agua se suma como otro punto de ese calendario navideño, junto a eventos como [La Puerta a Santander, en Girón](/noticias/giron-puerta-santander-turismo-patrimonial/).
+El montaje llega en la misma lógica que ya documentó este portal en otros eventos de la temporada: convertir programación de fin de año en visitas, en un sector —el turismo y la hotelería santandereana— donde [los ingresos vienen creciendo pero el empleo cae](/noticias/turismo-santander-hoteleria-2026/). 
 
-El comunicado no da la hora exacta de apertura del 2 de diciembre, ni una cifra de inversión para el montaje.
+Con entrada paga y una meta declarada de 150.000 visitantes, el Parque del Agua se suma como otro punto de ese calendario navideño, junto a eventos como [La Puerta a Santander, en Girón](/noticias/giron-puerta-santander-turismo-patrimonial/).
 
 *Fuente: amb S.A. ESP, comunicado "¡La Navidad vuelve a brillar en el Parque del Agua! Un universo de fantasía para compartir, descubrir y disfrutar", 26 de noviembre de 2026.*
