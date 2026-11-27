@@ -21,11 +21,9 @@ En 2012 entrevisté a **Alberto Montoya Puyana**, entonces rector de la **UNAB**
 
 ## Fosunab: la apuesta que sí se construyó
 
-En 2012, Montoya describía un proyecto "inmenso": una zona franca de salud de 160.000 metros cuadrados, con una inversión superior a los $250.000 millones, en alianza entre la UNAB y la **Foscal** (Fundación Oftalmológica de Santander, ligada a la Clínica Carlos Ardila Lülle). 
+En 2012, Montoya describía un proyecto "inmenso": una zona franca de salud de 160.000 metros cuadrados, con una inversión superior a los $250.000 millones, en alianza entre la UNAB y la **Foscal** (Fundación Oftalmológica de Santander, ligada a la Clínica Carlos Ardila Lülle). **Cabe indicar que dicha alianza ya estaba establecida mucho antes y en este 2026 cumplió ya 30 años**. Fue renovada, según una publicación de Portafolio, por 25 años más. La apuesta, catorce años después, no solo se cumplió, se sostiene como una relación estructural de largo plazo. 
 
-La llamó **Fosunab**, y la comparó con el aeropuerto El Dorado como una de las dos obras más grandes de Latinoamérica en construcción en ese momento —una comparación suya, no una cifra que esta nota haya podido verificar de forma independiente—.
-
-Esa zona franca sí se construyó, en Floridablanca, y hoy alberga el complejo de FOSCAL Internacional. Según una publicación patrocinada de *Portafolio*, la alianza UNAB-Foscal cumple **30 años** y fue renovada por **25 años más**. La apuesta, catorce años después, no solo se cumplió: se volvió una relación de largo plazo.
+En el 2012, Montoya Puyana se refirió a la alianza como **Fosunab**, y la comparó con el aeropuerto El Dorado como una de las dos obras más grandes de Latinoamérica en construcción en ese momento —una comparación suya, no una cifra que esta nota haya podido verificar de forma independiente—. Esa zona franca sí se construyó, en Floridablanca, y hoy alberga el complejo de FOSCAL Internacional. 
 
 ## La acreditación institucional, cumplida
 
