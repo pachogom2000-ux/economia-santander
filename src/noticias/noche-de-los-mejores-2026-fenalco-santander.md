@@ -9,7 +9,7 @@ chipLabel: Redacción propia
 excerpt: Fenalco Santander entregó el Mercurio de Oro a Constructora Marval y
   reconoció a Centroabastos, ESSA, ITS y Financiera Maicito en su gala anual.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-noche-de-los-mejores-2026-fenalco.jpg
+imagen: /assets/uploads/noche-de-los-mejores-2026.webp
 imagenAlt: Entrega de premios en una gala empresarial
 imagenTitle: La Noche de los Mejores 2026, Fenalco Santander
 imagenPie: Fenalco Santander entregó el Mercurio de Oro, su máxima
