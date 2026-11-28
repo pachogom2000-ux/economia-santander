@@ -1,16 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Cerveza en la tienda: hasta 50% más cara con la ley"
 date: 2026-11-28T07:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: recirc
 chipLabel: "Fuente: Fedecom"
-excerpt: Fedecom advierte que una cerveza de $3.500 podría costar más de
-  $5.200 en la tienda de barrio, si se aprueba la Ley de Rescate Económico
-  tal como está.
+excerpt: "Fedecom advierte que una cerveza de $3.500 podría costar más de $5.200
+  en la tienda de barrio, si se aprueba la Ley de Rescate Económico tal como
+  está. "
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-fedecom-cerveza-ley-rescate-tiendas.jpg
+imagen: /assets/uploads/precio-cerveza.webp
 imagenAlt: Tendero revisando precios en una tienda de barrio
 imagenTitle: Impacto de la Ley de Rescate Económico en las tiendas de barrio, según Fedecom
 imagenPie: Fedecom advierte que una cerveza de $3.500 podría costar más de
@@ -18,7 +18,7 @@ imagenPie: Fedecom advierte que una cerveza de $3.500 podría costar más de
 imagenCredito: Fedecom
 tags: noticias
 ---
-Una cerveza que hoy cuesta **$3.500** en la tienda de barrio podría pasar a más de **$5.200** —casi 50% más cara— si se aprueba la **Ley de Rescate Económico** tal como está planteada, según **Fedecom**, la Federación de Comerciantes y Tenderos, en una publicación reciente en sus redes sociales.
+Un precio que haría quitar la sed a cualquier habitante en Bucaramanga que quisiera tomarse una 'fría'. Una cerveza que hoy cuesta **$3.500** en la tienda de barrio podría pasar a más de **$5.200** —casi 50% más cara— si se aprueba la **Ley de Rescate Económico** tal como está planteada, según **Fedecom**, la Federación de Comerciantes y Tenderos, en una publicación reciente en sus redes sociales.
 
 ## ¿Por qué pega tan fuerte en la cerveza?
 
