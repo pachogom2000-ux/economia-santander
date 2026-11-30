@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Black Friday y Black Days 2026: tecnología y moda lideran compras"
 date: 2026-11-30T07:00:00.000-05:00
 categoria: Comercio y consumo
