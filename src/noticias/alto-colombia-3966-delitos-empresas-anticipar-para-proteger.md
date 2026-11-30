@@ -9,7 +9,7 @@ chipLabel: "Fuente: ALTO Colombia"
 excerpt: ALTO Colombia registró 3.966 delitos contra empresas entre enero y
   noviembre de 2026, con pérdidas acumuladas de más de $9.081 millones de pesos.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-alto-colombia-3966-delitos-empresas.jpg
+imagen: /assets/uploads/fraude-pymes.webp
 imagenAlt: Analista revisando datos de seguridad empresarial en una pantalla
 imagenTitle: Balance de delitos contra empresas en Colombia y seminario
   Anticipar para Proteger
