@@ -2486,6 +2486,66 @@
     .noticia-cuerpo { font-size: 16.5px; line-height: 1.7; }
   }
 
+  /* "Le puede interesar": una nota a media lectura. Sin este bloque, la foto
+     no tenía ningún tamaño reservado (CLS 0,232 medido en PageSpeed) porque
+     no existía ni una regla para .nota-interes-foto. El contenedor fija el
+     espacio con aspect-ratio ANTES de que la imagen cargue, igual que
+     .sigue-foto más abajo. */
+  .nota-interes {
+    display: block;
+    margin: 28px 0;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--yellow);
+    border-radius: 0 5px 5px 0;
+    background: var(--bg-raised);
+  }
+  .nota-interes-enlace {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  .nota-interes-foto {
+    flex: 0 0 72px;
+    width: 72px;
+    aspect-ratio: 1 / 1;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--bg-sunken);
+    display: block;
+  }
+  .nota-interes-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .nota-interes-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+  .nota-interes-etiqueta {
+    font-family: var(--font-display);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .nota-interes-titulo {
+    font-size: 15px;
+    line-height: 1.3;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .nota-interes-enlace:hover .nota-interes-titulo,
+  .nota-interes-enlace:focus-visible .nota-interes-titulo {
+    color: var(--accent);
+  }
+
   /* Carril lateral de publicidad en la nota. Solo aparece en pantallas
      anchas: el cuerpo del texto mide 760px dentro de un wrap de 1180px, así
      que hasta ahí sobra espacio real al lado sin tocar el ancho de lectura.
