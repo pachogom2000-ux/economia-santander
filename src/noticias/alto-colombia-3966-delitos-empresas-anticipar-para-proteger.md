@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Delitos contra empresas llegan a 3.966 casos en 2026"
+eleventyExcludeFromCollections: false
+title: Delitos contra empresas llegan a 3.966 casos en 2026
 date: 2026-11-28T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: ALTO Colombia"
-excerpt: ALTO Colombia registró 3.966 delitos contra empresas entre enero
-  y noviembre de 2026, con pérdidas acumuladas de más de $9.081 millones
-  de pesos.
+excerpt: ALTO Colombia registró 3.966 delitos contra empresas entre enero y
+  noviembre de 2026, con pérdidas acumuladas de más de $9.081 millones de pesos.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/PENDIENTE-alto-colombia-3966-delitos-empresas.jpg
 imagenAlt: Analista revisando datos de seguridad empresarial en una pantalla
-imagenTitle: Balance de delitos contra empresas en Colombia y seminario Anticipar para Proteger
-imagenPie: ALTO Colombia registró 3.966 eventos delictivos contra empresas
-  de su red entre enero y noviembre de 2026.
+imagenTitle: Balance de delitos contra empresas en Colombia y seminario
+  Anticipar para Proteger
+imagenPie: ALTO Colombia registró 3.966 eventos delictivos contra empresas de su
+  red entre enero y noviembre de 2026.
 imagenCredito: ALTO Colombia
 tags: noticias
 ---
