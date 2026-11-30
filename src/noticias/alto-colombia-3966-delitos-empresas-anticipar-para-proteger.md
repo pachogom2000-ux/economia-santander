@@ -2,7 +2,7 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: false
 title: Delitos contra empresas llegan a 3.966 casos en 2026
-date: 2026-11-29T21:01:00.000-05:00
+date: 2026-11-30T08:54:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: ALTO Colombia"
