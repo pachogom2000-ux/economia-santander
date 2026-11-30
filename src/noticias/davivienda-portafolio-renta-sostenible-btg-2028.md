@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Davivienda lanza fondo verde con 13,10% de rentabilidad"
+eleventyExcludeFromCollections: false
+title: Davivienda lanza fondo verde con 13,10% de rentabilidad
 date: 2026-11-30T07:00:00.000-05:00
 categoria: Inversión
 chipTipo: recirc
 chipLabel: "Fuente: Fiduciaria Davivienda"
-excerpt: Fiduciaria Davivienda lanza el Portafolio Renta Sostenible BTG
-  2028, un fondo verde con rentabilidad esperada de hasta 13,10% E.A. y
-  mínimo de $10 millones.
+excerpt: Fiduciaria Davivienda lanza el Portafolio Renta Sostenible BTG 2028, un
+  fondo verde con rentabilidad esperada de hasta 13,10% E.A. y mínimo de $10
+  millones.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-davivienda-portafolio-renta-sostenible-btg-2028.jpg
-imagenAlt: Oficina de Davivienda, inversión sostenible
+imagen: /assets/uploads/inversion-tasas-printablue.webp
+imagenAlt: Inversión sostenible Oficina de Davivienda
 imagenTitle: Portafolio Renta Sostenible BTG 2028 de Fiduciaria Davivienda
-imagenPie: Fiduciaria Davivienda lanzó el Portafolio Renta Sostenible BTG
-  2028, con rentabilidad esperada de hasta 13,10% efectivo anual.
+imagenPie: Fiduciaria Davivienda lanzó el Portafolio Renta Sostenible BTG 2028,
+  con rentabilidad esperada de hasta 13,10% efectivo anual.
 imagenCredito: Fiduciaria Davivienda
 tags: noticias
 ---
