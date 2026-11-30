@@ -34,6 +34,59 @@
     src: url('/assets/fonts/barlow-700.15481e4eab.woff2') format('woff2');
   }
 
+  /* ---------- Fuentes de respaldo con medidas de Oswald y Barlow ----------
+     Mientras llegan Oswald y Barlow (font-display: swap), el navegador pinta
+     con una fuente del sistema. Oswald es condensada: en Android la de
+     respaldo era Roboto (23% más ancha) y en Linux, DejaVu Sans (56% más
+     ancha). El titular se armaba en más líneas, se recogía al llegar Oswald
+     y empujaba toda la nota: PageSpeed midió un CLS de 0,232 en celular el
+     30 de noviembre de 2026, contra 0,001 en escritorio, donde la fuente
+     llega antes de pintar.
+
+     Cada cara de respaldo toma una fuente del sistema y la escala
+     (size-adjust) para que ocupe el mismo ancho que Oswald o Barlow, con el
+     mismo alto de línea (ascent/descent-override). Los valores salen de medir
+     el avance de un texto de muestra en español con fontkit; si se cambia la
+     tipografía del sitio, hay que recalcularlos. Una cara por fuente del
+     sistema, porque size-adjust es uno solo por @font-face y cada fuente
+     necesita el suyo. Van en orden: la primera que exista en el equipo gana.
+       · Arial Narrow: Windows con Office.
+       · Arial / Liberation Sans / Arimo: Windows, Mac, iOS y Linux (las tres
+         tienen las mismas medidas).
+       · Roboto: Android.
+       · DejaVu Sans: Linux sin Liberation, incluida la prueba de PageSpeed. */
+  @font-face { font-family: 'Oswald fb narrow'; font-weight: 100 900;
+    src: local('Arial Narrow Bold'), local('ArialNarrow-Bold');
+    size-adjust: 93%; ascent-override: 128.3%; descent-override: 31.1%; line-gap-override: 0%; }
+  @font-face { font-family: 'Oswald fb arial'; font-weight: 100 900;
+    src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold');
+    size-adjust: 76.3%; ascent-override: 156.4%; descent-override: 37.9%; line-gap-override: 0%; }
+  @font-face { font-family: 'Oswald fb roboto'; font-weight: 100 900;
+    src: local('Roboto Bold'), local('Roboto-Bold');
+    size-adjust: 81.2%; ascent-override: 146.9%; descent-override: 35.6%; line-gap-override: 0%; }
+  @font-face { font-family: 'Oswald fb dejavu'; font-weight: 100 900;
+    src: local('DejaVu Sans Bold'), local('DejaVuSans-Bold');
+    size-adjust: 63.9%; ascent-override: 186.6%; descent-override: 45.2%; line-gap-override: 0%; }
+
+  @font-face { font-family: 'Barlow fb arial'; font-weight: 100 500;
+    src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Arimo-Regular');
+    size-adjust: 94.6%; ascent-override: 105.7%; descent-override: 21.1%; line-gap-override: 0%; }
+  @font-face { font-family: 'Barlow fb arial'; font-weight: 501 900;
+    src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold');
+    size-adjust: 90.9%; ascent-override: 110.1%; descent-override: 22%; line-gap-override: 0%; }
+  @font-face { font-family: 'Barlow fb roboto'; font-weight: 100 500;
+    src: local('Roboto'), local('Roboto-Regular');
+    size-adjust: 96.7%; ascent-override: 103.4%; descent-override: 20.7%; line-gap-override: 0%; }
+  @font-face { font-family: 'Barlow fb roboto'; font-weight: 501 900;
+    src: local('Roboto Bold'), local('Roboto-Bold');
+    size-adjust: 96.8%; ascent-override: 103.4%; descent-override: 20.7%; line-gap-override: 0%; }
+  @font-face { font-family: 'Barlow fb dejavu'; font-weight: 100 500;
+    src: local('DejaVu Sans'), local('DejaVuSans');
+    size-adjust: 83.8%; ascent-override: 119.3%; descent-override: 23.9%; line-gap-override: 0%; }
+  @font-face { font-family: 'Barlow fb dejavu'; font-weight: 501 900;
+    src: local('DejaVu Sans Bold'), local('DejaVuSans-Bold');
+    size-adjust: 76.2%; ascent-override: 131.3%; descent-override: 26.3%; line-gap-override: 0%; }
+
   :root {
     --bg: #f3f6f1;
     --bg-raised: #ffffff;
@@ -53,9 +106,9 @@
     --down: #b23a2e;
     --shadow: 0 1px 0 rgba(19,33,26,0.05);
 
-    --font-display: 'Oswald', 'Arial Narrow', 'Segoe UI', system-ui, sans-serif;
-    --font-body: 'Barlow', 'Segoe UI', system-ui, -apple-system, sans-serif;
-    --font-mono: 'Barlow', 'Segoe UI', system-ui, sans-serif;
+    --font-display: 'Oswald', 'Oswald fb narrow', 'Oswald fb arial', 'Oswald fb roboto', 'Oswald fb dejavu', 'Arial Narrow', 'Segoe UI', system-ui, sans-serif;
+    --font-body: 'Barlow', 'Barlow fb arial', 'Barlow fb roboto', 'Barlow fb dejavu', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-mono: 'Barlow', 'Barlow fb arial', 'Barlow fb roboto', 'Barlow fb dejavu', 'Segoe UI', system-ui, sans-serif;
   }
 
   @media (prefers-color-scheme: dark) {
