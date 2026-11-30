@@ -3,39 +3,6 @@
     {
       "categorias": [
         "Portada",
-        "Finanzas personales",
-        "Educación financiera",
-        "Empleo",
-        "Glosario y guías",
-        "Impuestos y regulación",
-        "Nacional",
-        "Inversión"
-      ],
-      "ctaSecundario": "Síganos en Instagram",
-      "texto": "Tramitamos procesos de <strong>insolvencia de persona natural no comerciante</strong> para reorganizar todas sus deudas en un solo acuerdo de pago.",
-      "tema": "ad-hj",
-      "publico": [
-        "Pensionados",
-        "Rama Judicial",
-        "INPEC",
-        "Ejército",
-        "Policía",
-        "Docentes"
-      ],
-      "titular": "¿Las deudas no lo dejan respirar? Hay una salida legal",
-      "logo": "/assets/logo-hernandez-jaimes.png",
-      "url": "Verdadero                    Falso",
-      "cta": "Agende asesoría personalizada gratuita vía WhatsApp",
-      "activo": true,
-      "urlSecundaria": "https://www.instagram.com/abogadoshyj/",
-      "imagen": "/assets/ad-hernandez-jaimes.jpg",
-      "tipo": "estandar",
-      "id": "hernandez-jaimes",
-      "marca": "Hernández & Jaimes Abogados-Contadores Consultores"
-    },
-    {
-      "categorias": [
-        "Portada",
         "Construcción",
         "Empleo",
         "Nacional",
@@ -73,6 +40,39 @@
       "tipo": "estandar",
       "id": "puerto-hernandez",
       "marca": "Proyectos Puerto Hernández S.A.S."
+    },
+    {
+      "categorias": [
+        "Portada",
+        "Finanzas personales",
+        "Educación financiera",
+        "Empleo",
+        "Glosario y guías",
+        "Impuestos y regulación",
+        "Nacional",
+        "Inversión"
+      ],
+      "ctaSecundario": "Síganos en Instagram",
+      "texto": "Tramitamos procesos de <strong>insolvencia de persona natural no comerciante</strong> para reorganizar todas sus deudas en un solo acuerdo de pago.",
+      "tema": "ad-hj",
+      "publico": [
+        "Pensionados",
+        "Rama Judicial",
+        "INPEC",
+        "Ejército",
+        "Policía",
+        "Docentes"
+      ],
+      "titular": "¿Las deudas no lo dejan respirar? Hay una salida legal",
+      "logo": "/assets/logo-hernandez-jaimes.png",
+      "url": "Verdadero                    Falso",
+      "cta": "Agende asesoría personalizada gratuita vía WhatsApp",
+      "activo": true,
+      "urlSecundaria": "https://www.instagram.com/abogadoshyj/",
+      "imagen": "/assets/ad-hernandez-jaimes.jpg",
+      "tipo": "estandar",
+      "id": "hernandez-jaimes",
+      "marca": "Hernández & Jaimes Abogados-Contadores Consultores"
     },
     {
       "categorias": [
