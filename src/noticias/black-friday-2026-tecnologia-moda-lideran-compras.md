@@ -1,21 +1,20 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: true
-title: "Black Friday 2026: tecnología y moda lideran compras"
+title: "Black Friday y Black Days 2026: tecnología y moda lideran compras"
 date: 2026-11-30T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: Fenalco"
-excerpt: Según una encuesta de Fenalco, el 40% de los colombianos piensa
-  en tecnología y el 24% en moda al comprar en el Black Friday y los
-  Black Days de 2026.
+excerpt: Según una encuesta de Fenalco, el 40% de los colombianos piensa en
+  tecnología y el 24% en moda al comprar en el Black Friday y los Black Days de
+  2026.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-black-friday-2026-tecnologia-moda.jpg
+imagen: /assets/uploads/black-friday-un-perfekt.webp
 imagenAlt: Persona compra tecnología en el Black Friday
 imagenTitle: Tendencias de consumo en el Black Friday y los Black Days 2026, según Fenalco
-imagenPie: La tecnología (40%) y la moda y accesorios (24%) son las
-  categorías que más piensan comprar los colombianos este Black Friday,
-  según Fenalco.
+imagenPie: La tecnología (40%) y la moda y accesorios (24%) son las categorías
+  que más piensan comprar los colombianos este Black Friday, según Fenalco.
 imagenCredito: Fenalco
 tags: noticias
 ---
