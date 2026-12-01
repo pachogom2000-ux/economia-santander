@@ -6,12 +6,15 @@ date: 2026-12-01T07:00:00.000-05:00
 categoria: Empleo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: "El desempleo del área metropolitana llegó a 9,7% entre agosto y octubre, el más alto desde inicios de 2025. En un año se perdieron 15.000 ocupados."
+excerpt: El desempleo del área metropolitana llegó a 9,7% entre agosto y
+  octubre, el más alto desde inicios de 2025. En un año se perdieron 15.000
+  ocupados.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
-imagenAlt: Vista panorámica del área metropolitana de Bucaramanga
+imagen: /assets/uploads/despido-santander.webp
+imagenAlt: Desempleo en Bucaramanga, trimestre agosto-octubre de 2026
 imagenTitle: Desempleo en Bucaramanga, trimestre agosto-octubre de 2026
-imagenPie: El área metropolitana de Bucaramanga cerró el trimestre agosto-octubre con 65.000 desocupados, 16.000 más que un año atrás.
+imagenPie: El área metropolitana de Bucaramanga cerró el trimestre
+  agosto-octubre con 65.000 desocupados, 16.000 más que un año atrás.
 imagenCredito: "Foto: Economía Santander"
 tags: noticias
 ---
