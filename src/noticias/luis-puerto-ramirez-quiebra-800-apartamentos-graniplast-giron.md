@@ -1,18 +1,20 @@
 ---
 layout: noticia.njk
-title: "Luis Puerto: de la quiebra a 800 apartamentos en Santander"
-date: 2026-12-01T09:30:00.000-05:00
-categoria: "Entrevistas"
-chipTipo: "propio"
-chipLabel: "Contenido en alianza"
-excerpt: "En 2010, Luis Puerto Ramírez debía $150 millones y no sabía de construcción. Con unas tarjetas de $25.000 armó una empresa que ya lleva 800 apartamentos."
-autor: "Francisco Gómez - Director"
+title: Debía $150 millones y con $25.000 se convirtió en constructor
+date: 2026-12-01T07:30:00.000-05:00
+categoria: Entrevistas
+chipTipo: propio
+chipLabel: Contenido en alianza
+excerpt: En 2010, Luis Puerto Ramírez debía $150 millones y no sabía de
+  construcción. Con unas tarjetas de $25.000 armó una empresa que ya lleva 800
+  apartamentos.
+autor: Francisco Gómez - Director
+imagen: /assets/uploads/portada-constructora-puerto-hernandez.webp
+imagenAlt: Imagen de referencia de un ingeniero en una construcción. Pixabay
+imagenTitle: Historia de Puerto Hernández
+imagenPie: Imagen de referencia de Puerto Hernandez Proyectos de Construcción.
+imagenCredito: Pixabay
 tags: noticias
-imagen: "/assets/uploads/luis-puerto-ramirez-proyectos-puerto-hernandez.jpg"
-imagenAlt: "Luis Puerto Ramírez, fundador de Proyectos Puerto Hernández, junto a cuñetes de Graniplast y estuco plástico de su fábrica"
-imagenTitle: "Luis Puerto Ramírez, fundador de Proyectos Puerto Hernández"
-imagenPie: "Luis Puerto Ramírez con los productos que fabrica en Girón, en una feria de las Unidades Tecnológicas de Santander (UTS), donde estudia."
-imagenCredito: "Foto: Economía Santander"
 ---
 **Luis Puerto Ramírez, empresario y fundador de Proyectos Puerto Hernández**, inició una empresa de construcción de la nada, sin ser ingeniero. Pero aplicando la frase de "Yo sé quién sabe lo que usted no sabe, ni tampoco yo sé", creó una constructora que ya entregó más de 800 apartamentos.
 
@@ -21,6 +23,10 @@ En 2010, **Luis Ernesto Puerto Ramírez** debía **$150 millones**, acababa de q
 La oficina era la sala de su casa. La fábrica, la tina donde su esposa lavaba la ropa en el patio de su hogar. Dieciséis años después, su empresa, **Proyectos Puerto Hernández**, ha construido **más de 800 apartamentos**, colegios, un hotel y un coliseo, y fabrica en Girón el Graniplast, el estuco plástico y la pintura que despacha a todo el país.
 
 ## ¿Quién es Luis Puerto Ramírez?
+
+![Luis Puerto Ramírez, fundador de Proyector Puerto Hernández. ](/assets/uploads/puerto-hernandez-feria-uts.webp "Luis Puerto Ramírez (derecha de la imagen), fundador de Proyector Puerto Hernández.")
+
+*Crédito imagen: **Luis Puerto Ramírez**, fundador de Proyectos Puerto Hernández, (derecha), lleva 16 años en el mercado de construcción y maneja tres líneas de negocio: vivienda, obras civiles y acabados de construcción. **Foto: Economía Santander.***
 
 Tiene 46 años y trabaja desde los 8. Su papá murió cuando él tenía 7, y le tocó ayudar a sostener a su mamá, que se enfermó, y a sus dos hermanas.
 
@@ -31,6 +37,8 @@ Durante cinco años fue ejecutivo comercial de una empresa de pastas muy conocid
 > "Lo primero que uno tiene que hacer es cambiar la mentalidad. ¿Cómo la cambié? Estudiando a los millonarios del mundo."
 
 Leyó cómo pensaban **Walt Disney**, **Henry Ford** y **Arturo Calle**. Quería entender por qué ellos lo lograban y él no.
+
+*Le puede interesar: [Remodelación 2027: cuánto cuesta renovar la fachada](https://economiasantander.com/noticias/remodelacion-2027-cuanto-cuesta-renovar-fachada/)*
 
 ## ¿Cómo quebró y qué lo llevó a la construcción?
 
