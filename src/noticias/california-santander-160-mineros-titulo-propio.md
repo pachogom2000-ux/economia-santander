@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "California, Santander: 160 mineros ya tienen título propio"
-date: 2026-11-30T07:00:00.000-05:00
+date: 2026-12-01T07:30:00.000-05:00
 categoria: Industria
 chipTipo: recirc
 chipLabel: "Fuente: Ministerio de Minas y Energía"
 excerpt: Aris Mining cedió un título minero a 160 pequeños mineros de
-  Calimineros, en California, Santander, que trabajaban bajo subcontrato
-  de formalización.
+  Calimineros, en California, Santander, que trabajaban bajo subcontrato de
+  formalización.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-california-santander-160-mineros-titulo-propio.jpg
+imagen: /assets/uploads/mineria-california-santander.webp
 imagenAlt: Pequeños mineros tradicionales en California, Santander
 imagenTitle: Formalización minera en California, Santander
-imagenPie: Más de 160 pequeños mineros de Calimineros S.A.S. pasarán de
-  trabajar bajo subcontrato a ser titulares de su propio proyecto minero.
+imagenPie: Más de 160 pequeños mineros de Calimineros S.A.S. pasarán de trabajar
+  bajo subcontrato a ser titulares de su propio proyecto minero.
 imagenCredito: Ministerio de Minas y Energía
 tags: noticias
 ---
