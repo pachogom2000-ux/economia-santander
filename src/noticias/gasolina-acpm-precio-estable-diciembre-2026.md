@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Gasolina en Bucaramanga: tercer mes sin cambios"
-date: 2026-12-01T07:00:00.000-05:00
+date: 2026-12-01T12:01:00.000-05:00
 categoria: Indicadores económicos
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: El Gobierno mantuvo estable el precio de la gasolina y el ACPM en
-  Bucaramanga en diciembre, el tercer mes seguido, sin revelar el costo
-  fiscal esta vez.
+  Bucaramanga en diciembre, el tercer mes seguido, sin revelar el costo fiscal
+  esta vez.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-gasolina-acpm-precio-estable-diciembre-2026.jpg
+imagen: /assets/uploads/gasolinera-engin-akyurt.webp
 imagenAlt: Estación de servicio en Bucaramanga
 imagenTitle: Precio de la gasolina y el ACPM en Bucaramanga, diciembre de 2026
-imagenPie: El galón de gasolina corriente en Bucaramanga se mantiene en
-  $16.089 por tercer mes consecutivo.
+imagenPie: El galón de gasolina corriente en Bucaramanga se mantiene en $16.089
+  por tercer mes consecutivo.
 imagenCredito: Ministerio de Minas y Energía
 tags: noticias
 ---
