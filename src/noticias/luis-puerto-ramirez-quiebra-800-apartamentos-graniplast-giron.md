@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-title: Debía $150 millones y con $25.000 se convirtió en constructor
+title: Montó una constructora con $25.000 y sin saber nada de construcción
 date: 2026-12-01T07:30:00.000-05:00
 categoria: Entrevistas
 chipTipo: propio
