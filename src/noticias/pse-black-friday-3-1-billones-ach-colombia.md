@@ -1,20 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "PSE movió $3,1 billones en el Black Friday colombiano"
+eleventyExcludeFromCollections: false
+title: PSE movió $3,1 billones en el Black Friday colombiano
 date: 2026-12-02T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: ACH Colombia"
-excerpt: El botón PSE de ACH Colombia procesó más de 3 millones de
-  transacciones y $3,1 billones el 27 de noviembre, día del Black Friday
-  en el país.
+excerpt: El botón PSE de ACH Colombia procesó más de 3 millones de transacciones
+  y $3,1 billones el 27 de noviembre, día del Black Friday en el país.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-pse-black-friday-3-1-billones-ach-colombia.jpg
+imagen: /assets/uploads/facturacion-electronica-dian.webp
 imagenAlt: Pago en línea con PSE durante el Black Friday
 imagenTitle: PSE y el Black Friday 2026 en Colombia, según ACH Colombia
-imagenPie: El botón PSE procesó más de 3 millones de transacciones por
-  más de $3,1 billones durante el Black Friday de 2026.
+imagenPie: El botón PSE procesó más de 3 millones de transacciones por más de
+  $3,1 billones durante el Black Friday de 2026.
 imagenCredito: ACH Colombia
 tags: noticias
 ---
