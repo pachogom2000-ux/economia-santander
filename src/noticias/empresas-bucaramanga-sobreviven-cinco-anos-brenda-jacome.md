@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Empresas en Bucaramanga: solo 34 de 100 duran cinco años"
 date: 2026-12-02T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
@@ -9,8 +9,8 @@ chipLabel: Redacción propia
 excerpt: De las empresas creadas en 2020 en la jurisdicción de la CCB, solo el
   34% seguía activa en 2025. Brenda Jácome explica qué falla y cómo evitarlo.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/negocio-casa-pixabay-oakywood.webp
-imagenAlt: Emprendedora elaborando bisutería como negocio desde casa en Santander
+imagen: /assets/uploads/brenda-jacome.webp
+imagenAlt: Brenda Jacome, consultora empresarial
 imagenTitle: Supervivencia de las empresas en Bucaramanga a cinco años
 imagenPie: De cada 100 empresas creadas en 2020 en la jurisdicción de la Cámara
   de Comercio de Bucaramanga, 66 ya no operaban en 2025.
