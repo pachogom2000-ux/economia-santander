@@ -1,26 +1,30 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años"
+eleventyExcludeFromCollections: false
+title: Murió Warren Buffett, el Oráculo de Omaha, a los 96 años
 date: 2026-12-02T07:00:00.000-05:00
 categoria: Inversión
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: Warren Buffett, el inversionista más célebre del mundo, murió el
-  1 de diciembre a los 96 años. Estos son los datos curiosos y verificados
-  de su vida.
+excerpt: Warren Buffett, el inversionista más célebre del mundo, murió el 1 de
+  diciembre a los 96 años. Estos son los datos curiosos y verificados de su
+  vida.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-murio-warren-buffett-96-anos.jpg
+imagen: /assets/uploads/warren-buffet.webp
 imagenAlt: Warren Buffett, inversionista y presidente emérito de Berkshire Hathaway
 imagenTitle: Murió Warren Buffett, el Oráculo de Omaha
-imagenPie: Warren Buffett murió el 1 de diciembre de 2026, a los 96 años,
-  como presidente emérito de Berkshire Hathaway.
+imagenPie: Warren Buffett murió el 1 de diciembre de 2026, a los 96 años, como
+  presidente emérito de Berkshire Hathaway.
 imagenCredito: Berkshire Hathaway
 tags: noticias
 ---
 **Warren Buffett**, considerado el inversionista más exitoso de la historia, murió el **1 de diciembre de 2026**, a los **96 años**. Berkshire Hathaway, la compañía que dirigió durante casi seis décadas, anunció que falleció **"pacíficamente"**, sin revelar la causa ni el lugar de la muerte.
 
 Buffett había dejado la gerencia (CEO) de Berkshire en manos de **Greg Abel** desde 2025, y en septiembre de 2026 pasó de presidente de la junta directiva a **presidente emérito**, cargo que ocupaba al morir. Su hijo, **Howard Buffett**, quedó como presidente de la junta.
+
+En Economía Santander hacemos un repaso por algunos de los hechos curiosos de este inversionista, ejemplo para muchos otros que han intentado emular sus pasos, deja además varias lecciones de éxito que son recomendaciones para muchas personas que quieren ser como él y seguir su ejemplo. 
+
+Una de sus mayores lecciones es que s**iempre recomendó tener más de una fuente de ingresos** para generar valor y lograr la libertad financiera. A sus 96 años deja muchos consejos que vale la pena estudiar.
 
 ## Su primera acción, a los 11 años
 
