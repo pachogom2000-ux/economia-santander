@@ -2,19 +2,19 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: true
 title: "Salario mínimo 2027: lo que cuesta cada $100.000 de alza"
-date: 2026-12-02T07:00:00.000-05:00
+date: 2026-11-26T07:28:00.000-05:00
 categoria: Empleo
 chipTipo: recirc
 chipLabel: "Fuente: Simple"
 excerpt: Por cada $100.000 de aumento salarial, una empresa debe reservar
-  $116.522 o $130.022 más al mes por trabajador, según Simple, operador
-  de la PILA.
+  $116.522 o $130.022 más al mes por trabajador, según Simple, operador de la
+  PILA.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-salario-minimo-2027-costo-nomina-100000.jpg
+imagen: /assets/uploads/ciberseguridad.webp
 imagenAlt: Empresario revisando la nómina y el salario mínimo 2027
 imagenTitle: Cuánto cuesta cada $100.000 de aumento del salario mínimo 2027
-imagenPie: Simple calcula cuánto debe reservar una empresa por cada
-  $100.000 de aumento salarial, antes de conocer el salario mínimo 2027.
+imagenPie: Simple calcula cuánto debe reservar una empresa por cada $100.000 de
+  aumento salarial, antes de conocer el salario mínimo 2027.
 imagenCredito: Simple
 guia: true
 tags: noticias
