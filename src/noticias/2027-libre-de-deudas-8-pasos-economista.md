@@ -1,20 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "2027 libre de deudas: los 8 pasos de un economista"
 date: 2026-12-03T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Universidad El Bosque"
-excerpt: David Nieto, decano de la Universidad El Bosque, da 8 pasos para
-  llegar a 2027 sin deudas, con las cifras de tarjetas de crédito a abril
-  de 2026.
+excerpt: David Nieto, decano de la Universidad El Bosque, da 8 pasos para llegar
+  a 2027 sin deudas, con las cifras de tarjetas de crédito a abril de 2026.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-2027-libre-de-deudas-8-pasos-economista.jpg
+imagen: /assets/uploads/ahorro-cdt-colombia.webp
 imagenAlt: Persona revisando sus deudas y tarjetas de crédito
 imagenTitle: Ocho pasos para llegar a 2027 libre de deudas
-imagenPie: En Colombia hay 17,8 millones de tarjetas de crédito, de las
-  cuales 15,7 millones estaban activas a abril de 2026.
+imagenPie: En Colombia hay 17,8 millones de tarjetas de crédito, de las cuales
+  15,7 millones estaban activas a abril de 2026.
 imagenCredito: Archivo particular
 guia: true
 tags: noticias
