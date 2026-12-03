@@ -2,7 +2,7 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: false
 title: "Salario mínimo 2027: lo que cuesta cada $100.000 de alza"
-date: 2026-11-26T07:28:00.000-05:00
+date: 2026-12-03T07:43:00.000-05:00
 categoria: Empleo
 chipTipo: recirc
 chipLabel: "Fuente: Simple"
