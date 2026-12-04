@@ -7,7 +7,7 @@ categoria: Emprendimiento y pymes
 chipTipo: recirc
 chipLabel: "Fuente: Prosantander"
 excerpt: El fundador de Aliar y La Fazenda fue elegido Santandereano Ejemplar
-  2026. Prosantander también premió al HIC y a la Asociación San Vicentico.
+  2026. Prosantander también premió al HIC y a la Asociación San Vicentico de Zapatoca.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/premiacion-ccb.webp
 imagenAlt: Entrega de reconocimientos empresariales en Santander
