@@ -1,16 +1,17 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: true
-title: "Don Jacobo cumple 40 años y estrena barra de tres leches"
+title: "Innovar y ser inquieto: el secreto de don Jacobo"
 date: 2026-12-04T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: Jacobo Álvarez creó en Bucaramanga la cadena Don Jacobo y la Genovesa.
-  Hoy le entrega el negocio a su hija y lanza una barra de tres leches de $7.000.
+  Hoy le entrega el negocio a su hija y lanza una barra de tres leches de
+  $7.000.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/comercio-bucarama.jpg
-imagenAlt: Comercio en el centro de Bucaramanga
+imagen: /assets/uploads/portada-imagen-don-jacobo.jpg
+imagenAlt: Foto don Jacobo, empresario con más de 40 años de historia
 imagenTitle: Jacobo Álvarez, fundador de Don Jacobo Postres y Ponqués
 imagenPie: Don Jacobo Postres y Ponqués nació en Bucaramanga en 1986 y llegó a
   tener puntos de venta en Panamá y Costa Rica.
