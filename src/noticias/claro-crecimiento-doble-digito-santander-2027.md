@@ -1,20 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Claro espera crecer a doble dígito en Santander en 2027"
+eleventyExcludeFromCollections: false
+title: Claro espera crecer a doble dígito en Santander en 2027
 date: 2026-12-04T07:00:00.000-05:00
 categoria: Entrevistas
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: Diego Jaimes, director regional de Claro Colombia, habla de la meta de
-  crecer a doble dígito en Santander en 2027, el alza de tarifas y las
-  llamadas spam.
+  crecer a doble dígito en Santander en 2027, el alza de tarifas y las llamadas
+  spam.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/rueda-de-prensa-claro.webp
 imagenAlt: Diego Jaimes, director regional de Claro Colombia
 imagenTitle: Claro proyecta un crecimiento a doble dígito en Santander para 2027
-imagenPie: Diego Jaimes, director regional de Claro Colombia, habló con
-  Economía Santander sobre las metas de la compañía para 2027.
+imagenPie: Diego Jaimes, director regional de Claro Colombia, habló con Economía
+  Santander sobre las metas de la compañía para 2027.
 imagenCredito: Archivo particular
 tags: noticias
 ---
@@ -30,7 +30,7 @@ Esa cifra es una proyección propia de la compañía para cierre de año, distin
 
 ## El alza de tarifas de 2027
 
-Sobre el incremento de tarifas que llega con cada año nuevo, Jaimes fue parco: **"las alzas de precios todas están reguladas y pactadas"**, dijo, sin dar un porcentaje. Insistió en que el foco de la compañía no está ahí: **"no se trata de un precio, se trata es de una experiencia que el usuario pueda utilizar y pagar por un servicio que use"**.
+Sobre el incremento de tarifas que llega con cada año nuevo, Jaimes fue reservado: **"las alzas de precios todas están reguladas y pactadas"**, dijo, sin dar un porcentaje. Insistió en que el foco de la compañía no está ahí: **"no se trata de un precio, se trata es de una experiencia que el usuario pueda utilizar y pagar por un servicio que use"**.
 
 Esta nota no obtuvo, en la entrevista, un número concreto de cuánto subirán los planes de Claro en 2027.
 
