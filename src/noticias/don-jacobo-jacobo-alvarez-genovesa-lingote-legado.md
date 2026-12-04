@@ -24,6 +24,8 @@ Hoy ya no está al frente del negocio. Se lo entregó a su hija, y con él, una 
 
 "No es solo hacer tortas, es vender emociones", resume.
 
+![Don Jacobo empezó en 1986 con su negocio en Bucaramanga.](/assets/uploads/don-jacobo.webp "Jacobo Álvarez, empresario fundador de don Jacobo. ")
+
 ## ¿Cómo empezó?
 
 "Si le digo que son 50 años de experiencia, es la verdad", dice Álvarez. Desde muy joven ayudaba en la pastelería de su madre, de quien aprendió el oficio de forma empírica y heredó, cuenta, "la parte emprendedora". Entre los 15 y 16 años ya cocinaba y hacía tortas.
@@ -58,10 +60,10 @@ El último legado de Álvarez revive aquel nombre de los noventa. El **Lingote d
 
 Es un postre frío. Se conserva congelado por mucho tiempo y, una vez descongelado, se guarda en la nevera durante algunas semanas, según Álvarez.
 
-- **Precio:** $7.000, con promociones de lanzamiento de dos por $12.000.
-- **Dónde está:** en los puntos de venta de Don Jacobo, desde hace un mes.
-- **Primeras pruebas:** un evento de Juan Pablo Montoya en Barranquilla y una feria de la industria de alimentos en Medellín.
-- **Lo que sigue:** conversaciones con una cadena nacional de restaurantes y con tiendas de conveniencia.
+* **Precio:** $7.000, con promociones de lanzamiento de dos por $12.000.
+* **Dónde está:** en los puntos de venta de Don Jacobo, desde hace un mes.
+* **Primeras pruebas:** un evento de Juan Pablo Montoya en Barranquilla y una feria de la industria de alimentos en Medellín.
+* **Lo que sigue:** conversaciones con una cadena nacional de restaurantes y con tiendas de conveniencia.
 
 Según Álvarez, la producción prevista se duplicó y para diciembre se triplicó. La empresa no ha dado cifras de ventas.
 
