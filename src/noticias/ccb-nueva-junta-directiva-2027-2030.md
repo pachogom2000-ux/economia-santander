@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "CCB elige su Junta Directiva para 2027-2030"
+eleventyExcludeFromCollections: false
+title: CCB elige su Junta Directiva para 2027-2030
 date: 2026-12-03T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: recirc
@@ -9,8 +9,8 @@ chipLabel: "Fuente: Cámara de Comercio de Bucaramanga"
 excerpt: Los empresarios afiliados eligieron a los ocho representantes de la
   nueva Junta Directiva de la Cámara de Comercio de Bucaramanga para 2027-2030.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-ccb-nueva-junta-directiva-2027-2030.jpg
-imagenAlt: Fachada de la Cámara de Comercio de Bucaramanga
+imagen: /assets/uploads/jd-ccb-2027-2030.webp
+imagenAlt: Cámara de Comercio de Bucaramanga
 imagenTitle: Nueva Junta Directiva de la CCB para el periodo 2027-2030
 imagenPie: Los empresarios afiliados a la CCB eligieron a sus ocho
   representantes para la Junta Directiva 2027-2030.
