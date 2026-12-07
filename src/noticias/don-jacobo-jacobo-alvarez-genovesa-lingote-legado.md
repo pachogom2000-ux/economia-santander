@@ -1,8 +1,8 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Innovar y ser inquieto: el secreto de don Jacobo"
-date: 2026-12-04T07:00:00.000-05:00
+date: 2026-12-07T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: propio
 chipLabel: Redacción propia
