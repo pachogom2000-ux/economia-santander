@@ -1,15 +1,16 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: true
-title: "Presupuesto de Bucaramanga 2027: $2,97 billones, el mayor"
+title: Aprobados $2,97 billones de presupuesto para Bucaramanga en 2027
 date: 2026-12-07T07:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: Bucaramanga tendrá en 2027 el presupuesto más alto de su historia,
-  $2,97 billones. Uno de cada cinco pesos sale de un crédito de $538.611 millones.
+  $2,97 billones. Uno de cada cinco pesos sale de un crédito de $538.611
+  millones.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
+imagen: /assets/uploads/empleo-formal-bucaramanga-area-metropolitana-2026.jpg
 imagenAlt: Vista panorámica de Bucaramanga y su área metropolitana
 imagenTitle: Presupuesto de Bucaramanga para 2027
 imagenPie: El Concejo aprobó para Bucaramanga un presupuesto de $2,97 billones
