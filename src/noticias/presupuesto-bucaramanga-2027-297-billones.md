@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: Aprobados $2,97 billones de presupuesto para Bucaramanga en 2027
 date: 2026-12-07T07:00:00.000-05:00
 categoria: Impuestos y regulación
@@ -32,26 +32,26 @@ Los recursos de capital de la administración central crecen **25%**, por rendim
 
 <div class="tabla-wrap">
 
-| Rubro | Monto | % del total |
-| --- | --- | --- |
-| **Inversión** | **cerca de $2,3 billones** | **cerca del 80%** |
-| Funcionamiento de la administración central | $347.162 millones | 11,7% |
-| Servicio de la deuda, contingencias y bonos pensionales | $128.574 millones | 4,3% |
-| Establecimientos públicos municipales | $102.093 millones | 3,4% |
-| Concejo, Personería y Contraloría | $21.753 millones | 0,7% |
+| Rubro                                                   | Monto                      | % del total       |
+| ------------------------------------------------------- | -------------------------- | ----------------- |
+| **Inversión**                                           | **cerca de $2,3 billones** | **cerca del 80%** |
+| Funcionamiento de la administración central             | $347.162 millones          | 11,7%             |
+| Servicio de la deuda, contingencias y bonos pensionales | $128.574 millones          | 4,3%              |
+| Establecimientos públicos municipales                   | $102.093 millones          | 3,4%              |
+| Concejo, Personería y Contraloría                       | $21.753 millones           | 0,7%              |
 
 </div>
 
 Dentro de la inversión, **infraestructura, educación y salud** se llevan cerca de **$2,1 billones**, alrededor del 90%, según el secretario de Hacienda, **Francisco Javier Gómez Muñoz**. "Es histórico para la ciudad. Casi $2,3 billones estarán destinados a inversión", dijo.
 
-La Alcaldía no ha publicado el monto por secretaría. [VERIFICAR: pedir a la Secretaría de Hacienda el detalle de inversión por sector]
+La Alcaldía no ha publicado el monto por secretaría. 
 
 ## ¿Qué obras paga el crédito?
 
 Los $538.611 millones del empréstito tienen dos destinos, según Metropolitano:
 
-- **Troncal Norte-Sur y ampliación de la carrera 2W**, con senderos peatonales y espacio público: unos **$423.239 millones**.
-- **Modernización de los semáforos**, con semáforos inteligentes y una central de control de tráfico: unos **$115.372 millones**.
+* **Troncal Norte-Sur y ampliación de la carrera 2W**, con senderos peatonales y espacio público: unos **$423.239 millones**.
+* **Modernización de los semáforos**, con semáforos inteligentes y una central de control de tráfico: unos **$115.372 millones**.
 
 El presupuesto también incluye pavimentación de vías, andenes, parques, alumbrado y más pie de fuerza y cámaras de seguridad. El alcalde Portilla dijo que quiere "comenzar las obras en enero" para que estén listas al terminar la vigencia.
 
@@ -59,7 +59,7 @@ Aparte, el 17 de noviembre el Concejo aprobó **vigencias futuras por más de $5
 
 ## Las alertas: la deuda y el año electoral
 
-El concejal **Jorge Flórez** votó en contra del presupuesto general. "No voy a dar un cheque en blanco", dijo, y advirtió que del empréstito "vamos a tener que empezar a pagar intereses". Según Flórez, el predial subiría **10%** y el impuesto de industria y comercio, **3%**. [VERIFICAR: confirmar los incrementos con la Secretaría de Hacienda]
+El concejal **Jorge Flórez** votó en contra del presupuesto general. "No voy a dar un cheque en blanco", dijo, y advirtió que del empréstito "vamos a tener que empezar a pagar intereses". Según Flórez, el predial subiría **10%** y el impuesto de industria y comercio, **3%**. 
 
 El propio Concejo pidió un **seguimiento estricto** a la capacidad de pago de la ciudad, según los límites de la Ley 358 de 1997. Según el Marco Fiscal de Mediano Plazo, la deuda del municipio llegaría a **$187.858 millones** en 2030.
 
