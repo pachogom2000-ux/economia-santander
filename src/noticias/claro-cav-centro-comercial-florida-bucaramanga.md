@@ -1,19 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Claro invierte $1.000 millones en nuevo CAV en Bucaramanga"
+eleventyExcludeFromCollections: false
+title: Claro invierte $1.000 millones en nuevo CAV en Bucaramanga
 date: 2026-12-07T07:00:00.000-05:00
 categoria: Industria
 chipTipo: recirc
 chipLabel: "Fuente: Claro Colombia"
-excerpt: Claro abrió su tercer Centro de Atención y Ventas en Bucaramanga, en
-  el Centro Comercial La Florida, con capacidad para atender a 9.000 clientes.
+excerpt: Claro abrió su tercer Centro de Atención y Ventas en Bucaramanga, en el
+  Centro Comercial La Florida, con capacidad para atender a 9.000 clientes.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-claro-cav-centro-comercial-florida-bucaramanga.jpg
+imagen: /assets/uploads/claro-centro-ventas-bga.webp
 imagenAlt: Centro de Atención y Ventas de Claro en Bucaramanga
 imagenTitle: Nuevo Centro de Atención y Ventas de Claro en Bucaramanga
-imagenPie: Claro invirtió más de $1.000 millones en su nuevo Centro de
-  Atención y Ventas del Centro Comercial La Florida, en Bucaramanga.
+imagenPie: Claro invirtió más de $1.000 millones en su nuevo Centro de Atención
+  y Ventas del Centro Comercial La Florida, en Bucaramanga.
 imagenCredito: Claro Colombia
 tags: noticias
 ---
