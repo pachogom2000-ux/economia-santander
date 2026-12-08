@@ -1,19 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Insolvencia de persona natural: qué es y quién la pide"
 date: 2026-12-08T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: Quien tiene deudas vencidas con dos o más acreedores por más de 90
-  días puede pedir la insolvencia. Qué es, quién la pide y qué cambió en 2025.
+excerpt: Quien tiene deudas vencidas con dos o más acreedores por más de 90 días
+  puede pedir la insolvencia. Qué es, quién la pide y qué cambió en 2025.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-insolvencia-persona-natural-que-es-quien-la-pide.jpg
+imagen: /assets/uploads/gettyimages-878980416.jpg
 imagenAlt: Persona revisando sus deudas antes de pedir la insolvencia
 imagenTitle: Insolvencia de persona natural, qué es y quién puede pedirla
-imagenPie: Quien tiene dos o más deudas vencidas por más de 90 días puede
-  pedir la insolvencia de persona natural no comerciante.
+imagenPie: Quien tiene dos o más deudas vencidas por más de 90 días puede pedir
+  la insolvencia de persona natural no comerciante.
 imagenCredito: Archivo particular
 guia: true
 tags: noticias
