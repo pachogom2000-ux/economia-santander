@@ -1,15 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Cierre tributario 2026: cinco errores que salen caros"
 date: 2026-12-08T07:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: recirc
 chipLabel: "Fuente: KPMG"
 excerpt: Facturar cuando llega el pago o dejar para 2027 los documentos soporte
-  puede costar caro. Cinco errores que conviene corregir antes del 31 de diciembre.
+  puede costar caro. Cinco errores que conviene corregir antes del 31 de
+  diciembre.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/facilidades-pago-dian.webp
+imagen: /assets/uploads/caso-samsung.webp
 imagenAlt: Contribuyente revisando su declaración de renta y una calculadora
 imagenTitle: Cierre tributario 2026 de las empresas
 imagenPie: KPMG recomienda conciliar la facturación, la contabilidad y la nómina
