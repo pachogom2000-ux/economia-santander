@@ -1,24 +1,23 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Cinco claves del éxito del Bucaramanga en su segunda final"
+eleventyExcludeFromCollections: false
+title: Cinco claves del éxito del Atlético Bucaramanga en su segunda final
 date: 2026-12-09T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: El Atlético Bucaramanga llegó a su segunda final en dos años. Un
-  repaso por los jugadores, técnicos, directiva y resiliencia detrás del
-  logro.
+excerpt: El Atlético Bucaramanga llegó a su segunda final en dos años. Un repaso
+  por los jugadores, técnicos, directiva y resiliencia detrás del logro.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-atletico-bucaramanga-cinco-claves-segunda-final.jpg
-imagenAlt: Hinchada del Atlético Bucaramanga celebrando en el estadio Alfonso López
+imagen: /assets/uploads/atletico-bucaramanga.webp
+imagenAlt: Atlético Bucaramanga finalista de la Liga Betplay 2-2026
 imagenTitle: Las claves de la segunda final del Atlético Bucaramanga
 imagenPie: Atlético Bucaramanga clasificó como primer finalista de la Liga
   BetPlay 2026-II, dos años después de su primer título.
-imagenCredito: Archivo particular
+imagenCredito: Tomada página oficial Atlético Bucaramanga.
 tags: noticias
 ---
-**Atlético Bucaramanga** es el primer finalista de la **Liga BetPlay 2026-II**, tras vencer **2-1 a América de Cali** en el Pascual Guerrero y quedarse con el liderato del Cuadrangular B. Es la **segunda final del club en dos años**, después del título histórico de 2024-I, el primero en sus 75 años de historia. Su rival saldrá del duelo entre **Independiente Santa Fe** e **Independiente Medellín**, que definían este martes al finalista del Cuadrangular A.
+**Atlético Bucaramanga** es el primer finalista de la **Liga BetPlay 2026-II**, tras vencer **2-1 a América de Cali** en el Pascual Guerrero y quedarse con el liderato del Cuadrangular B. Es la **segunda final del club en dos años**, después del título histórico de 2024-I, el primero que logró cuando el club celebrada 75 años de historia, ahora son 77. Su rival saldrá del duelo entre **Independiente Santa Fe** e **Independiente Medellín**, que definían este martes al finalista del Cuadrangular A.
 
 Estas son cinco claves detrás de un club que volvió a jugarse un título.
 
@@ -30,7 +29,7 @@ Buena parte de la nómina que ganó la primera estrella sigue en el plantel: **A
 
 Desde el título, Bucaramanga ha cuidado su banco técnico. **Rafael Dudamel**, quien dirigió al equipo hasta la estrella de 2024, ya había sido campeón con **Deportivo Cali** en 2021. Lo sucedió **Leonel Álvarez**, campeón tanto de jugador —con Atlético Nacional y América de Cali— como de técnico, en varios clubes del FPC. Hoy dirige **Pablo Peirano**, uruguayo que llegó en mayo de 2026 y que, por una ironía del fútbol, era el técnico de **Independiente Santa Fe** en la final de 2024: la misma que perdió ante este mismo Bucaramanga.
 
-A ese banco se sumaron refuerzos que hoy son piezas clave: **Emerson Batalla**, presentado a inicios de 2026 como el fichaje más valioso de toda la Liga BetPlay según Transfermarkt; **Félix Charrupí**, que llegó como agente libre desde Millonarios a mediados de 2025; y **Luciano Pons**, en el equipo desde enero de 2025, a quien el club le renovó contrato hasta 2028. Más que fichajes de última hora, son la prueba de un proyecto que las directivas vienen sosteniendo con el tiempo.
+A ese banco se sumaron refuerzos que hoy son piezas clave: **Emerson Batalla**, presentado a inicios de 2026 como el fichaje más valioso de toda la Liga BetPlay según Transfermarkt; **Félix Charrupí**, que llegó como agente libre desde Millonarios a mediados de 2025; y **Luciano Pons**, en el equipo desde enero de 2025, a quien el club le renovó contrato hasta 2028. Más que fichajes de última hora, son la prueba de un proyecto que las directivas vienen sosteniendo con el tiempo. Otro gran acierto: traer de figura en el arco a Cristopher Fiermarín, arquero uruguayo que llegó en 2026 a vestir los colores del Leopardo, gran refuerzo y titular de la Selección de Uruguay. 
 
 ## 3. Se las cree: de menos favorito a finalista
 
