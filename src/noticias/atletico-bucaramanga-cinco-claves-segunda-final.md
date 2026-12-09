@@ -1,24 +1,23 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Cinco claves del éxito del Bucaramanga en su segunda final"
+eleventyExcludeFromCollections: false
+title: Cinco claves del éxito del Atlético Bucaramanga en su segunda final
 date: 2026-12-09T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: El Atlético Bucaramanga llegó a su segunda final en dos años. Un
-  repaso por los jugadores, técnicos, directiva y resiliencia detrás del
-  logro.
+excerpt: El Atlético Bucaramanga llegó a su segunda final en dos años. Un repaso
+  por los jugadores, técnicos, directiva y resiliencia detrás del logro.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-atletico-bucaramanga-cinco-claves-segunda-final.jpg
-imagenAlt: Hinchada del Atlético Bucaramanga celebrando en el estadio Alfonso López
+imagen: /assets/uploads/atletico-bucaramanga.webp
+imagenAlt: Atlético Bucaramanga finalista de la Liga Betplay 2-2026
 imagenTitle: Las claves de la segunda final del Atlético Bucaramanga
 imagenPie: Atlético Bucaramanga clasificó como primer finalista de la Liga
   BetPlay 2026-II, dos años después de su primer título.
-imagenCredito: Archivo particular
+imagenCredito: Tomada página oficial Atlético Bucaramanga.
 tags: noticias
 ---
-**Atlético Bucaramanga** es el primer finalista de la **Liga BetPlay 2026-II**, tras vencer **2-1 a América de Cali** en el Pascual Guerrero y quedarse con el liderato del Cuadrangular B. Es la **segunda final del club en dos años**, después del título histórico de 2024-I, el primero en sus 75 años de historia. Su rival saldrá del duelo entre **Independiente Santa Fe** e **Independiente Medellín**, que definían este martes al finalista del Cuadrangular A.
+**Atlético Bucaramanga** es el primer finalista de la **Liga BetPlay 2026-II**, tras vencer **2-1 a América de Cali** en el Pascual Guerrero y quedarse con el liderato del Cuadrangular B. Es la **segunda final del club en dos años**, después del título histórico de 2024-I, el primero que logró cuando el club celebrada 75 años de historia, ahora son 77. Su rival saldrá del duelo entre **Independiente Santa Fe** e **Independiente Medellín**, que definían este martes al finalista del Cuadrangular A.
 
 Estas son cinco claves detrás de un club que volvió a jugarse un título.
 
