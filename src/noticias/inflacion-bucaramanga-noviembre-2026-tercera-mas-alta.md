@@ -1,13 +1,14 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Inflación de noviembre en Bucaramanga: 7,28%, la tercera"
 date: 2026-12-09T07:00:00.000-05:00
 categoria: Indicadores económicos
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: La inflación anual de Bucaramanga subió a 7,28% en noviembre, la tercera
-  más alta del país. El total nacional llegó a 6,62%, el mayor dato desde 2024.
+excerpt: La inflación anual de Bucaramanga subió a 7,28% en noviembre, la
+  tercera más alta del país. El total nacional llegó a 6,62%, el mayor dato
+  desde 2024.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/mercado-pixabay-vickyhevia.webp
 imagenAlt: Mercado en Bucaramanga con una de las inflaciones más altas del país
