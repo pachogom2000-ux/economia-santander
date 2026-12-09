@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Arturo Calle: así vestirán los colombianos esta Navidad"
 date: 2026-12-09T07:00:00.000-05:00
 categoria: Comercio y consumo
@@ -10,7 +10,7 @@ excerpt: Un estudio de Arturo Calle encuentra que la "familia escogida" y el
   azul noche marcan esta Navidad, mientras uno de cada cinco hogares ya vive
   solo.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-arturo-calle-tendencias-navidad-2026.jpg
+imagen: /assets/uploads/arturo-calle.webp
 imagenAlt: Reunión navideña con amigos vestidos de azul noche
 imagenTitle: Tendencias de Navidad 2026 según el estudio de Arturo Calle
 imagenPie: El estudio de macrotendencias de Arturo Calle encuentra que los
