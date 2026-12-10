@@ -1,16 +1,17 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Comercio en Santander crece 10,1%, jalonado por los carros"
+eleventyExcludeFromCollections: false
+title: Comercio en Santander crece 10,1%, jalonado por los carros
 date: 2026-12-10T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: Banco de la República"
 excerpt: Las ventas del comercio en Santander crecieron 10,1% en el tercer
-  trimestre, por encima del país. Los vehículos nuevos subieron 22,3%; ropa y calzado no.
+  trimestre, por encima del país. Los vehículos nuevos subieron 22,3%; ropa y
+  calzado no.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/cajera-centro-de-bucaramanga.webp
-imagenAlt: Persona realizando un pago en el comercio de Bucaramanga
+imagen: /assets/uploads/expo-diseno-ferreteria.webp
+imagenAlt: Personas realizando compras en el comercio de Bucaramanga
 imagenTitle: Comercio en Santander en el tercer trimestre de 2026
 imagenPie: Las ventas minoristas reales de Santander crecieron 10,1% anual entre
   julio y septiembre de 2026, según el Banco de la República.
