@@ -425,6 +425,7 @@ collections:
                   - { label: "Café (tonos cálidos)", value: "ad-cafe" }
                   - { label: "Nocturno (azul con destellos)", value: "ad-piro" }
                   - { label: "Firma (azul con dorado)", value: "ad-hj" }
+                  - { label: "Firma claro (marfil con azul)", value: "ad-hj-b" }
                   - { label: "Fábrica (azul con amarillo)", value: "ad-ph" }
               - { label: "Imagen de fondo", name: "imagen", widget: "image", required: false }
               - { label: "Logo del anunciante", name: "logo", widget: "image", required: false, hint: "Opcional. Si se sube, reemplaza el nombre escrito de la marca en el aviso. PNG con fondo blanco o transparente." }

@@ -788,6 +788,40 @@
     .ad-unit.ad-hj.ad-compacto .ad-text { -webkit-line-clamp: 3; }
   }
 
+  /* Hernández & Jaimes, versión B (mes 2): marfil con la foto de la recepción
+     y el logo iluminado. Misma disposición que .ad-hj; cambian los colores y
+     las etiquetas de público se leen como lista de chequeo. */
+  .ad-hj-b {
+    background: linear-gradient(118deg, #fbf9f3 0%, #f6f3ea 55%, #efe9da 100%);
+    color: #17344b;
+    container-type: inline-size;
+  }
+  .ad-hj-b .ad-tag { background: rgba(23,52,75,0.1); color: #17344b; }
+  .ad-hj-b .ad-headline { color: #17344b; }
+  .ad-hj-b .ad-text { color: #33475a; }
+  .ad-hj-b .ad-logo { box-shadow: 0 0 0 1px rgba(23,52,75,0.12); }
+  .ad-hj-b .ad-chips { flex-direction: column; gap: 5px; }
+  .ad-hj-b .ad-chips li { position: relative; padding: 0 0 0 20px; border-radius: 0; font-size: 13.5px; font-weight: 600; color: #17344b; background: none; }
+  .ad-hj-b .ad-chips li::before { content: ""; position: absolute; left: 2px; top: 4px; width: 10px; height: 6px; border-left: 2.5px solid #c9a94f; border-bottom: 2.5px solid #c9a94f; transform: rotate(-45deg); }
+  .ad-hj-b .ad-cta { background: #17344b; color: #fff; margin-top: 16px; transition: background 0.15s ease; }
+  .ad-hj-b:hover .ad-cta { background: #23506f; }
+  .ad-hj-b .ad-botones .ad-cta { margin-top: 16px; }
+  .ad-hj-b .ad-cta.ad-secundario, .ad-hj-b:hover .ad-cta.ad-secundario { background: transparent; color: #17344b; border-color: rgba(23,52,75,0.5); }
+  .ad-hj-b .ad-cta.ad-secundario:hover { background: rgba(23,52,75,0.06); }
+  .ad-unit.ad-hj-b .ad-media { width: 46%; }
+  .ad-unit.ad-hj-b .ad-media img { object-position: 70% 50%; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 26%, #000 55%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 26%, #000 55%); }
+  .ad-hj-b .ad-copy { max-width: 56%; }
+  @container (max-width: 560px) {
+    .ad-unit.ad-hj-b .ad-media {
+      position: relative; top: auto; right: auto; bottom: auto;
+      width: 100%; height: 150px; opacity: 1;
+    }
+    .ad-unit.ad-hj-b .ad-media img { -webkit-mask-image: none; mask-image: none; object-position: 60% 55%; }
+    .ad-hj-b .ad-copy { max-width: none; }
+    .ad-unit.ad-hj-b .ad-tag { background: rgba(13,34,51,0.78); color: #fff; }
+    .ad-unit.ad-hj-b .ad-logo img { height: 40px; }
+  }
+
   /* Lista de precios dentro del aviso (campo "precios" del CMS). La usa
      cualquier tema; el color de la cifra lo pone cada tema. */
   .ad-precios { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: 8px 22px; margin: 14px 0 0; padding: 0; list-style: none; }

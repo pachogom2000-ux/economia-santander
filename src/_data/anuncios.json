@@ -12,23 +12,19 @@
         "Inversión"
       ],
       "ctaSecundario": "Síganos en Instagram",
-      "texto": "Tramitamos procesos de <strong>insolvencia de persona natural no comerciante</strong> para reorganizar todas sus deudas en un solo acuerdo de pago.",
-      "tema": "ad-hj",
+      "texto": "Abogados y contadores en la misma oficina, en el <strong>Edificio Grancolombia</strong> de Bucaramanga.",
+      "tema": "ad-hj-b",
       "publico": [
-        "Pensionados",
-        "Rama Judicial",
-        "INPEC",
-        "Ejército",
-        "Policía",
-        "Docentes"
+        "Expertos en insolvencia de persona natural no comerciante",
+        "Pensionados y servidores públicos de todo el país"
       ],
-      "titular": "¿Las deudas no lo dejan respirar? Hay una salida legal",
+      "titular": "Organice todas sus deudas en un solo acuerdo",
       "logo": "/assets/logo-hernandez-jaimes.png",
-      "url": "Verdadero                    Falso",
-      "cta": "Agende asesoría personalizada gratuita vía WhatsApp",
+      "url": "https://wa.me/573006177706?text=Hola%2C%20vi%20su%20anuncio%20en%20Econom%C3%ADa%20Santander%20y%20quiero%20agendar%20una%20asesor%C3%ADa%20sobre%20insolvencia.",
+      "cta": "Agende asesoría personalizada gratuita vía WhatsApp →",
       "activo": true,
       "urlSecundaria": "https://www.instagram.com/abogadoshyj/",
-      "imagen": "/assets/ad-hernandez-jaimes.jpg",
+      "imagen": "/assets/ad-hernandez-jaimes-recepcion.jpg",
       "tipo": "estandar",
       "id": "hernandez-jaimes",
       "marca": "Hernández & Jaimes Abogados-Contadores Consultores"
