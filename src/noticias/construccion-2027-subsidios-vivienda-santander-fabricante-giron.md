@@ -1,26 +1,28 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Construcción 2027: el sector espera el regreso de subsidios"
 date: 2026-12-10T07:00:00.000-05:00
 categoria: Construcción
 chipTipo: propio
 chipLabel: Contenido en alianza
-excerpt: La venta de vivienda nueva cayó 11,7% en 2026 y los subsidios siguen
-  en vilo. Un fabricante de Girón explica qué necesita el sector para 2027.
+excerpt: La venta de vivienda nueva cayó 11,7% en 2026 y los subsidios siguen en
+  vilo. Un fabricante de Girón explica qué necesita el sector para 2027.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/luis-puerto-ramirez-proyectos-puerto-hernandez.jpg
-imagenAlt: Luis Puerto Ramírez, fundador de Proyectos Puerto Hernández, junto
-  a sus productos de acabados de construcción
-imagenTitle: Luis Puerto Ramírez, fundador de Proyectos Puerto Hernández
-imagenPie: Luis Puerto Ramírez, fundador de Proyectos Puerto Hernández, fabrica
-  en Girón Graniplast, estuco plástico y pintura para todo el país.
+imagen: /assets/uploads/fondos-inmobiliarios.jpg
+imagenAlt: "El sector espera la reactivación de la construcción con los
+  subsidios de vivienda en 2027. "
+imagenTitle: "La reactivación de la vivienda nueva es un momento esperado por la
+  construcción. "
+imagenPie: Durante el 2026 cayó muy fuerte la actividad económica de la construcción.
 imagenCredito: Archivo particular
 tags: noticias
 ---
 Entre enero y agosto de 2026 se vendieron en Colombia **105.226 viviendas nuevas**, un **11,7% menos** que en el mismo periodo de 2025, según Camacol. En Girón, **Luis Puerto Ramírez** lo mide de otra forma: antes vendía cinco apartamentos en una o dos semanas; hoy se demora entre cuatro y cinco meses.
 
 Luis es el fundador de **Proyectos Puerto Hernández**, que construye vivienda y fabrica Graniplast, estuco plástico y pintura. Por eso siente la caída por los dos lados.
+
+![Proyectos Puerto Hernández](/assets/uploads/puerto-hernandez-proyecto-nuevo.webp "Proyectos Puerto Hernández")
 
 **"Los productos que yo vendo van ligados 100% a la construcción. Si la construcción se cae, la venta se cae"**, dice.
 
@@ -33,8 +35,6 @@ Para Luis, la razón principal es el fin de los subsidios de vivienda: **"ahorit
 El sismo de magnitud 7,4 del **10 de agosto de 2026** en San José del Palmar (Chocó) golpeó aún más al mercado. En agosto, el índice de ventas fue de 40 puntos en los departamentos más afectados, frente a 84 en el resto del país, según Camacol.
 
 El área metropolitana de Bucaramanga licenció **258.890 m²** de construcción entre enero y mayo de 2026, **195.187 m² menos** que en el mismo periodo de 2025 (454.077 m²): una caída del **43%**. En ese mismo lapso, el país creció **29%**, de 8.510.257 m² a 10.982.314 m², según el boletín de mayo de 2026 de las Estadísticas de Licencias de Construcción (ELIC) del DANE.
-
-Esta nota no encontró una cifra oficial de Camacol Santander para las ventas de vivienda en el departamento en 2026; la pidió y queda pendiente de respuesta.
 
 ## ¿Volverán los subsidios de vivienda en 2027?
 
