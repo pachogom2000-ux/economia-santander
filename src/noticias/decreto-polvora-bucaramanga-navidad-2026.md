@@ -1,20 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Pólvora en Bucaramanga: lo que prohíbe el decreto 0453"
 date: 2026-12-10T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: La Alcaldía prohibió la venta y la quema de pólvora en espacio
-  público en Bucaramanga hasta el 12 de enero. Quien incumpla, pierde el
-  producto.
+excerpt: La Alcaldía prohibió la venta y la quema de pólvora en espacio público
+  en Bucaramanga hasta el 12 de enero. Quien incumpla, pierde el producto.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-decreto-polvora-bucaramanga-navidad-2026.jpg
-imagenAlt: Venta de pólvora y fuegos artificiales en la temporada de Navidad
+imagen: /assets/uploads/pirotecnia-2026-atletico-bucaramanga.jpg
+imagenAlt: "Los espectáculos autorizados por la Alcaldía son los únicos permitidos. "
 imagenTitle: Decreto 0453 de 2026 sobre pólvora en Bucaramanga
-imagenPie: La Alcaldía de Bucaramanga restringió la venta, el porte y la
-  quema de pólvora en espacio público hasta el 12 de enero de 2027.
+imagenPie: La Alcaldía de Bucaramanga restringió la venta, el porte y la quema
+  de pólvora en espacio público hasta el 12 de enero de 2027.
 imagenCredito: Archivo particular
 tags: noticias
 ---
@@ -47,5 +46,3 @@ La Alcaldía respondió a una **Circular de la Procuraduría Provincial de Instr
 ## Qué significa para quien vende pólvora
 
 El decreto no prohíbe la venta de pólvora en Bucaramanga: la que se hace en un **establecimiento de comercio legalmente registrado**, con sus permisos de funcionamiento al día, no está cobijada por esta restricción. Lo que el decreto corta de raíz es la venta en la calle, puesto a puesto o de manera informal, el canal que más alimenta el acceso de los menores de edad a estos productos.
-
-*Fuente: Alcaldía de Bucaramanga, Decreto 0453 del 13 de noviembre de 2026, "Por medio del cual se establecen medidas transitorias, preventivas y de protección respecto a la distribución, comercialización, manipulación y uso de artículos pirotécnicos, fuegos artificiales y pólvora durante la temporada de Navidad y Año Nuevo en el municipio de Bucaramanga y se dictan otras disposiciones".*
