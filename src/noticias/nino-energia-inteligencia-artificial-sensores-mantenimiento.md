@@ -1,21 +1,21 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "El Niño y la energía: sensores e IA para prevenir apagones"
 date: 2026-12-11T07:00:00.000-05:00
 categoria: Industria
 chipTipo: recirc
 chipLabel: "Fuente: SAS"
-excerpt: Con El Niño en curso, las empresas del sector de energía usan sensores e
-  inteligencia artificial para detectar fallas antes de que ocurran. Así funciona.
+excerpt: Con El Niño en curso, las empresas del sector de energía usan sensores
+  e inteligencia artificial para detectar fallas antes de que ocurran. Así
+  funciona.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/embalse-hidroelectrico-nino-2026.jpg
-imagenAlt: Embalse de una central hidroeléctrica con el nivel del agua por
-  debajo de la cota del vertedero.
+imagen: /assets/uploads/cencosud-paneles-solares.webp
+imagenAlt: Fenómeno de El Niño pone a prueba capacidad de energía en empresas
 imagenTitle: El Niño 2026-2027 y la operación del sistema eléctrico
 imagenPie: El IDEAM estima en 83% la probabilidad de que El Niño se mantenga
   fuerte o muy fuerte al menos hasta marzo de 2027.
-imagenCredito: "Foto: MinhVN123, Wikimedia Commons (CC0). Imagen de referencia."
+imagenCredito: Imagen de referencia.
 tags: noticias
 ---
 El **IDEAM** estima en **83%** la probabilidad de que **El Niño** se mantenga con intensidad fuerte a muy fuerte al menos hasta **marzo de 2027**. Para las empresas que generan y llevan la energía, eso significa operar con menos agua y más demanda, y con poco margen para que una falla deje sin luz a una ciudad.
