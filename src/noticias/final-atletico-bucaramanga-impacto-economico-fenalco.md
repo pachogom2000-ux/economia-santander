@@ -13,7 +13,7 @@ autor: Francisco Gómez - Director
 imagen: /assets/uploads/atletico-bucaramanga-2.webp
 imagenAlt: Atlético Bucaramanga finalista de la Liga BetPlay 2026-II
 imagenTitle: Impacto económico de la final del Atlético Bucaramanga
-imagenPie: El partido de vuelta de la final se jugará en Bucaramanga el 15 de
+imagenPie: El partido de vuelta de la final se jugará en Bucaramanga el 16 de
   diciembre de 2026.
 imagenCredito: Tomada página oficial Atlético Bucaramanga.
 tags: noticias
