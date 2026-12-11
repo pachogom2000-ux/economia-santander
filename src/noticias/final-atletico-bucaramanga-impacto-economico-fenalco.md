@@ -6,9 +6,9 @@ date: 2026-12-11T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: La final del Atlético Bucaramanga del 15 de diciembre dejaría entre
-  $40.000 y $43.000 millones en comercio, comidas y hoteles, según Fenalco
-  Santander.
+excerpt: La final del Atlético Bucaramanga y Santa Fe del 16 de diciembre
+  dejaría entre $40.000 y $43.000 millones en comercio, comidas y hoteles, según
+  Fenalco Santander.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/atletico-bucaramanga-2.webp
 imagenAlt: Atlético Bucaramanga finalista de la Liga BetPlay 2026-II
