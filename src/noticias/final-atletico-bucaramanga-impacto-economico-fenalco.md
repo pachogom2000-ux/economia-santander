@@ -1,15 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Final del Atlético Bucaramanga moverá hasta $43.000 millones"
+eleventyExcludeFromCollections: false
+title: Final del Atlético Bucaramanga moverá hasta $43.000 millones
 date: 2026-12-11T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: propio
 chipLabel: Redacción propia
 excerpt: La final del Atlético Bucaramanga del 15 de diciembre dejaría entre
-  $40.000 y $43.000 millones en comercio, comidas y hoteles, según Fenalco Santander.
+  $40.000 y $43.000 millones en comercio, comidas y hoteles, según Fenalco
+  Santander.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/atletico-bucaramanga.webp
+imagen: /assets/uploads/atletico-bucaramanga-2.webp
 imagenAlt: Atlético Bucaramanga finalista de la Liga BetPlay 2026-II
 imagenTitle: Impacto económico de la final del Atlético Bucaramanga
 imagenPie: El partido de vuelta de la final se jugará en Bucaramanga el 15 de
@@ -21,13 +22,15 @@ La final de la **Liga BetPlay 2026-II**, que el **Atlético Bucaramanga** defini
 
 Es más que lo que dejó la primera estrella. El 15 de junio de 2024, cuando el equipo fue campeón por primera vez, las ventas superaron los **$38.000 millones**, recordó **Alejandro Almeyda**, director ejecutivo del gremio.
 
+https://www.facebook.com/reel/2513461612727533
+
 ## ¿Quiénes venden más?
 
 Según Fenalco, los sectores que más se mueven con un partido así son:
 
-- **Ropa deportiva**, empezando por las camisetas del equipo.
-- **Comidas, bares y restaurantes**, con reuniones familiares y de amigos alrededor del partido.
-- **Entretenimiento.**
+* **Ropa deportiva**, empezando por las camisetas del equipo.
+* **Comidas, bares y restaurantes**, con reuniones familiares y de amigos alrededor del partido.
+* **Entretenimiento.**
 
 En esos sectores, el gremio espera un aumento de ventas de entre **25% y 30%**. En hotelería, calcula un incremento de **más de 8%**.
 
