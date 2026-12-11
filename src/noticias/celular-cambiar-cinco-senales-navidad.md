@@ -1,20 +1,21 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "¿Cambiar de celular? Cinco señales antes de comprar"
+eleventyExcludeFromCollections: false
+title: ¿Cambiar de celular? Cinco señales antes de comprar
 date: 2026-12-11T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Xiaomi"
 excerpt: La batería que no aguanta, la memoria llena o la falta de
-  actualizaciones avisan que es hora de cambiar de celular. Revíselo antes de comprar en diciembre.
+  actualizaciones avisan que es hora de cambiar de celular. Revíselo antes de
+  comprar en diciembre.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/celular-tookapic.webp
+imagen: /assets/uploads/celular-pixlr-pexels-apple.webp
 imagenAlt: Persona revisando su celular
 imagenTitle: Señales para saber si debe cambiar de celular
-imagenPie: Antes de comprar un celular nuevo en diciembre, conviene revisar si el
-  actual tiene arreglo.
-imagenCredito: Pixabay - Tookapic. Editada por Economía Santander.
+imagenPie: Antes de comprar un celular nuevo en diciembre, conviene revisar si
+  el actual tiene arreglo.
+imagenCredito: Pixabay - Pexels Apple. Editada por Economía Santander.
 tags: noticias
 ---
 Diciembre es la temporada en que muchos deciden cambiar de celular, con la prima en el bolsillo y las promociones de fin de año. Pero la edad del teléfono no basta para decidir. Hay cinco señales que indican que de verdad se quedó corto, según los expertos de tecnología de **Xiaomi**.
