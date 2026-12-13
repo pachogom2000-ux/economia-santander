@@ -1,18 +1,18 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Clic suma vuelo directo Bucaramanga-Cartagena en diciembre"
+eleventyExcludeFromCollections: false
+title: Clic suma vuelo directo Bucaramanga-Cartagena en diciembre
 date: 2026-12-13T07:00:00.000-05:00
 categoria: Turismo y hotelería
 chipTipo: recirc
 chipLabel: "Fuente: Clic Air"
-excerpt: Clic ofrecerá vuelos directos Bucaramanga-Cartagena del 18 de
-  diciembre al 18 de enero, la segunda aerolínea en abrir esa ruta directa,
-  tras Wingo.
+excerpt: Clic ofrecerá vuelos directos Bucaramanga-Cartagena del 18 de diciembre
+  al 18 de enero, la segunda aerolínea en abrir esa ruta directa, tras Wingo.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-clic-vuelo-directo-bucaramanga-cartagena-diciembre-2026.jpg
+imagen: /assets/uploads/clic-aerolinea.webp
 imagenAlt: Avión en pista durante la temporada de vuelos de diciembre
-imagenTitle: Clic abre vuelos directos entre Bucaramanga y Cartagena para la temporada de fin de año
+imagenTitle: Clic abre vuelos directos entre Bucaramanga y Cartagena para la
+  temporada de fin de año
 imagenPie: La ruta Bucaramanga-Cartagena de Clic operará entre el 18 de
   diciembre de 2026 y el 18 de enero de 2027.
 imagenCredito: Imagen de referencia.
