@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Nóminas de Bucaramanga y Santa Fe: lo que vale la final"
 date: 2026-12-13T07:00:00.000-05:00
 categoria: Comercio y consumo
@@ -10,7 +10,7 @@ excerpt: Bucaramanga, con la nómina más barata de su grupo, define el título
   ante Santa Fe. Comparamos jugadores, rivales de cuadrangular y lo que paga
   ganar.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-nominas-atletico-bucaramanga-santa-fe-final-2026.jpg
+imagen: /assets/uploads/santa-fe-vs-ab.webp
 imagenAlt: Jugadores del Atlético Bucaramanga antes de la final de la Liga BetPlay 2026-II
 imagenTitle: Comparación de nóminas entre Atlético Bucaramanga e Independiente Santa Fe
 imagenPie: Bucaramanga llega a la final con la plantilla más económica de las
@@ -19,6 +19,12 @@ imagenCredito: Imagen de referencia.
 tags: noticias
 ---
 **Atlético Bucaramanga** e **Independiente Santa Fe** juegan la final de la Liga BetPlay 2026-II con nóminas que suman, entre los dos equipos, cerca de **US$25 millones** de valor de mercado. La paradoja es que ninguno de los dos finalistas tiene la plantilla más cara del campeonato, y Bucaramanga llega con la más barata de su cuadrangular.
+
+El partido de ida se disputa este domingo, 13 de diciembre, en el estadio Nemesio Camacho 'el Campín' de Bogotá, a las 6:20 p.m. El de vuelta será el próximo 16 de diciembre de 2026, en la cancha del Atlético Bucaramanga, en el estadio Américo Montanini de la ciudad santandereana. 
+
+Ambos equipos se enfrentan otra vez en una final, repitiendo lo ocurrido en 2024. En el torneo de primer semestre el conjunto de "Los Leopardos" alcanzó su primera estrella, primer título profesional para el plantel en aquellos 75 años de existencia, ahora va por la segunda en su escudo. Y para Santa Fe, representa la revancha tras aguardar dos años para una final y otra oportunidad de alcanzar su indécima estrella. 
+
+¿Quién tiene la clave para vencer? No se sabe, lo cierto es que los analistas futboleros **ven dos equipos muy parecidos en su fútbol y forma de desplegar la idea táctica de sus respectivos técnicos.** Pero los hinchas solo ven al equipo de sus amores al frente, queriendo ver alzar el trofeo de campeón. Por ahora, saquemos algunos datos económicos de esta final, una de las más parejas y por lo tanto, impredecibles de los últimos torneos cortos en el campeonato de fútbol profesional colombiano. 
 
 ## ¿Cuánto valían las nóminas del Cuadrangular B, el de Bucaramanga?
 
@@ -40,7 +46,7 @@ Santa Fe compitió en el Cuadrangular A junto a Atlético Nacional, Independient
 * **Independiente Medellín:** US$15,3 millones
 * **Once Caldas:** US$10,7 millones
 
-Santa Fe tampoco llegó a la final con la plantilla más valiosa de su grupo: Nacional vale casi el doble.
+Santa Fe tampoco llegó a la final con la plantilla más valiosa de su grupo: Nacional vale casi el doble. Incluso, las nóminas de Atlético Bucaramanga y Santa Fe sumadas valen casi lo mismo que todo Atlético Nacional solo.
 
 ## Los 5 jugadores más valiosos de cada nómina
 
