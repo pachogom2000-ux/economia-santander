@@ -1,13 +1,14 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Pólvora y bebés: cómo proteger sus oídos y su sueño"
 date: 2026-12-13T07:00:00.000-05:00
 categoria: Glosario y guías
 chipTipo: recirc
 chipLabel: "Fuente: Momcozy"
 excerpt: Un petardo puede llegar a 150 decibeles, el doble de lo seguro. Cómo
-  proteger los oídos y el sueño de los bebés en las noches de Navidad y Año Nuevo.
+  proteger los oídos y el sueño de los bebés en las noches de Navidad y Año
+  Nuevo.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/papa-y-bebe-pixabay-publicdomainpictures.webp
 imagenAlt: Padre cargando a su bebé recién nacido
