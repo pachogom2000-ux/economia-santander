@@ -1,13 +1,14 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Corredores inmobiliarios: la ley que se puede hundir"
 date: 2026-12-14T07:00:00.000-05:00
 categoria: Construcción
 chipTipo: recirc
 chipLabel: "Fuente: Fedelonjas"
 excerpt: Cualquiera puede ser corredor de finca raíz en Colombia sin acreditar
-  nada. Un proyecto de ley lo cambiaría, pero se le acaba el tiempo en el Congreso.
+  nada. Un proyecto de ley lo cambiaría, pero se le acaba el tiempo en el
+  Congreso.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/firma-de-un-contrato-de-arrendamiento-de-vivienda.webp
 imagenAlt: Firma de un contrato de compraventa de vivienda
