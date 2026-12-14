@@ -6,13 +6,16 @@ date: 2026-12-14T09:30:00.000-05:00
 categoria: Construcción
 chipTipo: propio
 chipLabel: Contenido en alianza
-excerpt: "Graniplast para fachadas, estuco para preparar muros y pintura tipo 1 o tipo 2: qué lleva cada parte de su obra y cuánto cuesta el material en 2026."
+excerpt: "Graniplast para fachadas, estuco para preparar muros y pintura tipo 1
+  o tipo 2: qué lleva cada parte de su obra y cuánto cuesta el material en
+  2026."
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/graniplast-estuco-pintura-puerto-hernandez.jpg
-imagenAlt: Brocha de Proyectos Puerto Hernández sobre un tarro de pintura
+imagen: /assets/uploads/graniplast-puertos-hernandez.webp
+imagenAlt: Torres de Madeira, norte Bucaramanga, Graniplast vendido por Puerto Hernández.
 imagenTitle: Graniplast, estuco y pintura de Proyectos Puerto Hernández
-imagenPie: Proyectos Puerto Hernández fabrica en Girón Graniplast, estuco plástico, pinturas y Sicoplast, y despacha a todo el país.
-imagenCredito: "Imagen: Economía Santander"
+imagenPie: Proyectos Puerto Hernández fabrica en Girón Graniplast, estuco
+  plástico, pinturas y Sicoplast, y despacha a todo el país.
+imagenCredito: "Imagen: Economía Santander /Archivo particular"
 guia: true
 tags: noticias
 ---
