@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Cuánto subiría el SOAT en 2027, sin resolución oficial"
+eleventyExcludeFromCollections: false
+title: Cuánto subiría el SOAT en 2027, sin resolución oficial
 date: 2026-12-14T07:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: propio
@@ -10,11 +10,11 @@ excerpt: La Superfinanciera no ha fijado el SOAT 2027. Con una UVT que podría
   subir 6,32%, estimamos cuánto pagarían motos y carros, sin ser la tarifa
   oficial.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-soat-2027-proyeccion-uvt-sin-resolucion.jpg
+imagen: /assets/uploads/soat-2027.webp
 imagenAlt: Documentos de tránsito y seguro obligatorio de un vehículo
 imagenTitle: Proyección del SOAT 2027 antes de la resolución de la Superfinanciera
-imagenPie: La Superintendencia Financiera suele publicar las tarifas
-  definitivas del SOAT en la última semana de diciembre.
+imagenPie: La Superintendencia Financiera suele publicar las tarifas definitivas
+  del SOAT en la última semana de diciembre.
 imagenCredito: Imagen de referencia.
 tags: noticias
 ---
