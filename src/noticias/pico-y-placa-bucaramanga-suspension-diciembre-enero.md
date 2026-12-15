@@ -6,18 +6,18 @@ date: 2026-12-15T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: Tránsito de Bucaramanga"
-excerpt: "La Alcaldía de Bucaramanga suspende el pico y placa del 28 de
-  diciembre al 11 de enero. Así sigue la rotación hasta entonces y qué
-  falta por confirmar."
+excerpt: La Alcaldía de Bucaramanga suspende el pico y placa del 28 de diciembre
+  al 11 de enero. Así sigue la rotación hasta entonces y qué falta por
+  confirmar.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-pico-y-placa-bucaramanga-suspension-diciembre-enero.jpg
+imagen: /assets/uploads/movilidad-bucaramanga-autopista-floridablanca.webp
 imagenAlt: Vehículos particulares circulando en una vía de Bucaramanga
 imagenTitle: Suspensión del pico y placa en Bucaramanga por fin de año
-imagenPie: El pico y placa de Bucaramanga queda suspendido del 28 de
-  diciembre al 11 de enero por la temporada de vacaciones.
+imagenPie: El pico y placa de Bucaramanga queda suspendido del 28 de diciembre
+  al 11 de enero por la temporada de vacaciones.
 imagenCredito: Archivo Economía Santander.
-tags: noticias
 guia: true
+tags: noticias
 ---
 
 Sin pico y placa en Bucaramanga del **lunes 28 de diciembre de 2026 al lunes 11 de enero de 2027**. Son 15 días corridos en los que los vehículos particulares pueden circular sin importar el último dígito de la placa.
