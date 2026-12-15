@@ -1,20 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Xiaomi 18 Pro y Pro Max en Colombia: precio y dónde comprar"
 date: 2026-12-15T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Xiaomi"
 excerpt: Xiaomi lanzó en Colombia el 18 Pro y Pro Max, con pantalla trasera,
-  cámara Leica de 200 MP y Snapdragon 8 Elite. Compare precios antes de
-  comprar.
+  cámara Leica de 200 MP y Snapdragon 8 Elite. Compare precios antes de comprar.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-xiaomi-18-pro-pro-max-colombia-precio-donde-comprar.jpg
+imagen: /assets/uploads/xiaomi-18-pro.webp
 imagenAlt: Celular Xiaomi con cámara trasera de varios lentes
 imagenTitle: Xiaomi 18 Pro y Pro Max llegaron a Colombia
-imagenPie: Xiaomi presentó su serie 18 Pro en Colombia el 10 de diciembre,
-  con precios de lista desde $5.799.900.
+imagenPie: Xiaomi presentó su serie 18 Pro en Colombia el 10 de diciembre, con
+  precios de lista desde $5.799.900.
 imagenCredito: Pexels. Editada por Economía Santander.
 tags: noticias
 ---
@@ -53,19 +52,19 @@ La batería del Pro es de 6.000 mAh con carga de 90 W por cable; la del Pro Max,
 
 ## Precio oficial y disponibilidad en Colombia
 
-Según el comunicado de Xiaomi, el **18 Pro Max** parte de **$6.799.900** y el **18 Pro** de **$5.799.900**, disponibles desde el 10 de diciembre en mi.com, tiendas Xiaomi y canales aliados. El comunicado no aclara con precisión qué configuración corresponde a cada precio de lista, así que conviene confirmar en el punto de venta la combinación exacta de RAM y almacenamiento antes de pagar.
+Según el comunicado de Xiaomi, el **18 Pro Max** parte de **$6.799.900** y el **18 Pro** de **$5.799.900**, disponibles desde el 10 de diciembre en mi.com, tiendas Xiaomi y canales aliados. El fabricante no aclara con precisión qué configuración corresponde a cada precio de lista, así que conviene confirmar en el punto de venta la combinación exacta de RAM y almacenamiento antes de pagar.
 
 ## Dónde comprarlo más barato: comparativo de precios
 
 Los grandes almacenes ya tienen el equipo en oferta. Estos son los precios revisados en sus portales a mediados de diciembre, que corresponden a promociones con fecha límite y sujetas a existencias:
 
-| Tienda | Modelo | Precio |
-|---|---|---|
-| Éxito | 18 Pro Max (512 GB / 12 GB) | Desde $5.899.905 con Visa; $6.799.900 con otros medios de pago |
-| Falabella | 18 Pro (512 GB / 12 GB) | $4.999.900 (antes $5.799.900) |
-| Falabella | 18 Pro Max (512 GB / 12 GB) | $5.999.900 (antes $6.799.900) |
-| Alkosto | 18 Pro (512 GB / 12 GB) | $5.799.050; $5.599.050 con tarjetas aliadas |
-| Mercado Libre | 18 Pro (512 GB / 12 GB) | $5.799.900 (antes $6.799.900); $5.699.900 con cupón |
+| Tienda        | Modelo                      | Precio                                                         |
+| ------------- | --------------------------- | -------------------------------------------------------------- |
+| Éxito         | 18 Pro Max (512 GB / 12 GB) | Desde $5.899.905 con Visa; $6.799.900 con otros medios de pago |
+| Falabella     | 18 Pro (512 GB / 12 GB)     | $4.999.900 (antes $5.799.900)                                  |
+| Falabella     | 18 Pro Max (512 GB / 12 GB) | $5.999.900 (antes $6.799.900)                                  |
+| Alkosto       | 18 Pro (512 GB / 12 GB)     | $5.799.050; $5.599.050 con tarjetas aliadas                    |
+| Mercado Libre | 18 Pro (512 GB / 12 GB)     | $5.799.900 (antes $6.799.900); $5.699.900 con cupón            |
 
 La promoción de Éxito está anunciada como válida **del 10 al 31 de diciembre de 2026, hasta agotar existencias**. Antes de comprar por internet, [revise las recomendaciones para pagar sin caer en fraudes](/noticias/black-friday-2026-compras-seguras-fraude-pse/): verificar que el vendedor sea la tienda oficial y no un tercero, y desconfiar de un precio muy por debajo del resto.
 
