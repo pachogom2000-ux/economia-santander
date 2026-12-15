@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Subsidio de $600.000 para 3.647 estudiantes de Santander"
+eleventyExcludeFromCollections: false
+title: Subsidio de $600.000 para 3.647 estudiantes de Santander
 date: 2026-12-15T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
@@ -10,9 +10,10 @@ excerpt: La Gobernación de Santander e ICETEX abrieron la convocatoria para
   3.647 subsidios de $600.000 a estudiantes de los 82 municipios no
   certificados.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-subsidio-600000-estudiantes-santander-icetex.jpg
+imagen: /assets/uploads/icetex-condonara-intereses.webp
 imagenAlt: Estudiante universitario con sus documentos de inscripción
-imagenTitle: Convocatoria de incentivos de permanencia en la educación superior, Santander 2026-II
+imagenTitle: Convocatoria de incentivos de permanencia en la educación superior,
+  Santander 2026-II
 imagenPie: El Fondo Departamental de Apoyo para la Permanencia en la Educación
   Superior proyecta beneficiar hasta 3.647 estudiantes.
 imagenCredito: Imagen de referencia.
