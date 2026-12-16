@@ -9,8 +9,8 @@ chipLabel: "Fuente: Tránsito de Bucaramanga"
 excerpt: Tránsito de Bucaramanga rebaja hasta 99% la deuda de grúa y patios de
   los vehículos inmovilizados. Hay plazo hasta el 30 de diciembre para sacarlos.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/movilidad-bucaramanga-autopista-floridablanca.webp
-imagenAlt: Movilidad en hora pico en Bucaramanga autopista Floridablanca
+imagen: /assets/uploads/morosos-transito-bucaramanga.webp
+imagenAlt: Motos patios en Tránsito de Bucaramanga
 imagenTitle: Descuentos en grúa y patios de Tránsito de Bucaramanga
 imagenPie: Tránsito de Bucaramanga tiene 14.590 vehículos inmovilizados en sus
   patios, que están al 143% de su capacidad.
