@@ -9,7 +9,7 @@ chipLabel: Redacción propia
 excerpt: "Tras tres años sin acuerdo, Gobierno, gremios y sindicatos pactaron
   10,1% para el salario mínimo de 2027: $1.927.746 más $294.254 de transporte."
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-salario-minimo-2027-acuerdo-10-1-por-ciento.jpg
+imagen: /assets/uploads/peso-colombiano.webp
 imagenAlt: Billetes de pesos colombianos sobre una mesa
 imagenTitle: Acuerdo del salario mínimo para 2027 en Colombia
 imagenPie: El salario mínimo de 2027 quedó en $1.927.746, tras un alza de 10,1%
