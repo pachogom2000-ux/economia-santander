@@ -6,15 +6,14 @@ date: 2026-12-16T07:00:00.000-05:00
 categoria: Empleo
 chipTipo: recirc
 chipLabel: "Fuente: BluRadio"
-excerpt: "El alza de 10,1% del salario mínimo de 2027 también sube pensiones,
-  topes de VIS, salario integral y otros costos atados por ley al nuevo
-  SMMLV."
+excerpt: El alza de 10,1% del salario mínimo de 2027 también sube pensiones,
+  topes de VIS, salario integral y otros costos atados por ley al nuevo SMMLV.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-salario-minimo-2027-efecto-domino-costos.jpg
+imagen: /assets/uploads/arriendo-santander.webp
 imagenAlt: Billetes y monedas de pesos colombianos junto a una calculadora
 imagenTitle: Efecto dominó del salario mínimo 2027 en otros costos
-imagenPie: El 10,1% de alza del salario mínimo de 2027 también mueve
-  pensiones, topes de vivienda y otros valores atados al SMMLV.
+imagenPie: El 10,1% de alza del salario mínimo de 2027 también mueve pensiones,
+  topes de vivienda y otros valores atados al SMMLV.
 imagenCredito: Archivo particular.
 tags: noticias
 ---
