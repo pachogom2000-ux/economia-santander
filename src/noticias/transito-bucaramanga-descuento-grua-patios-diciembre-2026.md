@@ -1,6 +1,6 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Patios de Tránsito Bucaramanga: 99% de descuento en diciembre"
 date: 2026-12-16T07:00:00.000-05:00
 categoria: Finanzas personales
