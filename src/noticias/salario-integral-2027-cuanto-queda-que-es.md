@@ -6,11 +6,11 @@ date: 2026-12-16T07:00:00.000-05:00
 categoria: Empleo
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: "Con el salario mínimo de 2027 en $1.927.746, el piso del salario
+excerpt: Con el salario mínimo de 2027 en $1.927.746, el piso del salario
   integral sube a $25.060.698 al mes. Le explicamos qué es y quién puede
-  recibirlo."
+  recibirlo.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-salario-integral-2027-cuanto-queda-que-es.jpg
+imagen: /assets/uploads/letra-menuda-bancos.webp
 imagenAlt: Persona firmando un contrato laboral
 imagenTitle: Salario integral 2027 en Colombia
 imagenPie: El piso del salario integral queda en $25.060.698 al mes con el
