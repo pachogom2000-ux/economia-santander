@@ -1,16 +1,17 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "AXA Colpatria abre su segundo centro médico en Bucaramanga"
+eleventyExcludeFromCollections: false
+title: AXA Colpatria abre su segundo centro médico en Bucaramanga
 date: 2026-12-18T07:00:00.000-05:00
 categoria: Inversión
 chipTipo: recirc
 chipLabel: "Fuente: AXA Colpatria"
 excerpt: AXA Colpatria inauguró un Centro de Especialistas Médicos en
-  Bucaramanga, su segunda sede en la ciudad. Proyecta tener 14 centros en el país al 2030.
+  Bucaramanga, su segunda sede en la ciudad. Proyecta tener 14 centros en el
+  país al 2030.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/copagos-salud.webp
-imagenAlt: Medicamentos y atención en salud en Bucaramanga
+imagen: /assets/uploads/centro-medico-axxa.webp
+imagenAlt: Nuevo centro médico de AXA Colpatria en Bucaramanga
 imagenTitle: Nuevo centro médico de AXA Colpatria en Bucaramanga
 imagenPie: Con la nueva sede, AXA Colpatria completa dos centros médicos propios
   en Bucaramanga.
