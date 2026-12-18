@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
-title: "Bumangués Pedro Uribe preside la Cámara Colombo Americana"
+eleventyExcludeFromCollections: false
+title: Bumangués Pedro Uribe preside la Cámara Colombo Americana
 date: 2026-12-18T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: recirc
@@ -9,11 +9,11 @@ chipLabel: "Fuente: Cámara Colombo Americana de Miami"
 excerpt: El bumangués Pedro Uribe, exdirectivo de Microsoft, IBM y Accenture,
   asumió la presidencia de la Cámara Colombo Americana de Miami en sus 50 años.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
-imagenAlt: Vista panorámica de Bucaramanga y su área metropolitana
+imagen: /assets/uploads/pedro-uribe.webp
+imagenAlt: Pedro Uribe, presidente de la Cámara Colombo Americana de Miami
 imagenTitle: Pedro Uribe, presidente de la Cámara Colombo Americana de Miami
-imagenPie: El bumangués Pedro Uribe preside desde el 1 de diciembre la
-  Colombian American Chamber of Commerce Miami.
+imagenPie: El bumangués Pedro Uribe preside desde el 1 de diciembre la Colombian
+  American Chamber of Commerce Miami.
 imagenCredito: "Foto: Archivo particular/Economía Santander."
 tags: noticias
 ---
