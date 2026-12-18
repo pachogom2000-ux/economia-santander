@@ -7,7 +7,7 @@ categoria: Inversión
 chipTipo: recirc
 chipLabel: "Fuente: AXA Colpatria"
 excerpt: AXA Colpatria inauguró un Centro de Especialistas Médicos en
-  Bucaramanga, su segunda sede en la ciudad. Proyecta 14 centros en el país al 2030.
+  Bucaramanga, su segunda sede en la ciudad. Proyecta tener 14 centros en el país al 2030.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/copagos-salud.webp
 imagenAlt: Medicamentos y atención en salud en Bucaramanga
