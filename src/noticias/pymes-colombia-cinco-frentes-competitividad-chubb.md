@@ -6,16 +6,14 @@ date: 2026-12-18T07:00:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: recirc
 chipLabel: "Fuente: Chubb Seguros"
-excerpt: "Un Barómetro de Chubb identifica cinco frentes —clientes,
-  finanzas, tecnología, talento y seguros— que definen si una pyme crece
-  o sobrevive."
+excerpt: Un Barómetro de Chubb identifica cinco frentes —clientes, finanzas,
+  tecnología, talento y seguros— que definen si una pyme crece o sobrevive.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/PENDIENTE-pymes-colombia-cinco-frentes-competitividad-chubb.jpg
+imagen: /assets/uploads/trabajo-pixabay-firmbee-ux.webp
 imagenAlt: Propietaria de un pequeño negocio revisando su inventario
 imagenTitle: Cinco frentes de competitividad de las pymes colombianas
-imagenPie: El Barómetro de Pymes 2025 de Chubb identifica cinco frentes
-  que distinguen a las empresas que crecen de las que apenas sostienen
-  su operación.
+imagenPie: El Barómetro de Pymes 2025 de Chubb identifica cinco frentes que
+  distinguen a las empresas que crecen de las que apenas sostienen su operación.
 imagenCredito: Archivo particular.
 tags: noticias
 ---
