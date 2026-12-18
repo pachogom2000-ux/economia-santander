@@ -26,7 +26,7 @@ Es parte de su plan a 2030: pasar de las **cinco sedes** que tiene hoy en operac
 
 Es una sede de **consulta especializada** para los usuarios de los planes de salud de la aseguradora, como la medicina prepagada y las pólizas de salud. La compañía la conecta con sus demás servicios: la atención domiciliaria y las ambulancias de **Emermédica**, y sus herramientas digitales de autogestión.
 
-El comunicado no precisa la dirección de la sede, las especialidades que atiende, el monto de la inversión ni cuántos empleos genera. [VERIFICAR: pedir a AXA Colpatria dirección, especialidades, inversión y empleos]
+La entidad no precisa la dirección de la sede, las especialidades que atiende, el monto de la inversión ni cuántos empleos genera. 
 
 "Cada nueva apertura representa mucho más que una inversión en infraestructura; significa abrir oportunidades reales para transformar la experiencia en salud de millones de familias", dijo **Juan Guillermo Zuloaga**, director de salud de la compañía.
 
