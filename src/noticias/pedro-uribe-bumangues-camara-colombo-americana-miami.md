@@ -21,6 +21,8 @@ Un bumangués está al frente de la cámara que reúne a los empresarios colombi
 
 Uribe viene de la industria tecnológica: ocupó cargos directivos en **Microsoft**, **IBM** y **Accenture**, y hoy es cofundador de **Avenzza**, una firma que asesora a empresas y personas en el uso de inteligencia artificial. La Junta Directiva de la Cámara lo escogió buscando un perfil con visión global y experiencia ejecutiva.
 
+Es ingeniero de sistemas Cum Laude de la Universidad Industrial de Santander, especializado en estrategia de negocios en el Instituto tecnológico de Massachusetts (MIT) en Estados Unidos, con especialización en el sector Público en el London Business School (UK) y mercadeo digital de Kellogg School of Management (USA).
+
 ## ¿Qué quiere hacer?
 
 Su meta es convertir a la Cámara en "el principal catalizador de negocios entre Colombia y Miami como la puerta de entrada a Estados Unidos", dijo. "Las grandes oportunidades surgen cuando conectamos talento, conocimiento, tecnología y propósito".
