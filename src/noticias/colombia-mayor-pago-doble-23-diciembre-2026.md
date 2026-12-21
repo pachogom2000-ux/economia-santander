@@ -1,13 +1,14 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Colombia Mayor: pago doble de hasta $460.000 desde el 23"
-date: 2026-12-22T07:00:00.000-05:00
+date: 2026-12-21T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Prosperidad Social"
 excerpt: Desde el 23 de diciembre, Colombia Mayor paga un ciclo doble de hasta
-  $460.000 a más de 2,8 millones de adultos mayores. Consulte si está en la lista.
+  $460.000 a más de 2,8 millones de adultos mayores. Consulte si está en la
+  lista.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/pensionado-pixabay-stevepb.webp
 imagenAlt: Adulto mayor sostiene billetes colombianos
