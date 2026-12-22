@@ -2,7 +2,7 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: false
 title: "RUGE: el régimen de estabilidad para invertir en Colombia"
-date: 2026-12-21T07:00:00.000-05:00
+date: 2026-12-22T07:14:00.000-05:00
 categoria: Inversión
 chipTipo: recirc
 chipLabel: "Fuente: Congreso de la República"
