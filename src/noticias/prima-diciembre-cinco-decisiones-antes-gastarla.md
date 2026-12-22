@@ -1,22 +1,25 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Prima de diciembre: cinco decisiones antes de gastarla"
-date: 2026-12-21T07:00:00.000-05:00
+date: 2026-12-22T07:11:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: KPMG Colombia"
-excerpt: "Quien gana el mínimo recibió $1.000.000 de prima. KPMG propone cinco decisiones para repartirla y no empezar 2027 pidiendo prestado para pagar enero."
+excerpt: Quien gana el mínimo recibió $1.000.000 de prima. KPMG propone cinco
+  decisiones para repartirla y no empezar 2027 pidiendo prestado para pagar
+  enero.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/ahorro-cdt-colombia.webp
 imagenAlt: Persona organizando billetes y cuentas del hogar
 imagenTitle: Cinco decisiones para la prima de diciembre
-imagenPie: Ocho de cada diez colombianos encuestados se han arrepentido alguna vez de cómo gastaron su prima, según MejorCDT.
+imagenPie: Ocho de cada diez colombianos encuestados se han arrepentido alguna
+  vez de cómo gastaron su prima, según MejorCDT.
 imagenCredito: Archivo particular
 guia: true
 tags: noticias
 ---
-<!-- [VERIFICAR] Imagen provisional (ahorro-cdt-colombia.webp, ya usada en otras notas). Cambiar por una propia de 1200 px o más. -->
+
 
 Un trabajador que gana el salario mínimo y laboró todo el segundo semestre recibió **$1.000.000** de prima de diciembre. Ocho de cada diez colombianos encuestados se han arrepentido alguna vez de cómo gastaron ese dinero, según el **Índice de Arrepentimiento Financiero 2026** de **MejorCDT**.
 
@@ -28,7 +31,7 @@ La prima de servicios equivale a **30 días de salario por año**, pagados en do
 
 La cuenta es: (salario + auxilio de transporte) × días trabajados en el semestre ÷ 360. Con el salario mínimo de 2026, **$1.750.905**, más el auxilio de transporte de **$249.095**, la base es $2.000.000. Seis meses completos dan **$1.000.000**.
 
-Si trabajó menos tiempo, recibe la parte proporcional. Si su empleador no le pagó a tiempo, puede reclamar ante la inspección del **Ministerio del Trabajo**. <!-- [VERIFICAR] ¿Agregar voz de la Dirección Territorial Santander del Ministerio del Trabajo o de un abogado laboralista? -->
+Si trabajó menos tiempo, recibe la parte proporcional. Si su empleador no le pagó a tiempo, puede reclamar ante la inspección del **Ministerio del Trabajo**. 
 
 ## 1. Haga primero las cuentas de enero
 
@@ -64,12 +67,12 @@ Verifique además que la entidad esté vigilada por la **Superintendencia Financ
 
 KPMG pone el caso de un trabajador que recibe **$1.500.000**:
 
-| Destino | Valor | Porcentaje |
-|---|---|---|
-| Reducir deudas | $600.000 | 40% |
-| Gastos de comienzo de año | $450.000 | 30% |
-| Celebraciones | $300.000 | 20% |
-| Ahorro | $150.000 | 10% |
+| Destino                   | Valor    | Porcentaje |
+| ------------------------- | -------- | ---------- |
+| Reducir deudas            | $600.000 | 40%        |
+| Gastos de comienzo de año | $450.000 | 30%        |
+| Celebraciones             | $300.000 | 20%        |
+| Ahorro                    | $150.000 | 10%        |
 
 La firma advierte que estos porcentajes no sirven para todos. El reparto cambia mucho para quien no tiene deudas, tiene hijos en edad escolar o recibe ingresos inestables.
 
