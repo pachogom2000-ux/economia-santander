@@ -1,8 +1,8 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Insolvencia empresarial: por qué quiebran los rentables"
-date: 2026-12-22T09:00:00.000-05:00
+date: 2026-12-23T07:05:00.000-05:00
 categoria: Emprendimiento y pymes
 chipTipo: recirc
 chipLabel: "Fuente: comunicado de Wemprende"
