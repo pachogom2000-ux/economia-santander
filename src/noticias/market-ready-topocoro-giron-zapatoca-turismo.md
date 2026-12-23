@@ -1,19 +1,22 @@
 ---
 layout: noticia.njk
+eleventyExcludeFromCollections: false
 title: "Market Ready Topocoro: Girón y Zapatoca, un destino"
 date: 2026-12-23T07:00:00.000-05:00
-categoria: "Turismo y hotelería"
-chipTipo: "recirc"
+categoria: Turismo y hotelería
+chipTipo: recirc
 chipLabel: "Fuente: Cámara de Comercio de Bucaramanga"
-excerpt: "La CCB y la Cámara de Comercio de Barrancabermeja lanzan Market Ready Topocoro: 16 circuitos turísticos entre Girón, Zapatoca y el embalse Topocoro."
-autor: "Francisco Gómez - Director"
+excerpt: "La CCB y la Cámara de Comercio de Barrancabermeja lanzan Market Ready
+  Topocoro: 16 circuitos turísticos entre Girón, Zapatoca y el embalse
+  Topocoro."
+autor: Francisco Gómez - Director
 imagen: /assets/uploads/zapatoca-turismo.webp
 imagenAlt: Paisaje turístico de Zapatoca, Santander
 imagenTitle: Market Ready Topocoro, portafolio turístico de Girón y Zapatoca
-imagenPie: El portafolio reúne a más de 20 empresarios turísticos de Girón, Zapatoca y la región de Topocoro en 16 circuitos.
+imagenPie: El portafolio reúne a más de 20 empresarios turísticos de Girón,
+  Zapatoca y la región de Topocoro en 16 circuitos.
 imagenCredito: Cámara de Comercio de Bucaramanga
 tags: noticias
-eleventyExcludeFromCollections: true
 ---
 **Más de 20 empresarios turísticos** de Girón, Zapatoca y la región de Topocoro quedaron reunidos en un solo portafolio: **16 circuitos de 3 a 6 días**, con alojamiento, actividades, gastronomía y traslados incluidos. Es **Market Ready Topocoro**, el programa que lanzaron en alianza la **Cámara de Comercio de Bucaramanga (CCB)**, a través de su clúster de turismo, y la **Cámara de Comercio de Barrancabermeja**.
 
@@ -36,5 +39,3 @@ La comercializadora **Rutas y Rumbos S.A.S.** se encargará de vender el portafo
 El portafolio se presentará en la rueda de negocios de la **Vitrina Turística ANATO 2027**, del **24 al 26 de febrero** en Bogotá, para llevarlo ante compradores del sector y generar contactos comerciales.
 
 Market Ready Topocoro llega después de que [Girón se promocionara como la Puerta a Santander](/noticias/giron-puerta-santander-turismo-patrimonial/) y de que [Zapatoca reuniera cerca de 1.000 visitantes en su Foro de Turismo](/noticias/zapatoca-foro-regional-turismo-2026/). Es también una respuesta a un problema que ya había puesto sobre la mesa el gremio hotelero: en el [congreso de Cotelco Bucaramanga](/noticias/congreso-cotelco-bucaramanga-1200-hoteleros-alojamiento-informal/), los más de 1.200 hoteleros asistentes señalaron la falta de una oferta turística organizada y empaquetada como una de las trabas para competir con el alojamiento informal.
-
-*Fuente: comunicado de prensa de la Cámara de Comercio de Bucaramanga, diciembre de 2026.*
