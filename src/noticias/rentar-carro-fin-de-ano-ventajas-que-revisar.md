@@ -10,8 +10,8 @@ excerpt: Más de 19,8 millones de vehículos saldrán a las carreteras esta
   temporada. Qué gana quien renta un carro para viajar y qué revisar antes de
   firmar.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/barichara-santander-viaje-carretera.jpg
-imagenAlt: Calle empedrada de Barichara, Santander, con carros y la catedral al fondo
+imagen: /assets/uploads/vias-en-santander.webp
+imagenAlt: "Panorámica de vía Bucaramanga-Bogotá, sector Pescadero. "
 imagenTitle: "Rentar carro en fin de año: ventajas y qué revisar antes"
 imagenPie: Barichara, Girón y Socorro son los tres pueblos santandereanos de la
   Red Turística de Pueblos Patrimonio.
