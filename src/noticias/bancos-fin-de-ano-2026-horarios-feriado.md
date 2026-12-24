@@ -2,7 +2,7 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: false
 title: "Bancos en Bucaramanga: horarios de fin de año"
-date: 2026-12-24T06:00:00.000-05:00
+date: 2026-12-24T06:30:00.000-05:00
 categoria: Finanzas personales
 chipTipo: propio
 chipLabel: Redacción propia
@@ -24,17 +24,17 @@ Bancos, notarías y la Gobernación de Santander en Bucaramanga atienden con **h
 
 <div class="tabla-wrap">
 
-| Entidad | 24 de diciembre | 31 de diciembre | 1 de enero |
-| --- | --- | --- | --- |
-| Bancolombia | 8:30 a.m. a 2:00 p.m. | Sin atención | Sin atención |
-| Banco de Bogotá | Hasta la 1:00 p.m. | Sin atención | Sin atención |
-| BBVA | Hasta la 1:00 p.m. | Sin atención | Sin atención |
-| Davivienda (Davibank)* | 9:00 a.m. a 1:00 p.m. | Sin atención | Sin atención |
-| Banco de la República | Horario habitual | Sin atención | Sin atención (festivo) |
+| Entidad                | 24 de diciembre       | 31 de diciembre | 1 de enero             |
+| ---------------------- | --------------------- | --------------- | ---------------------- |
+| Bancolombia            | 8:30 a.m. a 2:00 p.m. | Sin atención    | Sin atención           |
+| Banco de Bogotá        | Hasta la 1:00 p.m.    | Sin atención    | Sin atención           |
+| BBVA                   | Hasta la 1:00 p.m.    | Sin atención    | Sin atención           |
+| Davivienda (Davibank)* | 9:00 a.m. a 1:00 p.m. | Sin atención    | Sin atención           |
+| Banco de la República  | Horario habitual      | Sin atención    | Sin atención (festivo) |
 
 </div>
 
-*Las oficinas de doble jornada de Davibank atienden el 24 de diciembre de 8:00 a.m. a 12:00 m.
+\*Las oficinas de doble jornada de Davibank atienden el 24 de diciembre de 8:00 a.m. a 12:00 m.
 
 El **25 de diciembre**, ninguna entidad presta atención presencial, por ser festivo. Pero entre el 25 y el 31 no todo está cerrado: Bancolombia, Banco de Bogotá y Davibank confirmaron que los días **28, 29 y 30 de diciembre** vuelven a su horario habitual, incluidos los sábados 19 y 26 para las oficinas que prestan servicio ese día.
 
@@ -46,7 +46,7 @@ Los canales digitales —cajeros, corresponsales bancarios, sucursales virtuales
 
 ## Notarías en Bucaramanga
 
-Las notarías **Primera, Segunda, Tercera, Cuarta, Quinta, Sexta, Séptima, Octava, Décima y Once** de Bucaramanga, además de las notarías 1 y 2 de Piedecuesta y la primera y segunda de Floridablanca, atienden hasta las **12:00 m.** los días 24 y 31 de diciembre, según la **Resolución RES-2026-033827-6** de la Superintendencia de Notariado y Registro. `[VERIFICAR: la lista no incluye a la Notaría Novena de Bucaramanga; confirmar con la Superintendencia si quedó fuera del horario especial o fue una omisión del comunicado]`
+Las notarías **Primera, Segunda, Tercera, Cuarta, Quinta, Sexta, Séptima, Octava, Décima y Once** de Bucaramanga, además de las notarías 1 y 2 de Piedecuesta y la primera y segunda de Floridablanca, atienden hasta las **12:00 m.** los días 24 y 31 de diciembre, según la **Resolución RES-2026-033827-6** de la Superintendencia de Notariado y Registro. 
 
 ## Gobernación de Santander
 
