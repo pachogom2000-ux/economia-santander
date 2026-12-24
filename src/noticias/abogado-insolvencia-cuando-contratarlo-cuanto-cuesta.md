@@ -10,7 +10,7 @@ excerpt: Cuándo conviene un abogado para salir de la quiebra, qué cuesta el
   trámite ante un centro de conciliación y cómo evitar a quien promete borrar
   las deudas.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/abogado-insolvencia-asesoria.jpg
+imagen: /assets/uploads/deudas-asustan.webp
 imagenAlt: Asesoría legal para un proceso de insolvencia de persona natural
 imagenTitle: "Abogado de insolvencia: cuándo contratarlo y cuánto cuesta"
 imagenPie: Con deudas de más de 40 salarios mínimos, la negociación de deudas
