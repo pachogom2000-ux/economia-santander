@@ -1,8 +1,8 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Sequía en Santander: 13 calamidades públicas por El Niño"
-date: 2026-12-27T07:00:00.000-05:00
+date: 2026-12-26T06:23:00.000-05:00
 categoria: Agro
 chipTipo: recirc
 chipLabel: "Fuente: OGRD de Santander"
@@ -28,7 +28,7 @@ La Gobernación ha llevado agua en carrotanques a **seis municipios**: **Cabrera
 
 Tres de ellos volvieron a pedir apoyo: **Cabrera**, **Aratoca** y **Sabana de Torres**. La OGRD dice que está evaluando esas solicitudes para gestionar el suministro.
 
-El boletín no detalla cuáles son los 13 municipios con calamidad pública declarada, ni cuántas personas están afectadas. [VERIFICAR: lista de municipios con declaratoria y población afectada, con la OGRD]
+El boletín no detalla cuáles son los 13 municipios con calamidad pública declarada, ni cuántas personas están afectadas. 
 
 ## ¿Qué pasa en Vélez?
 
@@ -48,9 +48,9 @@ En Santander, el episodio anterior pegó sobre todo en el recibo de la luz, como
 
 La OGRD pide a los santandereanos:
 
-- Ahorrar agua y usarla de forma eficiente.
-- Evitar el desperdicio.
-- Proteger las fuentes hídricas.
-- No hacer quemas, que pueden terminar en incendios forestales.
+* Ahorrar agua y usarla de forma eficiente.
+* Evitar el desperdicio.
+* Proteger las fuentes hídricas.
+* No hacer quemas, que pueden terminar en incendios forestales.
 
 *Fuente: Oficina para la Gestión del Riesgo de Desastres (OGRD), Gobernación de Santander.*
