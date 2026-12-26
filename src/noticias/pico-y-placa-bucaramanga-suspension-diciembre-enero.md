@@ -2,44 +2,52 @@
 layout: noticia.njk
 eleventyExcludeFromCollections: false
 title: "Pico y placa en Bucaramanga: suspendido hasta el 11 de enero"
-date: 2026-12-15T07:00:00.000-05:00
+date: 2026-12-26T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
-chipLabel: "Fuente: Tránsito de Bucaramanga"
-excerpt: La Alcaldía de Bucaramanga suspende el pico y placa del 28 de diciembre
-  al 11 de enero. Así sigue la rotación hasta entonces y qué falta por
-  confirmar.
+chipLabel: "Fuente: Tránsito de Bucaramanga y alcaldías del área metropolitana"
+excerpt: Girón, Floridablanca y Piedecuesta ya levantaron el pico y placa desde
+  el 24 de diciembre. En Bucaramanga la pausa empieza el lunes 28 y cobija
+  motos.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/movilidad-bucaramanga-autopista-floridablanca.webp
 imagenAlt: Vehículos particulares circulando en una vía de Bucaramanga
-imagenTitle: Suspensión del pico y placa en Bucaramanga por fin de año
-imagenPie: El pico y placa de Bucaramanga queda suspendido del 28 de diciembre
-  al 11 de enero por la temporada de vacaciones.
+imagenTitle: Suspensión del pico y placa en el área metropolitana de Bucaramanga
+imagenPie: Los 4 municipios del área metropolitana suspenden el pico y placa
+  por la temporada de fin de año, aunque no todos en la misma fecha.
 imagenCredito: Archivo Economía Santander.
 guia: true
 tags: noticias
 ---
 
-Sin pico y placa en Bucaramanga del **lunes 28 de diciembre de 2026 al lunes 11 de enero de 2027**. Son 15 días corridos en los que los vehículos particulares pueden circular sin importar el último dígito de la placa.
+Los **4 municipios del área metropolitana** —Bucaramanga, Girón, Floridablanca y Piedecuesta— suspenden el pico y placa por la temporada de fin de año, pero no todos arrancaron el mismo día. La decisión salió de un **Comité de Movilidad Sustentable** realizado el 22 de diciembre de 2026, según el comunicado conjunto difundido por la [Alcaldía de Piedecuesta](https://www.piedecuesta-santander.gov.co/).
 
-Lo confirmó **Diego Rodríguez, director de Tránsito de Bucaramanga**, con la temporada de vacaciones como motivo: busca que residentes y visitantes se muevan con más libertad por la ciudad durante diciembre y enero, en plena agenda de eventos de fin de año.
+## Girón, Floridablanca y Piedecuesta: sin restricción desde el 24 de diciembre
 
-## ¿Qué pasa hasta el 26 de diciembre?
+En estos tres municipios la suspensión ya rige desde el **jueves 24 de diciembre**. Desde el lunes 28 de diciembre, los vehículos circulan sin restricción por el resto del área metropolitana que ya levantó la medida.
 
-La restricción sigue rigiendo con normalidad hasta el **sábado 26 de diciembre**, con la [rotación vigente desde el 5 de octubre](/noticias/pico-placa-bucaramanga-rotacion-octubre-2026/) (Resolución 854 de 2025). El **25 de diciembre**, por ser festivo, tampoco aplica pico y placa, como ocurre siempre en los días no hábiles.
+## Bucaramanga: este sábado todavía hay restricción
 
-## ¿A quién cobija la suspensión?
+En Bucaramanga la pausa entra a regir distinto. La Dirección de Tránsito y Transporte de la ciudad confirmó que el pico y placa se suspende solo a partir del **lunes 28 de diciembre**. Eso significa que este **sábado 26 de diciembre** la restricción sigue de 9:00 a.m. a 1:00 p.m., y por primera vez se confirma que aplica tanto a **vehículos particulares como a motocicletas** con placa terminada en **1 y 2**.
 
-El anuncio habla solo de **vehículos particulares** y únicamente para la jurisdicción de **Bucaramanga**. No hay precisión sobre motos ni taxis, y tampoco se ha dicho si Floridablanca, Girón y Piedecuesta —que comparten esquema de movilidad en el área metropolitana— seguirán el mismo camino.
+Quien sea sorprendido incumpliéndola recibe una multa de **15 salarios mínimos diarios legales vigentes** ($633.232), con el vehículo inmovilizado y llevado a los patios de tránsito.
 
-## Lo que falta por resolver
+## Cuándo vuelve la restricción
 
-La Resolución 854 de 2025, que fija la rotación actual, solo tiene vigencia **hasta el 31 de diciembre de 2026**. El esquema de pico y placa que regirá en 2027 todavía no se ha anunciado, y hasta el cierre de esta nota la suspensión del 28 de diciembre se conoce por el anuncio de la Dirección de Tránsito, sin que se haya publicado todavía el acto administrativo que la formalice.
+En los **4 municipios por igual**, el pico y placa regresa el **martes 12 de enero de 2027**, con la [rotación vigente desde el 5 de octubre](/noticias/pico-placa-bucaramanga-rotacion-octubre-2026/) (Resolución 854 de 2025):
 
-En otras palabras: la fecha está confirmada por la propia Alcaldía, pero conviene estar atento al **decreto o resolución oficial** antes de dar la medida por definitiva, sobre todo porque de esa misma resolución depende qué rotación empezará a regir el 12 de enero.
+| Día | Dígitos restringidos |
+| --- | --- |
+| Lunes | 5 y 6 |
+| Martes | 7 y 8 |
+| Miércoles | 9 y 0 |
+| Jueves | 1 y 2 |
+| Viernes | 3 y 4 |
 
-## El antecedente: así fue hace un año
+## Qué falta por confirmar para 2027
 
-No es la primera vez. El pico y placa en Bucaramanga también se levantó entre el **1 y el 12 de enero de 2026**, y volvió el 13 de enero con una rotación nueva. Si el patrón se repite, el regreso del **martes 12 de enero de 2027** debería venir acompañado de los dígitos actualizados para el resto del año.
+La Resolución 854 de 2025 solo tiene vigencia hasta el 31 de diciembre de 2026, y el esquema de pico y placa que regirá en el resto de 2027 todavía no se ha definido. Según el comunicado conjunto, los municipios del área metropolitana acordarán esa nueva aplicación **durante la primera semana de enero**, antes del regreso del 12.
 
-Mientras se conoce la resolución formal, quien tenga pensado usar el carro para hacer diligencias o mercar de cara a diciembre puede revisar también el [calendario de gastos de moto y carro en Santander](/noticias/calendario-gastos-moto-carro-santander/), con las fechas que más pesan en el bolsillo del conductor.
+Quien tenga pensado usar el carro para hacer diligencias o mercar de cara a fin de año puede revisar también el [calendario de gastos de moto y carro en Santander](/noticias/calendario-gastos-moto-carro-santander/), con las fechas que más pesan en el bolsillo del conductor.
+
+*Fuentes: comunicado conjunto del Comité de Movilidad Sustentable, Alcaldía de Piedecuesta, 22 de diciembre de 2026; Dirección de Tránsito y Transporte de Bucaramanga.*
