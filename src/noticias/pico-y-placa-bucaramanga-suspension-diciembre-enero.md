@@ -1,7 +1,7 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: false
-title: "Pico y placa en Bucaramanga: suspendido hasta el 11 de enero"
+title: Pico y placa en área metropolitana sale "a vacaciones"
 date: 2026-12-26T07:00:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
@@ -10,11 +10,11 @@ excerpt: Girón, Floridablanca y Piedecuesta ya levantaron el pico y placa desde
   el 24 de diciembre. En Bucaramanga la pausa empieza el lunes 28 y cobija
   motos.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/movilidad-bucaramanga-autopista-floridablanca.webp
+imagen: /assets/uploads/dia-sin-carro-sin-moto.webp
 imagenAlt: Vehículos particulares circulando en una vía de Bucaramanga
 imagenTitle: Suspensión del pico y placa en el área metropolitana de Bucaramanga
-imagenPie: Los 4 municipios del área metropolitana suspenden el pico y placa
-  por la temporada de fin de año, aunque no todos en la misma fecha.
+imagenPie: Los 4 municipios del área metropolitana suspenden el pico y placa por
+  la temporada de fin de año, aunque no todos en la misma fecha.
 imagenCredito: Archivo Economía Santander.
 guia: true
 tags: noticias
