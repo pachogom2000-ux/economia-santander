@@ -1,14 +1,14 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Estafa por videollamada: suplantan a Prosperidad Social"
-date: 2026-12-29T12:00:00.000-05:00
+date: 2026-12-28T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: recirc
 chipLabel: "Fuente: Prosperidad Social"
-excerpt: Delincuentes llaman por videollamada haciéndose pasar por
-  funcionarios de Prosperidad Social para robar datos y vaciar cuentas. Así
-  opera y cómo evitarlo.
+excerpt: Delincuentes llaman por videollamada haciéndose pasar por funcionarios
+  de Prosperidad Social para robar datos y vaciar cuentas. Así opera y cómo
+  evitarlo.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/celular-tookapic.webp
 imagenAlt: Persona sostiene un celular
@@ -20,6 +20,8 @@ guia: true
 tags: noticias
 ---
 Una **videollamada** con alguien que dice ser funcionario de **Prosperidad Social** y le anuncia un subsidio es una estafa. La entidad alertó el 23 de diciembre sobre esta nueva modalidad, con la que los delincuentes buscan los datos necesarios para entrar a las **cuentas bancarias** y **billeteras digitales** de sus víctimas.
+
+![Estafa por videollamada DPS](/assets/uploads/que_no_te_tumben_i.webp "Estafa por videollamada DPS")
 
 "Prosperidad Social nunca realiza videollamadas", advierte la entidad en su comunicado.
 
@@ -48,11 +50,11 @@ Todas usan la misma carnada: beneficios económicos, fechas de pago o supuestas 
 
 ## ¿Cómo protegerse?
 
-- No conteste videollamadas de desconocidos que digan ser de Prosperidad Social para ofrecer subsidios o validar información.
-- No responda correos ni mensajes que no vengan de canales oficiales.
-- No entregue datos personales, claves ni dinero a nadie.
-- Consulte su estado solo en **prosperidadsocial.gov.co** o en la línea **601 379 1088**.
-- Denuncie cualquier intento de engaño al correo **soytransparente@prosperidadsocial.gov.co**.
+* No conteste videollamadas de desconocidos que digan ser de Prosperidad Social para ofrecer subsidios o validar información.
+* No responda correos ni mensajes que no vengan de canales oficiales.
+* No entregue datos personales, claves ni dinero a nadie.
+* Consulte su estado solo en **prosperidadsocial.gov.co** o en la línea **601 379 1088**.
+* Denuncie cualquier intento de engaño al correo **soytransparente@prosperidadsocial.gov.co**.
 
 Si ya entregó datos o claves, cámbielas de inmediato y llame a su banco o billetera digital para bloquear los productos.
 
