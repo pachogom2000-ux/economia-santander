@@ -1,8 +1,8 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Vías de Santander: 2026 cierra con pliegos, no con obra"
-date: 2026-12-29T07:00:00.000-05:00
+date: 2026-12-28T06:03:00.000-05:00
 categoria: Construcción
 chipTipo: propio
 chipLabel: Redacción propia
@@ -10,11 +10,10 @@ excerpt: La veeduría de la Cámara de Comercio revisó 13 obras viales de
   Santander. Hay $1,15 billones en licitaciones nuevas, pero varias obras siguen
   casi quietas.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/vias-en-santander.webp
-imagenAlt: Obras de pavimentación en una vía de montaña en Santander
+imagen: /assets/uploads/ruta-cacao-santander.webp
+imagenAlt: La Ruta del Cacao presenta un avance de 98,92%, según el reporte.
 imagenTitle: Balance de las obras viales de Santander en 2026
-imagenPie: En Curos – Málaga se ha invertido el 65% del contrato y se ha
-  cumplido el 22% de la meta de pavimento.
+imagenPie: La Ruta del Cacao presenta un avance de 98,92%, según el reporte.
 imagenCredito: Archivo particular
 tags: noticias
 ---
@@ -28,13 +27,13 @@ Poco en el terreno. En agosto, el [primer informe de veeduría](/noticias/vias-s
 
 <div class="tabla-wrap">
 
-| Obra | Avance físico (agosto) | Avance físico (diciembre) |
-| --- | --- | --- |
-| Variante de San Gil | 42,7% | 42,7% |
-| Curos – Málaga | 20% | 22% |
-| Duitama – Charalá – San Gil | 17,2% | 19,6% |
-| Barichara – Zapatoca | 14,9% | 14,9% |
-| Anillo Vial Externo Metropolitano | 14,44% | 14,46% |
+| Obra                              | Avance físico (agosto) | Avance físico (diciembre) |
+| --------------------------------- | ---------------------- | ------------------------- |
+| Variante de San Gil               | 42,7%                  | 42,7%                     |
+| Curos – Málaga                    | 20%                    | 22%                       |
+| Duitama – Charalá – San Gil       | 17,2%                  | 19,6%                     |
+| Barichara – Zapatoca              | 14,9%                  | 14,9%                     |
+| Anillo Vial Externo Metropolitano | 14,44%                 | 14,46%                    |
 
 </div>
 
@@ -50,9 +49,9 @@ La principal es la **Variante de San Gil**. El 4 de diciembre, el **Invías** ab
 
 A eso se suman tres licitaciones del Invías por **$828.184 millones** hasta 2030:
 
-- **$395.600 millones** para la gestión vial integral de la Troncal Central (ruta 45A), de Zipaquirá a San Alberto.
-- **$294.584 millones** para mantener los tramos Puerto Araújo – Landázuri – Barbosa – Tunja.
-- **$138.000 millones** para la vía Bucaramanga – Pamplona (ruta 66).
+* **$395.600 millones** para la gestión vial integral de la Troncal Central (ruta 45A), de Zipaquirá a San Alberto.
+* **$294.584 millones** para mantener los tramos Puerto Araújo – Landázuri – Barbosa – Tunja.
+* **$138.000 millones** para la vía Bucaramanga – Pamplona (ruta 66).
 
 Los pliegos definitivos salieron en diciembre, el cierre es en enero y la adjudicación, entre febrero y marzo de 2027. Esa plata se suma a la que el Gobierno ya había anunciado para [terceros carriles y la Troncal Central](/noticias/gobierno-prioriza-proyectos-viales-santander-troncal-central/).
 
@@ -76,15 +75,13 @@ El 11 de diciembre, la Gobernación propuso entregar la Unidad Funcional 1 (Yee 
 
 ## Las que avanzan, con sobrecostos
 
-- **Ruta del Cacao** (Bucaramanga – Barrancabermeja): **98,92%** de avance físico. Falta la Unidad Funcional 8, que inició el 13 de marzo de 2026 con 12 meses de preconstrucción y 24 de construcción, y los peajes de Angula, La Renta y Rancho Camacho.
-- **Vías de la Cigarra:** **98,64%**, pero el contrato pasó de $17.369 millones a **$41.118 millones** (236% del valor inicial) y se ha prorrogado seis veces, ahora hasta marzo de 2027.
-- **Par Vial Puente Tierra – El Cero (Rionegro):** **64,63%** con el 94% del plazo cumplido. Recibió **$81.884 millones** adicionales y se estudia una prórroga de 12 meses.
-- **Troncal del Magdalena Medio:** con el 78% del plazo, el tramo 1 (Puerto Salgar – Barrancabermeja) va en **28,29%** y el tramo 2 (La Fortuna – Curumaní) en **51,06%**. Ambos deben terminar el 1 de diciembre de 2027.
+* **Ruta del Cacao** (Bucaramanga – Barrancabermeja): **98,92%** de avance físico. Falta la Unidad Funcional 8, que inició el 13 de marzo de 2026 con 12 meses de preconstrucción y 24 de construcción, y los peajes de Angula, La Renta y Rancho Camacho.
+* **Vías de la Cigarra:** **98,64%**, pero el contrato pasó de $17.369 millones a **$41.118 millones** (236% del valor inicial) y se ha prorrogado seis veces, ahora hasta marzo de 2027.
+* **Par Vial Puente Tierra – El Cero (Rionegro):** **64,63%** con el 94% del plazo cumplido. Recibió **$81.884 millones** adicionales y se estudia una prórroga de 12 meses.
+* **Troncal del Magdalena Medio:** con el 78% del plazo, el tramo 1 (Puerto Salgar – Barrancabermeja) va en **28,29%** y el tramo 2 (La Fortuna – Curumaní) en **51,06%**. Ambos deben terminar el 1 de diciembre de 2027.
 
 ## ¿Qué sigue en 2027?
 
 Rincón pone la mira en el **Plan Nacional de Desarrollo** y el **Plan Plurianual de Inversiones**, en los que la Alianza por Santander, los gremios y la Gobernación esperan incluir las obras prioritarias del departamento. "Son lo más importante y al menos lo que tenemos a nuestro alcance", dijo.
 
 Para la economía del departamento, la cuenta es simple: las licitaciones de 2026 se adjudican en 2027 y su plata se reparte hasta 2030. El café, el cacao y el turismo de San Gil, Barichara y Zapatoca seguirán varios años más moviéndose por las vías que hay hoy.
-
-*Fuentes: Segundo informe de veedurías de infraestructura, equipo de Compromiso Público Empresarial de la Cámara de Comercio de Bucaramanga, diciembre de 2026; declaraciones de Juan Carlos Rincón Liévano, presidente ejecutivo de la CCB. El total de $1,15 billones (licitación de la Variante de San Gil más los tres procesos de gestión y mantenimiento del Invías) es cálculo de Economía Santander; dos de esos procesos cubren también tramos de otros departamentos.*
