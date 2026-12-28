@@ -1,8 +1,8 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Libranzas en Policía y Ejército: cuándo dejan de ser sanas"
-date: 2026-12-29T07:00:00.000-05:00
+date: 2026-12-28T07:00:00.000-05:00
 categoria: Finanzas personales
 chipTipo: propio
 chipLabel: Contenido en alianza
@@ -10,8 +10,8 @@ excerpt: Cuánto le pueden descontar por libranza a un policía o militar, las
   señales de que el crédito dejó de ser sano y qué salidas legales hay desde la
   Ley 2445.
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/embargo-salario-dinero777-pixabay.webp
-imagenAlt: Miembro de la Fuerza Pública revisa los descuentos de su nómina
+imagen: /assets/uploads/libranzas.webp
+imagenAlt: "Miembro de policía ahorrando en su alcancía "
 imagenTitle: "Libranzas en Policía y Ejército: cuándo dejan de ser sanas"
 imagenPie: Por ley, después de los descuentos por libranza debe quedar por lo
   menos el 50% del salario neto.
@@ -25,7 +25,7 @@ Esa facilidad es también su trampa: cuando las libranzas se acumulan, el sueldo
 
 ## ¿Qué es una libranza y cuánto le pueden descontar?
 
-La libranza es un crédito que la persona autoriza a pagar con descuento directo de su salario o de su mesada. La **Ley 1527 de 2012** se aplica también a la **Fuerza Pública** activa y a los retirados con asignación de retiro a través de **Cremil** o **Casur**. [VERIFICAR: confirmación jurídica de Hernández & Jaimes sobre la aplicación a Fuerza Pública activa y retirada, y sobre cómo se calcula el 50% del salario neto en Policía y Ejército]
+La libranza es un crédito que la persona autoriza a pagar con descuento directo de su salario o de su mesada. La **Ley 1527 de 2012** se aplica también a la **Fuerza Pública** activa y a los retirados con asignación de retiro a través de **Cremil** o **Casur**. 
 
 ## Cinco señales de que la libranza dejó de ser sana
 
@@ -39,10 +39,10 @@ La libranza es un crédito que la persona autoriza a pagar con descuento directo
 
 ## Antes de firmar otra libranza
 
-- Pida la **tasa efectiva anual** y el **valor total** que pagará, no solo la cuota.
-- Sume todos los descuentos de nómina, incluidos seguros y aportes a cooperativas.
-- Desconfíe de las ofertas con aprobación "inmediata" en la unidad o la estación.
-- Si la nueva libranza paga las anteriores, compare la cuota y el plazo total, no solo la tasa.
+* Pida la **tasa efectiva anual** y el **valor total** que pagará, no solo la cuota.
+* Sume todos los descuentos de nómina, incluidos seguros y aportes a cooperativas.
+* Desconfíe de las ofertas con aprobación "inmediata" en la unidad o la estación.
+* Si la nueva libranza paga las anteriores, compare la cuota y el plazo total, no solo la tasa.
 
 Para saber hasta dónde puede llegar un descuento cuando ya no es voluntario, revise la nota sobre [embargo de salario: cuánto le pueden descontar](/noticias/embargo-salario-cuanto-pueden-descontar/).
 
@@ -56,7 +56,7 @@ Para revisar un caso concreto, puede escribir al WhatsApp de **Hernández & Jaim
 
 ## Fuentes
 
-- Ley 1527 de 2012 (ley de libranzas), compilación normativa de Colpensiones.
-- Ley 2445 de 2025, que modificó el régimen de insolvencia de persona natural no comerciante.
-- Superintendencia Financiera, Resolución 1908 de 2026: tasa de usura vigente del 1 al 31 de diciembre de 2026.
-- Entrevista de Economía Santander con Darwin Hernández, Hernández & Jaimes Abogados-Contadores Consultores, diciembre de 2026.
+* Ley 1527 de 2012 (ley de libranzas), compilación normativa de Colpensiones.
+* Ley 2445 de 2025, que modificó el régimen de insolvencia de persona natural no comerciante.
+* Superintendencia Financiera, Resolución 1908 de 2026: tasa de usura vigente del 1 al 31 de diciembre de 2026.
+* Entrevista de Economía Santander con Darwin Hernández, Hernández & Jaimes Abogados-Contadores Consultores, diciembre de 2026.
