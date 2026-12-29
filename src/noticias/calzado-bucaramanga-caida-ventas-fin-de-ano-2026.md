@@ -1,17 +1,16 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Calzado en Bucaramanga: caída de hasta 35% en ventas"
-date: 2026-12-29T08:00:00.000-05:00
+date: 2026-12-29T07:05:00.000-05:00
 categoria: Comercio y consumo
 chipTipo: recirc
 chipLabel: "Fuente: Noticias Caracol"
-excerpt: El sector del calzado en Bucaramanga reportó hasta 35% menos ventas
-  en diciembre, golpeado por Shein, Temu y el contrabando, según Noticias
-  Caracol.
+excerpt: El sector del calzado en Bucaramanga reportó hasta 35% menos ventas en
+  diciembre, golpeado por Shein, Temu y el contrabando, según Noticias Caracol.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/talleres-calzado-san-francisco-bucaramanga-empleo.jpg
-imagenAlt: Taller de calzado en el distrito de San Francisco, en Bucaramanga
+imagenAlt: Tienda calzado en el distrito de San Francisco, en Bucaramanga
 imagenTitle: Caída en ventas de calzado en Bucaramanga en diciembre de 2026
 imagenPie: El sector del calzado en Bucaramanga cierra el año con máquinas
   detenidas y menos ventas de las esperadas en diciembre.
@@ -21,9 +20,7 @@ tags: noticias
 
 Diciembre es el mes más fuerte del año para el calzado, pero esta vez no lo fue tanto. El sector en Bucaramanga cerró la temporada de fin de año con una caída de **hasta 35%** en ventas frente a periodos anteriores, según un [reportaje de Noticias Caracol](https://noticias.caracoltv.com/) emitido el 26 de diciembre de 2026 y recogido por los portales santandereanos [El Frente](https://elfrente.com.co/sector-calzado-de-bucaramanga-reporta-caida-del-35-en-ventas/) y [Ké Se Dice](https://kesedice.com/area-metro/bucaramanga/sector-del-calzado-en-bucaramanga-registro-caida-de-hasta-el-35-en-ventas-de-fin-de-ano-D6CM2DA4). El reportaje habla de un máximo reportado, no de un promedio del sector, y no precisa frente a qué temporada exacta se mide la caída.
 
-## ¿Qué muestra el reportaje?
-
-Talleres con **maquinaria detenida** y puestos de trabajo vacíos, en plena temporada en la que el sector suele operar a toda capacidad. [VERIFICAR: el reportaje original de Noticias Caracol no se pudo consultar de forma directa; los datos de este artículo provienen de las dos notas escritas que lo citan].
+Talleres con **maquinaria detenida** y puestos de trabajo vacíos, en plena temporada en la que el sector suele operar a toda capacidad. El panorama de acuerdo a la nota periodística es preocupante para un sector intensivo en mano de obra y del que dependen cientos de familias en Bucaramanga.
 
 ## ¿A qué atribuyen la caída?
 
