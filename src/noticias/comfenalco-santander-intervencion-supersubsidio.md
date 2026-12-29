@@ -1,18 +1,21 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Comfenalco Santander, intervenida: qué pasa con afiliados"
-date: 2026-12-29
-categoria: "Impuestos y regulación"
-chipTipo: "recirc"
+date: 2026-12-29T07:03:00.000-05:00
+categoria: Impuestos y regulación
+chipTipo: recirc
 chipLabel: "Fuente: Superintendencia del Subsidio Familiar"
-excerpt: "La Supersubsidio intervino a Comfenalco Santander por 12 meses. Los servicios y subsidios siguen; cambian el director, el Consejo y la revisoría fiscal."
-autor: "Francisco Gómez - Director"
-imagen: /assets/uploads/panoramica-bucaramanga-archivoparticular-economiasantander.webp
-imagenAlt: "Panorámica de Bucaramanga, sede principal de Comfenalco Santander"
-imagenTitle: "Comfenalco Santander, intervenida por la Supersubsidio"
-imagenPie: "La intervención administrativa total va del 28 de diciembre de 2026 al 28 de diciembre de 2027."
-imagenCredito: "Archivo particular - Economía Santander"
+excerpt: La Supersubsidio intervino a Comfenalco Santander por 12 meses. Los
+  servicios y subsidios siguen; cambian el director, el Consejo y la revisoría
+  fiscal.
+autor: Francisco Gómez - Director
+imagen: /assets/uploads/comfenalco-santander.webp
+imagenAlt: Sede principal de Comfenalco Santander
+imagenTitle: Comfenalco Santander, intervenida por la Supersubsidio
+imagenPie: La intervención administrativa total va del 28 de diciembre de 2026
+  al 28 de diciembre de 2027.
+imagenCredito: Archivo particular - Economía Santander
 tags: noticias
 ---
 
@@ -24,13 +27,13 @@ La Superintendencia aclara que la medida es preventiva. No es una sanción ni re
 
 Según la resolución, la intervención "no afecta la personería jurídica, la prestación de los servicios, los derechos de los afiliados ni los contratos de los trabajadores". En la práctica, la Caja sigue abierta y opera con normalidad.
 
-- **Cuota monetaria y subsidios:** se siguen pagando. La Caja no se liquida ni se cierra.
-- **Colegios, recreación, crédito y demás servicios:** continúan. Lo que cambia es quién toma las decisiones.
-- **Empleados de la Caja:** sus contratos siguen vigentes.
-- **Empresas afiliadas:** siguen aportando a Comfenalco como hasta ahora.
-- **Subsidio de vivienda (FOVIS):** la protección de esos recursos es uno de los objetivos de la medida.
+* **Cuota monetaria y subsidios:** se siguen pagando. La Caja no se liquida ni se cierra.
+* **Colegios, recreación, crédito y demás servicios:** continúan. Lo que cambia es quién toma las decisiones.
+* **Empleados de la Caja:** sus contratos siguen vigentes.
+* **Empresas afiliadas:** siguen aportando a Comfenalco como hasta ahora.
+* **Subsidio de vivienda (FOVIS):** la protección de esos recursos es uno de los objetivos de la medida.
 
-La Caja tiene [VERIFICAR: número de afiliados y de empresas aportantes de Comfenalco Santander]. Quien tenga un trámite en curso debe hacerlo por los canales oficiales de la Caja. Desconfíe de mensajes que pidan pagos o datos "por la intervención": así operan las estafas, como la [suplantación de Prosperidad Social por videollamada](/noticias/estafa-videollamada-prosperidad-social-subsidios/).
+La Caja tiene \[VERIFICAR: número de afiliados y de empresas aportantes de Comfenalco Santander]. Quien tenga un trámite en curso debe hacerlo por los canales oficiales de la Caja. Desconfíe de mensajes que pidan pagos o datos "por la intervención": así operan las estafas, como la [suplantación de Prosperidad Social por videollamada](/noticias/estafa-videollamada-prosperidad-social-subsidios/).
 
 ## ¿Por qué intervinieron a Comfenalco Santander?
 
@@ -44,13 +47,13 @@ Con el **FOVIS** pasó algo parecido. La Caja comprometió **$9.000 millones** d
 
 La Superintendencia enumera más hallazgos:
 
-- **Fondo Adaptación:** un crédito que subió de $9.000 a $13.000 millones, una demanda que reclama **$79.331 millones** y una pérdida acumulada de **$17.485 millones**.
-- **Demandas sin provisión:** de al menos 55 procesos, solo 7 tienen provisión ($905 millones). Siete demandas que suman más de **$117.000 millones** no tienen ninguna.
-- **Vivienda:** el área tiene un faltante patrimonial de **$10.249 millones**.
-- **Colegios:** el Gimnasio Pedagógico Comfenalco cobró por encima de los topes. En prejardín, en Bucaramanga, hasta **$1.349.900** frente a un tope de **$688.443** [VERIFICAR: concepto del cobro y año]. En jardín, en Socorro, $433.550 frente a $264.575.
-- **Educación continua:** la Caja pagó **$11.148 millones** por 17.618 subsidios, pero la Universidad Nacional certificó 6.239 personas en 2024 y 7.456 en 2025.
-- **Conflicto de interés:** un contrato de $269,7 millones con una firma cuyo gerente era miembro del Consejo Directivo.
-- **Revisoría fiscal:** un dictamen que citaba una nota de los estados financieros que no existía.
+* **Fondo Adaptación:** un crédito que subió de $9.000 a $13.000 millones, una demanda que reclama **$79.331 millones** y una pérdida acumulada de **$17.485 millones**.
+* **Demandas sin provisión:** de al menos 55 procesos, solo 7 tienen provisión ($905 millones). Siete demandas que suman más de **$117.000 millones** no tienen ninguna.
+* **Vivienda:** el área tiene un faltante patrimonial de **$10.249 millones**.
+* **Colegios:** el Gimnasio Pedagógico Comfenalco cobró por encima de los topes. En prejardín, en Bucaramanga, hasta **$1.349.900** frente a un tope de **$688.443** \[VERIFICAR: concepto del cobro y año]. En jardín, en Socorro, $433.550 frente a $264.575.
+* **Educación continua:** la Caja pagó **$11.148 millones** por 17.618 subsidios, pero la Universidad Nacional certificó 6.239 personas en 2024 y 7.456 en 2025.
+* **Conflicto de interés:** un contrato de $269,7 millones con una firma cuyo gerente era miembro del Consejo Directivo.
+* **Revisoría fiscal:** un dictamen que citaba una nota de los estados financieros que no existía.
 
 Además, la **Contraloría** dejó 16 hallazgos, 3 de ellos fiscales por **$8.635 millones**. El 10 de diciembre, la Resolución 0964 ya había invalidado la Asamblea del 30 de junio de 2026, al anular 1.181 de 4.241 poderes.
 
@@ -66,8 +69,6 @@ El director y la agente especial deben presentar un plan de mejoramiento. La Sup
 
 La medida rige desde ya. Contra ella solo procede el recurso de reposición, dentro de los 10 días siguientes, y ese recurso no suspende la intervención.
 
-En el mismo diciembre, el sector de vivienda de Santander [espera el regreso de los subsidios en 2027](/noticias/construccion-2027-subsidios-vivienda-santander-fabricante-giron/). Comfenalco administra parte de esa plata a través del FOVIS.
-
-[VERIFICAR: respuesta de Comfenalco Santander o de la exdirección]
+En el mismo diciembre, el sector de vivienda de Santander [espera el regreso de los subsidios en 2027](/noticias/construccion-2027-subsidios-vivienda-santander-fabricante-giron/). Comfenalco administra parte de esa plata a través del FOVIS. Por ahora se desconoce un pronunciamiento oficial de Comfenalco Santander en respuesta a la intervención. 
 
 Puede consultar la [Resolución 1032 de 2026](https://www.ssf.gov.co/documents/d/guest/res-1032-de-diciembre-28-de-2026) y el [comunicado de la Superintendencia](https://www.ssf.gov.co/web/guest/w/la-supersubsidio-protege-los-recursos-del-subsidio-familiar-intervenci%C3%B3n-administrativa-total-de-comfenalco-santander).
