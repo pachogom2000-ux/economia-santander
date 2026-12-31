@@ -1,18 +1,20 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "UVT 2027: la DIAN la fija en $55.673, un 6,3% más"
 date: 2026-12-31
-categoria: "Impuestos y regulación"
-chipTipo: "propio"
-chipLabel: "Redacción propia"
-excerpt: "La DIAN fijó la UVT de 2027 en $55.673, un 6,3% más que la de 2026. Con ella suben la sanción mínima, la exención del 4x1000 y los topes de renta."
-autor: "Francisco Gómez - Director"
-imagen: /assets/uploads/declaracion-impuestos-colombia.webp
-imagenAlt: "Formulario de declaración de impuestos en Colombia"
-imagenTitle: "UVT 2027 fijada por la DIAN en $55.673"
-imagenPie: "La Resolución 000045 de la DIAN, del 23 de diciembre de 2026, fija la UVT que rige durante el año gravable 2027."
-imagenCredito: "Archivo Economía Santander"
+categoria: Impuestos y regulación
+chipTipo: propio
+chipLabel: Redacción propia
+excerpt: La DIAN fijó la UVT de 2027 en $55.673, un 6,3% más que la de 2026. Con
+  ella suben la sanción mínima, la exención del 4x1000 y los topes de renta.
+autor: Francisco Gómez - Director
+imagen: /assets/uploads/deducciones-renta.webp
+imagenAlt: DIAN fija UVT para declaración de impuestos en Colombia
+imagenTitle: UVT 2027 fijada por la DIAN en $55.673
+imagenPie: La Resolución 000045 de la DIAN, del 23 de diciembre de 2026, fija la
+  UVT que rige durante el año gravable 2027.
+imagenCredito: Archivo Economía Santander
 tags: noticias
 ---
 
@@ -30,14 +32,14 @@ La resolución rige desde el día siguiente a su publicación en el Diario Ofici
 
 <div class="tabla-wrap">
 
-| Concepto | UVT | Con UVT 2026 | Con UVT 2027 |
-| --- | --- | --- | --- |
-| Sanción mínima | 10 | $523.740 | $556.730 |
-| Compras con factura electrónica deducibles (1%), tope anual | 240 | $12.569.760 | $13.361.520 |
-| Exención mensual del 4x1000 | 350 | $18.330.900 | $19.485.550 |
-| Tope de ingresos para declarar renta | 1.400 | $73.323.600 | $77.942.200 |
-| Tope de ingresos para facturar (persona natural) | 3.500 | $183.309.000 | $194.855.500 |
-| Tope de patrimonio para declarar renta | 4.500 | $235.683.000 | $250.528.500 |
+| Concepto                                                    | UVT   | Con UVT 2026 | Con UVT 2027 |
+| ----------------------------------------------------------- | ----- | ------------ | ------------ |
+| Sanción mínima                                              | 10    | $523.740     | $556.730     |
+| Compras con factura electrónica deducibles (1%), tope anual | 240   | $12.569.760  | $13.361.520  |
+| Exención mensual del 4x1000                                 | 350   | $18.330.900  | $19.485.550  |
+| Tope de ingresos para declarar renta                        | 1.400 | $73.323.600  | $77.942.200  |
+| Tope de ingresos para facturar (persona natural)            | 3.500 | $183.309.000 | $194.855.500 |
+| Tope de patrimonio para declarar renta                      | 4.500 | $235.683.000 | $250.528.500 |
 
 </div>
 
@@ -57,4 +59,4 @@ El dato que el DANE le certificó a la DIAN fue 6,30%, según la resolución. Po
 
 La UVT es solo uno de los valores que se reajustan con el cambio de año. El [calendario financiero 2027](/noticias/calendario-financiero-2027-gastos-mes-a-mes/) reúne los demás pagos que llegan mes a mes.
 
-*Fuente: DIAN, [Resolución 000045 del 23 de diciembre de 2026](https://www.dian.gov.co/) [VERIFICAR: enlace directo a la resolución en el normograma de la DIAN]; Estatuto Tributario, artículo 868; certificación DANE No. 217633 del 8 de octubre de 2026, citada en la resolución.*
+*Fuente: DIAN, [Resolución 000045 del 23 de diciembre de 2026](https://www.dian.gov.co/normatividad/Normatividad/Resolucion-000045-23-12-2026.pdf) \[VERIFICAR: enlace directo a la resolución en el normograma de la DIAN]; Estatuto Tributario, artículo 868; certificación DANE No. 217633 del 8 de octubre de 2026, citada en la resolución.*
