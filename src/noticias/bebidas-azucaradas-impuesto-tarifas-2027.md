@@ -1,18 +1,21 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Bebidas azucaradas: impuesto sube a $72 por 100 ml en 2027"
-date: 2026-12-31
-categoria: "Impuestos y regulación"
-chipTipo: "recirc"
+date: 2026-12-31T07:00:00.000-05:00
+categoria: Impuestos y regulación
+chipTipo: recirc
 chipLabel: "Fuente: DIAN"
-excerpt: "Desde el 1 de enero, las bebidas con 9 gramos o más de azúcar añadido pagan $72 por cada 100 ml, frente a $68 en 2026. Los ultraprocesados siguen en 20%."
-autor: "Francisco Gómez - Director"
-imagen: /assets/uploads/mercado-pixabay-vickyhevia.webp
-imagenAlt: "Productos de consumo en un supermercado"
-imagenTitle: "Nuevas tarifas del impuesto a las bebidas azucaradas en 2027"
-imagenPie: "Las nuevas tarifas del impuesto a las bebidas ultraprocesadas azucaradas rigen desde el 1 de enero de 2027, según la Ley 2646 de 2026."
-imagenCredito: "Pixabay Vicky Hevia"
+excerpt: Desde el 1 de enero, las bebidas con 9 gramos o más de azúcar añadido
+  pagan $72 por cada 100 ml, frente a $68 en 2026. Los ultraprocesados siguen en
+  20%.
+autor: Francisco Gómez - Director
+imagen: /assets/uploads/gaseosa.webp
+imagenAlt: Imagen de bebida gaseosa para nuevo impuesto de 2027.
+imagenTitle: Nuevas tarifas del impuesto a las bebidas azucaradas en 2027
+imagenPie: Las nuevas tarifas del impuesto a las bebidas ultraprocesadas
+  azucaradas rigen desde el 1 de enero de 2027, según la Ley 2646 de 2026.
+imagenCredito: Pixabay Vicky Hevia
 tags: noticias
 ---
 
