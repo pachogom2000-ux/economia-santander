@@ -1,22 +1,24 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Impuesto vehicular en Santander: descuento de 10% en trámite"
-date: 2027-01-01
-categoria: "Impuestos y regulación"
-chipTipo: "recirc"
+date: 2027-01-01T06:00:00.000-05:00
+categoria: Impuestos y regulación
+chipTipo: recirc
 chipLabel: "Fuente: Gobernación de Santander"
-excerpt: "La Asamblea votaría en extraordinarias, desde el 4 de enero, descuentos de 10%, 8%, 6% y 4% por pronto pago del impuesto vehicular 2027 en Santander."
-autor: "Francisco Gómez - Director"
-imagen: /assets/uploads/movilidad-bucaramanga-autopista-floridablanca.webp
-imagenAlt: "Vehículos en la autopista entre Bucaramanga y Floridablanca"
-imagenTitle: "Descuento por pronto pago del impuesto vehicular en Santander 2027"
-imagenPie: "La Gobernación estima que más de 560.000 propietarios de vehículos matriculados en Santander podrían acceder a los descuentos."
-imagenCredito: "Archivo Economía Santander"
+excerpt: La Asamblea votaría en extraordinarias, desde el 4 de enero, descuentos
+  de 10%, 8%, 6% y 4% por pronto pago del impuesto vehicular 2027 en Santander.
+autor: Francisco Gómez - Director
+imagen: /assets/uploads/conductor-carro.jpg
+imagenAlt: Vehículos en la autopista entre Bucaramanga y Floridablanca
+imagenTitle: Descuento por pronto pago del impuesto vehicular en Santander 2027
+imagenPie: La Gobernación estima que más de 560.000 propietarios de vehículos
+  matriculados en Santander podrían acceder a los descuentos.
+imagenCredito: Archivo Economía Santander
 tags: noticias
 ---
 
-Los propietarios de vehículos matriculados en Santander podrían pagar el impuesto de 2027 con un **descuento de hasta 10%**. La Gobernación convocará a la **Asamblea Departamental a sesiones extraordinarias el lunes 4 de enero de 2027** para votar la ordenanza que los autoriza. El proyecto ya pasó el primer debate.
+Los propietarios de vehículos matriculados en Santander podrían pagar el impuesto de 2027 con un **descuento de hasta 10%**. La Gobernación convocará a la **Asamblea Departamental a sesiones extraordinarias el lunes 4 de enero de 2027** para votar la ordenanza que los autoriza. El [proyecto de ordenanza 072](https://asambleadesantander.gov.co/wp-content/uploads/2026/12/P.O.-No-072-DE-2026.pdf) ya pasó el primer debate.
 
 Si se aprueba, el beneficio llegaría a **más de 560.000 propietarios**, según la estimación de la Gobernación. Pero todavía no está en firme: porcentajes y fechas siguen siendo una propuesta.
 
@@ -24,12 +26,12 @@ Si se aprueba, el beneficio llegaría a **más de 560.000 propietarios**, según
 
 <div class="tabla-wrap">
 
-| Si paga hasta… | Descuento |
-| --- | --- |
-| 31 de enero de 2027 | 10% |
-| 28 de febrero de 2027 | 8% |
-| 31 de marzo de 2027 | 6% |
-| 30 de abril de 2027 | 4% |
+| Si paga hasta…        | Descuento |
+| --------------------- | --------- |
+| 31 de enero de 2027   | 10%       |
+| 28 de febrero de 2027 | 8%        |
+| 31 de marzo de 2027   | 6%        |
+| 30 de abril de 2027   | 4%        |
 
 </div>
 
@@ -41,9 +43,9 @@ La secretaria de Hacienda, **Diana María Durán Villar**, explicó que en **may
 
 ## ¿Quién puede acceder y quién no?
 
-- **Sí aplica** a los vehículos matriculados en Santander, incluidas las motos de más de 125 centímetros cúbicos.
-- **Hay que declarar y pagar el total** del impuesto 2027 dentro de la fecha de cada tramo.
-- **No cubre a los morosos.** El descuento no se aplica a sanciones, intereses ni derechos de sistematización, ni a deudas de años anteriores.
+* **Sí aplica** a los vehículos matriculados en Santander, incluidas las motos de más de 125 centímetros cúbicos.
+* **Hay que declarar y pagar el total** del impuesto 2027 dentro de la fecha de cada tramo.
+* **No cubre a los morosos.** El descuento no se aplica a sanciones, intereses ni derechos de sistematización, ni a deudas de años anteriores.
 
 Es un premio al que paga a tiempo, no una amnistía. Quien deba vigencias atrasadas tiene que pagarlas completas, con sus intereses.
 
@@ -61,6 +63,6 @@ Esté atento a la votación de la Asamblea. Antes de pagar, revise que la liquid
 
 El impuesto vehicular es uno de los gastos fijos del carro. El [calendario de gastos de moto y carro en Santander](/noticias/calendario-gastos-moto-carro-santander/) reúne el resto, y el [SOAT 2027](/noticias/soat-2027-tarifas-proyectadas-categorias-sfc/) tiene su propia proyección por categoría.
 
-[VERIFICAR: resultado de la votación en la Asamblea el 4 de enero y número de la ordenanza]
+\[VERIFICAR: resultado de la votación en la Asamblea el 4 de enero y número de la ordenanza]
 
 *Fuentes: Gobernación de Santander, declaraciones del gobernador Juvenal Díaz Mateus y de la secretaria de Hacienda, Diana María Durán Villar, recogidas por Vanguardia (26 y 31 de diciembre de 2026); Blu Radio; Alerta; Ley 2646 de 2026.*
