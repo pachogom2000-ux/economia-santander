@@ -1,20 +1,19 @@
 ---
 layout: noticia.njk
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: false
 title: "Gasolina en Bucaramanga: sube $1.770 desde el 1 de enero"
-date: 2027-01-01T09:00:00.000-05:00
+date: 2027-01-01T07:00:00.000-05:00
 categoria: Indicadores económicos
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: El galón de gasolina en Bucaramanga sube a $17.859 y el ACPM a
-  $11.693 desde enero, por impuestos de la Ley de Rescate Económico, según el
-  Gobierno.
+excerpt: El galón de gasolina en Bucaramanga sube a $17.859 y el ACPM a $11.693
+  desde enero, por impuestos de la Ley de Rescate Económico, según el Gobierno.
 autor: Francisco Gómez - Director
 imagen: /assets/uploads/gasolinera-engin-akyurt.webp
 imagenAlt: Estación de servicio en Bucaramanga
 imagenTitle: Alza en el precio de la gasolina y el ACPM desde enero de 2027
-imagenPie: El Gobierno Nacional terminó tres meses de precios estables para
-  la gasolina y el ACPM, con un alza que rige desde el 1 de enero de 2027.
+imagenPie: El Gobierno Nacional terminó tres meses de precios estables para la
+  gasolina y el ACPM, con un alza que rige desde el 1 de enero de 2027.
 imagenCredito: Ministerio de Minas y Energía
 tags: noticias
 ---
