@@ -1,16 +1,16 @@
 ---
 layout: noticia.njk
 eleventyExcludeFromCollections: false
-title: "SOAT 2027: esto paga cada categoría desde enero"
-date: 2027-01-01T12:00:00.000-05:00
+title: "SOAT 2027: así quedan tarifas desde el 1 de enero"
+date: 2027-01-01T06:00:00.000-05:00
 categoria: Impuestos y regulación
 chipTipo: propio
 chipLabel: Redacción propia
-excerpt: "La Superfinanciera fijó las tarifas finales del SOAT 2027, con RUNT
-  y Adres ya incluidos: un ciclomotor pagará $131.700 al año, 6,2% más que en
+excerpt: "La Superfinanciera fijó las tarifas finales del SOAT 2027, con RUNT y
+  Adres ya incluidos: un ciclomotor pagará $131.700 al año, 6,2% más que en
   2026."
 autor: Francisco Gómez - Director
-imagen: /assets/uploads/soat-2027.webp
+imagen: /assets/uploads/soat-colombia.webp
 imagenAlt: Documentos de tránsito y seguro obligatorio de un vehículo
 imagenTitle: Tarifas finales del SOAT para 2027
 imagenPie: La Superintendencia Financiera fijó las tarifas comerciales
@@ -32,45 +32,45 @@ Esta es la **tarifa comercial final**, la que de verdad se paga en la asegurador
 
 <div class="tabla-wrap">
 
-| Categoría | Tarifa final 2027 |
-| --- | --- |
-| Ciclomotor | $131.700 |
-| Moto menos de 100 c.c. | $272.200 |
-| Moto entre 100 y 200 c.c. | $364.700 |
-| Moto más de 200 c.c. | $787.600 |
-| Motocarro, tricimoto y cuadriciclo | $411.100 |
-| Motocarro de 5 pasajeros | $411.100 |
-| Camioneta o campero, menos de 1.500 c.c., &lt;10 años | $820.000 |
-| Camioneta o campero, menos de 1.500 c.c., ≥10 años | $985.800 |
-| Camioneta o campero, 1.500-2.500 c.c., &lt;10 años | $979.100 |
-| Camioneta o campero, 1.500-2.500 c.c., ≥10 años | $1.160.000 |
-| Camioneta o campero, más de 2.500 c.c., &lt;10 años | $1.148.400 |
-| Camioneta o campero, más de 2.500 c.c., ≥10 años | $1.317.800 |
-| Carga, menos de 5 toneladas | $918.900 |
-| Carga, entre 5 y 15 toneladas | $1.326.900 |
-| Carga, más de 15 toneladas | $1.677.800 |
-| Vehículo oficial o ambulancia, menos de 1.500 c.c. | $1.033.800 |
-| Vehículo oficial o ambulancia, 1.500-2.500 c.c. | $1.303.500 |
-| Vehículo oficial o ambulancia, más de 2.500 c.c. | $1.562.600 |
-| Auto familiar, menos de 1.500 c.c., &lt;10 años | $462.600 |
-| Auto familiar, menos de 1.500 c.c., ≥10 años | $613.200 |
-| Auto familiar, 1.500-2.500 c.c., &lt;10 años | $563.400 |
-| Auto familiar, 1.500-2.500 c.c., ≥10 años | $700.600 |
-| Auto familiar, más de 2.500 c.c., &lt;10 años | $657.900 |
-| **Auto familiar, más de 2.500 c.c., ≥10 años** | **$780.100** |
-| Particular 6+ pasajeros, menos de 2.500 c.c., &lt;10 años | $824.700 |
-| Particular 6+ pasajeros, menos de 2.500 c.c., ≥10 años | $1.052.700 |
-| Particular 6+ pasajeros, 2.500 c.c. o más, &lt;10 años | $1.103.900 |
-| Particular 6+ pasajeros, 2.500 c.c. o más, ≥10 años | $1.325.700 |
-| Taxi o auto de negocio, menos de 1.500 c.c., &lt;10 años | $299.400 |
-| Taxi o auto de negocio, menos de 1.500 c.c., ≥10 años | $373.800 |
-| Taxi o auto de negocio, 1.500-2.500 c.c., &lt;10 años | $371.900 |
-| Taxi o auto de negocio, 1.500-2.500 c.c., ≥10 años | $459.400 |
-| Taxi o auto de negocio, más de 2.500 c.c., &lt;10 años | $479.600 |
-| Taxi o auto de negocio, más de 2.500 c.c., ≥10 años | $562.500 |
-| Bus o buseta urbana (tarifa única) | $715.500 |
-| Servicio público intermunicipal, menos de 10 pasajeros | $707.200 |
-| Servicio público intermunicipal, 10 o más pasajeros | $1.025.900 |
+| Categoría                                                      | Tarifa final 2027 |
+| -------------------------------------------------------------- | ----------------- |
+| Ciclomotor                                                     | $131.700          |
+| Moto menos de 100 c.c.                                         | $272.200          |
+| Moto entre 100 y 200 c.c.                                      | $364.700          |
+| Moto más de 200 c.c.                                           | $787.600          |
+| Motocarro, tricimoto y cuadriciclo                             | $411.100          |
+| Motocarro de 5 pasajeros                                       | $411.100          |
+| Camioneta o campero, menos de 1.500 c.c., menos de 10 años     | $820.000          |
+| Camioneta o campero, menos de 1.500 c.c., ≥10 años             | $985.800          |
+| Camioneta o campero, 1.500-2.500 c.c., menos de 10 años        | $979.100          |
+| Camioneta o campero, 1.500-2.500 c.c., ≥10 años                | $1.160.000        |
+| Camioneta o campero, más de 2.500 c.c., 10 o más años          | $1.148.400        |
+| Camioneta o campero, más de 2.500 c.c., ≥10 años               | $1.317.800        |
+| Carga, menos de 5 toneladas                                    | $918.900          |
+| Carga, entre 5 y 15 toneladas                                  | $1.326.900        |
+| Carga, más de 15 toneladas                                     | $1.677.800        |
+| Vehículo oficial o ambulancia, menos de 1.500 c.c.             | $1.033.800        |
+| Vehículo oficial o ambulancia, 1.500-2.500 c.c.                | $1.303.500        |
+| Vehículo oficial o ambulancia, más de 2.500 c.c.               | $1.562.600        |
+| Auto familiar, menos de 1.500 c.c., menos de 10 años           | $462.600          |
+| Auto familiar, menos de 1.500 c.c., ≥10 años                   | $613.200          |
+| Auto familiar, 1.500-2.500 c.c., 10 o más años                 | $563.400          |
+| Auto familiar, 1.500-2.500 c.c., ≥10 años                      | $700.600          |
+| Auto familiar, más de 2.500 c.c., menos de 10 años             | $657.900          |
+| **Auto familiar, más de 2.500 c.c., ≥10 años**                 | **$780.100**      |
+| Particular 6+ pasajeros, menos de 2.500 c.c., menos de 10 años | $824.700          |
+| Particular 6+ pasajeros, menos de 2.500 c.c., ≥10 años         | $1.052.700        |
+| Particular 6+ pasajeros, 2.500 c.c. o más, menos de 10 años    | $1.103.900        |
+| Particular 6+ pasajeros, 2.500 c.c. o más, ≥10 años            | $1.325.700        |
+| Taxi o auto de negocio, menos de 1.500 c.c., menos de 10 años  | $299.400          |
+| Taxi o auto de negocio, menos de 1.500 c.c., ≥10 años          | $373.800          |
+| Taxi o auto de negocio, 1.500-2.500 c.c., menos de 10 años     | $371.900          |
+| Taxi o auto de negocio, 1.500-2.500 c.c., ≥10 años             | $459.400          |
+| Taxi o auto de negocio, más de 2.500 c.c., 10 o más años       | $479.600          |
+| Taxi o auto de negocio, más de 2.500 c.c., ≥10 años            | $562.500          |
+| Bus o buseta urbana (tarifa única)                             | $715.500          |
+| Servicio público intermunicipal, menos de 10 pasajeros         | $707.200          |
+| Servicio público intermunicipal, 10 o más pasajeros            | $1.025.900        |
 
 </div>
 
@@ -90,10 +90,10 @@ Las motos de más de 200 c.c. quedan por fuera del grupo de rango diferencial y 
 
 La SFC explica el ajuste con cuatro datos de su propio análisis actuarial:
 
-- El **parque automotor asegurado** creció **8,8%** en el último año, de 10,8 a 11,7 millones de vehículos, con las motos ganando participación: pasan de **52%** del parque en 2026 a una proyección de **54%** en 2027.
-- La **frecuencia** de personas afectadas por cada 100 pólizas bajó de 8,40% (2025) a 8,21% (2026), pero la SFC proyecta que suba a **8,50%** en 2027, por el cambio en la composición del parque.
-- La **severidad** —el costo promedio por víctima— subió cerca de $32.000 entre 2025 y 2026, hasta cerca de $3,1 millones, pero se proyecta una caída a **$2,9 millones** en 2027, explicada por el menor costo medio de los siniestros de motos y su mayor peso en el parque.
-- La **siniestralidad general del ramo** —la porción de la prima que se usa para atender víctimas— subió **3,4 puntos porcentuales**, de 78,8% en 2025 a **82,2%** en 2026. Es, según la SFC, la razón principal para subir la tarifa de las categorías que no tienen rango diferencial por riesgo.
+* El **parque automotor asegurado** creció **8,8%** en el último año, de 10,8 a 11,7 millones de vehículos, con las motos ganando participación: pasan de **52%** del parque en 2026 a una proyección de **54%** en 2027.
+* La **frecuencia** de personas afectadas por cada 100 pólizas bajó de 8,40% (2025) a 8,21% (2026), pero la SFC proyecta que suba a **8,50%** en 2027, por el cambio en la composición del parque.
+* La **severidad** —el costo promedio por víctima— subió cerca de $32.000 entre 2025 y 2026, hasta cerca de $3,1 millones, pero se proyecta una caída a **$2,9 millones** en 2027, explicada por el menor costo medio de los siniestros de motos y su mayor peso en el parque.
+* La **siniestralidad general del ramo** —la porción de la prima que se usa para atender víctimas— subió **3,4 puntos porcentuales**, de 78,8% en 2025 a **82,2%** en 2026. Es, según la SFC, la razón principal para subir la tarifa de las categorías que no tienen rango diferencial por riesgo.
 
 ## El parque automotor que paga esta cuenta
 
@@ -108,5 +108,3 @@ El mismo balance muestra el otro extremo: los vehículos eléctricos crecieron 8
 Esta nota se publicó el 22 de diciembre con la tarifa pura del proyecto de la SFC, antes de sumarle el RUNT y la Adres, y ahora se actualiza con la tarifa comercial definitiva. Antes de eso, este portal ya había publicado una primera proyección, [calculada solo con la variación esperada de la UVT](/noticias/soat-2027-proyeccion-uvt-sin-resolucion/), el 14 de diciembre. La diferencia final es que los $2.400 de RUNT y el 52% de la Adres —las dos cifras que faltaban— se mantuvieron iguales a las de 2026, así que la tarifa final pudo calcularse con exactitud.
 
 El calendario completo de gastos del vehículo en Santander —SOAT, tecnomecánica e impuesto vehicular— está en la nota sobre [el calendario de gastos de moto y carro](/noticias/calendario-gastos-moto-carro-santander/).
-
-*Fuentes: Superintendencia Financiera de Colombia, comunicado "Superfinanciera divulga las tarifas máximas del SOAT para 2027" y "Tabla tarifas comerciales 2027" (30 de diciembre de 2026); Nota Técnica 10.0 de la SFC; Balance del Sector Tránsito y Transporte 2025 del RUNT (boletín de prensa 001 de 2026, 27 de febrero de 2026).*
