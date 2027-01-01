@@ -63,6 +63,4 @@ Esté atento a la votación de la Asamblea. Antes de pagar, revise que la liquid
 
 El impuesto vehicular es uno de los gastos fijos del carro. El [calendario de gastos de moto y carro en Santander](/noticias/calendario-gastos-moto-carro-santander/) reúne el resto, y el [SOAT 2027](/noticias/soat-2027-tarifas-proyectadas-categorias-sfc/) tiene su propia proyección por categoría.
 
-\[VERIFICAR: resultado de la votación en la Asamblea el 4 de enero y número de la ordenanza]
-
 *Fuentes: Gobernación de Santander, declaraciones del gobernador Juvenal Díaz Mateus y de la secretaria de Hacienda, Diana María Durán Villar, recogidas por Vanguardia (26 y 31 de diciembre de 2026); Blu Radio; Alerta; Ley 2646 de 2026.*
